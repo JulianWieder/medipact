@@ -102,8 +102,7 @@ export const einigungOhneMediatorPageContent = {
       "Menschliche Begleitung ist bei medipact keine Notlösung, sondern eine Stufe: Das Verfahren ohne Sitzung ist der Einstieg, Hybrid und Vollservice ergänzen Sitzungen mit einem Mediator. Diese beiden Pakete gibt es derzeit ausschließlich bei Trennung und Scheidung — bei allen anderen Konfliktarten ist das Verfahren ohne Sitzung das Angebot.",
     links: [
       { label: "Preise und Pakete", href: "/preise" },
-      { label: "Der gewichtete Abgleich", href: "/einigung/abgleich" },
-      { label: "Warum beide Seiten gleich behandelt werden", href: "/einigung/gleichbehandlung" },
+      { label: "Der gewichtete Abgleich", href: "/einigung" },
       { label: "Ratgeber: Akuter Konflikt – was tun?", href: "/ratgeber/akuter-konflikt-was-tun" },
       { label: "Ratgeber: Gericht oder Mediation?", href: "/ratgeber/gericht-oder-mediation" },
     ],

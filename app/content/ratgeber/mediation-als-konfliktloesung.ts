@@ -5,6 +5,8 @@ import type { RatgeberArticle } from "./types";
 // der Konflikt eskaliert, wie schlage ich es vor). Definition und Recht
 // stehen in was-ist-mediation, die Person in was-ist-ein-mediator.
 export const article: RatgeberArticle = {
+  // 14.11.2026: noindex – kannibalisiert /ratgeber/was-ist-mediation.
+  noindex: true,
   slug: "mediation-als-konfliktloesung",
   category: "Mediation",
   title: "Mediation als Konfliktlösung – der komplette Leitfaden",
@@ -116,7 +118,6 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Schwelende Konflikte im Team kosten Produktivität, Krankheitstage und im schlimmsten Fall gute Mitarbeitende. Mediation im Unternehmen klärt Spannungen zwischen Mitarbeitenden, in Teams oder zwischen Führungskraft und Team – bevor Kündigungen oder Arbeitsgerichtsverfahren die einzigen Optionen sind.",
     },
-    { type: "cta", text: "Zum Ratgeber: Mediation im Unternehmen", href: "/ratgeber/mediation-im-unternehmen" },
     { type: "heading", text: "Wirtschaftsmediation für Geschäftskonflikte" },
     {
       type: "paragraph",
@@ -135,8 +136,8 @@ export const article: RatgeberArticle = {
       items: [
         "[Trennung und Scheidung](/scheidungsmediation): einvernehmliche Regelungen zu Vermögen, Wohnung und Kindern statt Rosenkrieg.",
         "[Nachbarschaft](/konflikte/nachbarschaft): Streit um Lärm, Grenzen oder Parkplätze klären, bevor er eskaliert – man wohnt schließlich weiter nebeneinander.",
-        "[Arbeitsplatz](/konflikte/arbeitsplatz) aus Arbeitnehmersicht: Konflikte mit Kollegen oder Vorgesetzten ansprechen und lösen – mehr im Ratgeber [Mediation am Arbeitsplatz](/ratgeber/mediation-am-arbeitsplatz).",
-        "[Mietverhältnis](/konflikte/mietverhaeltnis): Streit um Nebenkosten, Mängel oder die Kaution, wenn man noch Jahre unter einem Dach lebt.",
+        "[Arbeitsplatz](/konflikte/arbeitsplatz) aus Arbeitnehmersicht: Konflikte mit Kollegen oder Vorgesetzten ansprechen und lösen – mehr im Ratgeber [Mediation am Arbeitsplatz](/ratgeber/wirtschaftsmediation).",
+        "[Mietverhältnis](/konflikte/nachbarschaft): Streit um Nebenkosten, Mängel oder die Kaution, wenn man noch Jahre unter einem Dach lebt.",
         "[Verbraucherkonflikte](/konflikte/verbraucher): Ärger mit Händlern oder Dienstleistern, bei dem sich ein Prozess für keine Seite lohnt.",
       ],
     },

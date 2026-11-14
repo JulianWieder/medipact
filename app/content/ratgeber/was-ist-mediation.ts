@@ -113,7 +113,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Wann ist Mediation sinnvoll?" },
     {
       type: "paragraph",
-      text: "Mediation eignet sich besonders, wenn die Beteiligten grundsätzlich eine Lösung suchen und auch künftig miteinander zu tun haben – etwa als Eltern, Nachbarn, Erben oder Geschäftspartner. Typische Einsatzfelder sind [Trennung und Scheidung](/scheidungsmediation), [Nachbarschaftskonflikte](/konflikte/nachbarschaft), [Erb- und Familienstreitigkeiten](/konflikte/erbschaft), Streit im [Mietverhältnis](/konflikte/mietverhaeltnis) sowie [Konflikte am Arbeitsplatz](/konflikte/arbeitsplatz).",
+      text: "Mediation eignet sich besonders, wenn die Beteiligten grundsätzlich eine Lösung suchen und auch künftig miteinander zu tun haben – etwa als Eltern, Nachbarn, Erben oder Geschäftspartner. Typische Einsatzfelder sind [Trennung und Scheidung](/scheidungsmediation), [Nachbarschaftskonflikte](/konflikte/nachbarschaft), [Erb- und Familienstreitigkeiten](/konflikte/erbschaft), Streit im [Mietverhältnis](/konflikte/nachbarschaft) sowie [Konflikte am Arbeitsplatz](/konflikte/arbeitsplatz).",
     },
     {
       type: "paragraph",

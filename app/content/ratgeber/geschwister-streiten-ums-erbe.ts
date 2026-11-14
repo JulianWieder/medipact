@@ -18,9 +18,10 @@ export const article: RatgeberArticle = {
   slug: "geschwister-streiten-ums-erbe",
   category: "Familie & Erbe",
   title: "Geschwister streiten ums Erbe – was tun?",
-  metaTitle: "Geschwister streiten ums Erbe: Was tun? | medipact",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  metaTitle: "Geschwister streiten ums Erbe: so kommen Sie weiter",
   description:
-    "Warum Erbstreit zwischen Geschwistern selten am Geld liegt, welche Muster fast immer auftauchen und wie Sie aus der Blockade herauskommen.",
+    "Wenn Geschwister sich nicht einigen: typische Eskalationsmuster, was sie auslöst und wie Sie aus der Blockade herauskommen.",
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-07-31",
   published: "2026-07-31",
@@ -176,7 +177,6 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Erbengemeinschaft: Einer blockiert – was tun?", href: "/ratgeber/erbengemeinschaft-blockade" },
     { label: "Erbstreit lösen ohne Gericht", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
     { label: "Pflichtteil einfordern", href: "/ratgeber/pflichtteil-einfordern" },
     { label: "Erbschaft & Familie: Mediation im Überblick", href: "/konflikte/erbschaft" },

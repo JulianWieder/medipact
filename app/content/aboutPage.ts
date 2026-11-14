@@ -181,7 +181,6 @@ export const aboutPageContent = {
     links: [
       { label: "Der Einigungsprozess", href: "/einigung" },
       { label: "Wie weit kommt man ohne Mediator?", href: "/einigung/ohne-mediator" },
-      { label: "Neutralität, Daten und Technik", href: "/einigung/gleichbehandlung" },
       { label: "Wie Mediation abläuft: Phasen und Starterpaket", href: "/methode" },
       { label: "Mediation, Anwalt oder Gericht?", href: "/methode#vergleich" },
       { label: "Preise und Pakete", href: "/preise" },

@@ -148,7 +148,6 @@ export const article: RatgeberArticle = {
   related: [
     { label: "Kostenloses Konflikt-Logbuch: Absprachen festhalten", href: "/konflikt-logbuch" },
     { label: "„Ich will mich trennen“ - warum dieser Satz so schwer ist", href: "/ratgeber/ich-will-mich-trennen" },
-    { label: "Scheidung ohne Rosenkrieg: Mediation statt Gerichtsstreit", href: "/ratgeber/scheidung-ohne-rosenkrieg" },
     { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
     { label: "Gericht oder Mediation? Warum Prozesse oft schiefgehen", href: "/ratgeber/gericht-oder-mediation" },
   ],

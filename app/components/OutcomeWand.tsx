@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { caseStudies } from "@/app/content/caseStudies";
+import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 
 // Outcome-Wand (Palantir-Stil): Beweis durch viele Stimmen mit Ergebnis,
 // gespeist aus den bestehenden Fallbeispielen (app/content/caseStudies.tsx).
@@ -16,7 +16,7 @@ export default async function OutcomeWand() {
   const wall = t.raw("wall") as WallEntry[];
 
   const cards = wall.flatMap(({ slug, label, quote: text, author }) => {
-    const cs = caseStudies[slug];
+    const cs = fallIstOnline(slug) ? caseStudies[slug] : undefined;
     const fallback = cs?.quotes?.[0];
     const quote = text && author ? { text, author } : fallback;
     return cs && quote ? [{ slug, label, quote }] : [];

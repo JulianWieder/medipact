@@ -33,9 +33,10 @@ import kostenrechnerPhoto from "@/fotos/prozess_kostenrechner.jpg";
 // der H1.
 
 export const metadata: Metadata = pageMetadata({
-  title: "Mediation oder Gericht? Kosten im Vergleich | medipact",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  title: "Mediationskosten berechnen: Rechner und Vergleich",
   description:
-    "Was kostet Ihr Streit vor Gericht, mit freier Mediation oder zum Festpreis? Der Rechner zeigt alle drei nach gesetzlichen Tabellen. Ohne Anmeldung.",
+    "Was kostet eine Mediation in Ihrem Fall – und was ein Gerichtsverfahren? Beide Wege in einer Minute gegenübergestellt.",
   path: "/kostenrechner",
 });
 
@@ -421,7 +422,7 @@ export default async function Kostenrechner({
                 </Link>
               </li>
               <li>
-                <Link href="/ratgeber/scheidung-ohne-anwalt" className="underline">
+                <Link href="/scheidungsmediation" className="underline">
                   Scheidung ohne Anwalt: was das wirklich spart
                 </Link>
               </li>

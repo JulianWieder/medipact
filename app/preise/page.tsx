@@ -307,7 +307,7 @@ export default function Preise() {
                   </div>
                   <p className="text-xs text-neutral-600 -mt-3">
                     <Icon name="arrow-right" size={12} color="currentColor" /> Pro Partei – wenn ihr euch über die Trennung einig seid und nur noch die Folgen regeln wollt.{" "}
-                    <a href="/ratgeber/einvernehmliche-scheidung" className="underline">
+                    <a href="/scheidungsmediation" className="underline">
                       Was zu regeln ist
                     </a>
                   </p>

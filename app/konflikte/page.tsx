@@ -73,11 +73,6 @@ const conflictTypes = [
     href: "/konflikte/nachbarschaft",
   },
   {
-    title: "Mietverhältnis",
-    text: "Wenn Nebenkosten, Mängel, Kaution oder eine Kündigung zwischen Mieter und Vermieter stehen.",
-    href: "/konflikte/mietverhaeltnis",
-  },
-  {
     title: "Verbraucher & Handwerker",
     text: "Wenn strittige Rechnungen, Mängel oder nicht erbrachte Leistungen zum Streit führen.",
     href: "/konflikte/verbraucher",
@@ -311,12 +306,7 @@ export default function KonfliktePage() {
                 Nachbarschaftskonflikten
               </Link>
               {" "}oder{" "}
-              <Link
-                href="/konflikte/mietverhaeltnis"
-                className="font-semibold text-accent-300 underline-offset-4 hover:underline"
-              >
-                Streit im Mietverhältnis
-              </Link>
+              Streit im Mietverhältnis
               {" "}– was eine{" "}
               <Link
                 href="/ratgeber/scheidung-mediator-kosten"

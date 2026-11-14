@@ -158,7 +158,6 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
-    { label: "Scheidung ohne Rosenkrieg: So gelingt es", href: "/ratgeber/scheidung-ohne-rosenkrieg" },
     { label: "Ich will mich trennen - was jetzt?", href: "/ratgeber/ich-will-mich-trennen" },
     { label: "Sorgerecht und Umgang ohne Gericht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Trennungsvereinbarung: Inhalt und Ablauf", href: "/ratgeber/trennungsvereinbarung" },

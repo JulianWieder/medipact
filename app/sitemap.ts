@@ -14,7 +14,10 @@ import { mitPunkten, ortsseiten } from "@/lib/ortsseiten";
 //     /konto-loeschen, /kostenrechner/embed, /onboarding, /dashboard/*
 //   - Redirects: /konflikte/geschaeft (-> /odr), /konflikte/wg (-> /konflikte),
 //     /cases/nachbarschaft (-> /cases), /konflikte/trennung
-//     (-> /scheidungsmediation) und die Alt-Slugs in next.config.ts.
+//     (-> /scheidungsmediation) und die Alt-Slugs in next.config.ts,
+//     darunter die SEO-Konsolidierung vom 14.11.2026 (/einigung/abgleich,
+//     /einigung/gleichbehandlung, /konflikte/mietverhaeltnis, sechs Cases;
+//     die Ratgeber-Quellen fallen ueber den Index in content/ratgeber raus).
 //     Eine Sitemap listet Ziele, keine Weiterleitungen.
 //   - /auth, /workspace, /invite (robots.ts sperrt sie ohnehin) und
 //     /newsletter/* (noindex, app/newsletter/layout.tsx).
@@ -104,8 +107,6 @@ const ROUTES: Route[] = [
   // /ohne-mediator bedient eine Suchintention, die sonst keine Seite traegt.
   m("/einigung", 0.9),
   m("/einigung/ohne-mediator", 0.8, STAND.verfahren),
-  m("/einigung/abgleich", 0.8),
-  m("/einigung/gleichbehandlung", 0.7),
 
   // Konfliktarten
   m("/konflikte", 0.8, STAND.intent),
@@ -115,7 +116,6 @@ const ROUTES: Route[] = [
   m("/konflikte/erbschaft", 0.7),
   m("/konflikte/odr", 0.7),
   m("/konflikte/verbraucher", 0.7),
-  m("/konflikte/mietverhaeltnis", 0.7),
   m("/konflikte/arbeitsplatz", 0.7),
 
   // Uebersichten
@@ -124,20 +124,14 @@ const ROUTES: Route[] = [
 
   // Fallbeispiele
   ...[
-    "nachbarschaft-laerm",
-    "nachbarschaft-parken",
     "nachbarschaft-zaun",
-    "trennung-mit-kindern",
     "streit-ums-testament",
-    "trennung-vermoegen-aufteilen",
     "erbstreit-haus-geschwister",
     "trennung-patchwork-familie",
     "trennung-gemeinsame-firma",
     "unternehmen-geerbt",
     "internationale-trennung",
-    "trennung-nach-langer-ehe",
     "gesellschafter-streit",
-    "team-konflikt",
     "b2b-projektstreit",
   ].map((slug) => m(`/cases/${slug}`, 0.6)),
 
@@ -146,9 +140,9 @@ const ROUTES: Route[] = [
   // sichtbar als "zuletzt aktualisiert" auf der Seite steht). Nur neue
   // Snippets (Title/Description) sind KEIN Grund, es hochzusetzen — dann in
   // der Search Console die Indexierung anfordern.
-  ...ratgeberArticles.map((a) =>
-    m(`/ratgeber/${a.slug}`, 0.7, new Date(a.updated)),
-  ),
+  ...ratgeberArticles
+    .filter((a) => !a.noindex)
+    .map((a) => m(`/ratgeber/${a.slug}`, 0.7, new Date(a.updated))),
 ];
 
 const urlFor = (locale: string, path: string) =>

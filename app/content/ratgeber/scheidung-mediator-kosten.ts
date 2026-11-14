@@ -33,9 +33,10 @@ export const article: RatgeberArticle = {
   // die marktübliche Stundensatz-Spanne aus /ratgeber/mediation-kosten (Familie),
   // nicht der medipact-Preis – sie veraltet nicht mit pricing.py. Bei Änderung
   // dort hier mitziehen.
-  metaTitle: "Scheidung mit Mediator: Kosten (150–250 €/Std.) & wer zahlt",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  metaTitle: "Mediator bei Scheidung: Kosten im Überblick 2026",
   description:
-    "Was kostet ein Mediator bei der Scheidung? Üblich sind 150–250 € pro Stunde, meist hälftig geteilt. Dazu: Festpreis, Vergleich mit Anwälten, Checkliste.",
+    "Stundensätze, Gesamtkosten und wer was zahlt – mit Vergleich zum Anwaltsverfahren und wann Beratungshilfe greift.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-11-08",
   readingMinutes: 10,
@@ -322,14 +323,11 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Scheidung ohne Anwalt: geht das?", href: "/ratgeber/scheidung-ohne-anwalt" },
     { label: "Scheidungsfolgenvereinbarung: Inhalt und Kosten", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },
     { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
     { label: "Sorgerecht und Umgang ohne Gericht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
-    { label: "Scheidung ohne Rosenkrieg", href: "/ratgeber/scheidung-ohne-rosenkrieg" },
-    { label: "Vermögensauseinandersetzung bei Trennung", href: "/ratgeber/vermoegensauseinandersetzung" },
     { label: "Was kostet eine Mediation? (allgemein)", href: "/ratgeber/mediation-kosten" },
     { label: "Gericht oder Mediation?", href: "/ratgeber/gericht-oder-mediation" },
     { label: "Alle Preise im Überblick", href: "/preise" },

@@ -79,7 +79,7 @@ export default function VerbraucherPage() {
         relatedCases={[
           { label: "B2B-Projektstreit", href: "/cases/b2b-projektstreit" },
           { label: "Gesellschafter-Streit", href: "/cases/gesellschafter-streit" },
-          { label: "Team-Konflikt", href: "/cases/team-konflikt" },
+          { label: "Team-Konflikt", href: "/ratgeber/wirtschaftsmediation" },
         ]}
       />
     </>

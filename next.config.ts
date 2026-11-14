@@ -60,7 +60,8 @@ const nextConfig: NextConfig = {
    * gebraucht, wenn irgendwo im Netz ein Link auf die alte Adresse steht.
    * Genau das lässt sich nicht überblicken. Also stehen lassen.
    *
-   * `permanent: true` = 301. Für zeitlich begrenzte Umleitungen `false`
+   * `permanent: true` = 308 (von Google wie 301 behandelt); `statusCode: 301`
+   * erzwingt eine echte 301. Für zeitlich begrenzte Umleitungen `false`
    * (307) nehmen, sonst cachen Browser die Weiterleitung dauerhaft.
    */
   async redirects() {
@@ -99,7 +100,7 @@ const nextConfig: NextConfig = {
       {
         source: '/ratgeber/streit-ums-erbe-in-der-familie',
         destination: '/ratgeber/erbstreit-loesen-ohne-gericht',
-        permanent: true,
+        statusCode: 301, // seit 14.11.2026 echte 301 statt 308
       },
       {
         source: '/ratgeber/pflichtteil-mediation',
@@ -113,16 +114,19 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/ratgeber/nachbarschaftsstreit-mediation',
-        destination: '/ratgeber/nachbarschaftsstreit-was-tun',
-        permanent: true,
+        // Ziel seit 14.11.2026 direkt /konflikte/nachbarschaft (vorher
+        // nachbarschaftsstreit-was-tun, das jetzt selbst weiterleitet).
+        destination: '/konflikte/nachbarschaft',
+        statusCode: 301,
       },
       // 01.08.2026 – Fallbeispiel-URLs von Namen auf Problem/Lösung umgestellt.
       // "maria-thomas" sagt niemandem etwas, "trennung-mit-kindern" ist das,
       // wonach gesucht wird.
       {
         source: '/cases/maria-thomas',
-        destination: '/cases/trennung-mit-kindern',
-        permanent: true,
+        // Ziel seit 14.11.2026 direkt (vorher /cases/trennung-mit-kindern, s. u.).
+        destination: '/scheidungsmediation',
+        statusCode: 301,
       },
       {
         source: '/cases/alexa-david',
@@ -131,13 +135,15 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/cases/peter-sarah',
-        destination: '/cases/trennung-vermoegen-aufteilen',
-        permanent: true,
+        // Ziel seit 14.11.2026 direkt (vorher /cases/trennung-vermoegen-aufteilen, s. u.).
+        destination: '/scheidungsmediation',
+        statusCode: 301,
       },
       {
         source: '/cases/rolf-helga',
-        destination: '/cases/trennung-nach-langer-ehe',
-        permanent: true,
+        // Ziel seit 14.11.2026 direkt (vorher /cases/trennung-nach-langer-ehe, s. u.).
+        destination: '/scheidungsmediation',
+        statusCode: 301,
       },
       {
         source: '/cases/carla-marco',
@@ -175,13 +181,50 @@ const nextConfig: NextConfig = {
       {
         source: '/konflikte/trennung',
         destination: '/scheidungsmediation',
-        permanent: true,
+        statusCode: 301, // seit 14.11.2026 echte 301 statt 308
       },
       {
         source: '/en/konflikte/trennung',
         destination: '/en/divorce-mediation',
         permanent: true,
       },
+      // ── 14.11.2026 – SEO-Konsolidierung ─────────────────────────────────
+      // GSC 14.08.–11.11.2026: 73 indexierte Seiten, 3 ranken. Duenne und
+      // sich gegenseitig kannibalisierende Seiten werden auf je eine starke
+      // Zielseite zusammengelegt. Alle in EINEM Deploy ausrollen.
+      // Bewusst `statusCode: 301` statt `permanent: true` (das waere 308).
+      // Nicht in diesem Block, weil schon vorhanden: /konflikte/trennung
+      // (oben), /ratgeber/streit-ums-erbe-in-der-familie (Ziel bleibt
+      // erbstreit-loesen-ohne-gericht), /ratgeber/nachbarschaftsstreit-
+      // mediation (oben, Ziel umgestellt). Die Seitendateien der Quellen
+      // liegen noch im Repo, sind aber nicht mehr erreichbar: redirects()
+      // greift vor den Seiten.
+      // -> /konflikt-logbuch
+      { source: '/ratgeber/konflikt-journal', destination: '/konflikt-logbuch', statusCode: 301 },
+      // -> /konflikte/nachbarschaft
+      { source: '/konflikte/mietverhaeltnis', destination: '/konflikte/nachbarschaft', statusCode: 301 },
+      { source: '/ratgeber/nachbar-laerm-was-tun', destination: '/konflikte/nachbarschaft', statusCode: 301 },
+      { source: '/ratgeber/nachbarschaftsstreit-was-tun', destination: '/konflikte/nachbarschaft', statusCode: 301 },
+      { source: '/cases/nachbarschaft-laerm', destination: '/konflikte/nachbarschaft', statusCode: 301 },
+      { source: '/cases/nachbarschaft-parken', destination: '/konflikte/nachbarschaft', statusCode: 301 },
+      // -> /scheidungsmediation
+      { source: '/ratgeber/einvernehmliche-scheidung', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/ratgeber/scheidung-ohne-anwalt', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/ratgeber/haus-bei-scheidung', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/ratgeber/scheidung-ohne-rosenkrieg', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/ratgeber/vermoegensauseinandersetzung', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/cases/trennung-vermoegen-aufteilen', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/cases/trennung-mit-kindern', destination: '/scheidungsmediation', statusCode: 301 },
+      { source: '/cases/trennung-nach-langer-ehe', destination: '/scheidungsmediation', statusCode: 301 },
+      // -> /ratgeber/wirtschaftsmediation
+      { source: '/ratgeber/mediation-im-unternehmen', destination: '/ratgeber/wirtschaftsmediation', statusCode: 301 },
+      { source: '/ratgeber/mediation-am-arbeitsplatz', destination: '/ratgeber/wirtschaftsmediation', statusCode: 301 },
+      { source: '/cases/team-konflikt', destination: '/ratgeber/wirtschaftsmediation', statusCode: 301 },
+      // -> /ratgeber/geschwister-streiten-ums-erbe
+      { source: '/ratgeber/erbengemeinschaft-blockade', destination: '/ratgeber/geschwister-streiten-ums-erbe', statusCode: 301 },
+      // -> /einigung
+      { source: '/einigung/abgleich', destination: '/einigung', statusCode: 301 },
+      { source: '/einigung/gleichbehandlung', destination: '/einigung', statusCode: 301 },
       // 31.10.2026 – /en/scheidungsmediation -> /en/divorce-mediation stand
       // hier, ist aber am 08.11.2026 nach proxy.ts umgezogen: redirects()
       // greift in Next 16 auch auf den von next-intl UMGESCHRIEBENEN Pfad.

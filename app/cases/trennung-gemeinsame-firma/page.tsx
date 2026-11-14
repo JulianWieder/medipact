@@ -22,7 +22,7 @@ export default function Page() {
       ]}
       relatedCases={[
         { label: "Jens & Katarina", href: "/cases/internationale-trennung" },
-        { label: "Maria & Thomas", href: "/cases/trennung-mit-kindern" },
+        { label: "Maria & Thomas", href: "/scheidungsmediation" },
       ]}
       faq={[
         {

@@ -21,7 +21,7 @@ export default function Page() {
         { label: "Alexa & David" },
       ]}
       relatedCases={[
-        { label: "Maria & Thomas", href: "/cases/trennung-mit-kindern" },
+        { label: "Maria & Thomas", href: "/scheidungsmediation" },
         { label: "Carla & Marco", href: "/cases/trennung-gemeinsame-firma" },
       ]}
       faq={[

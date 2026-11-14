@@ -50,6 +50,12 @@ export type RatgeberArticle = {
    * erschienen zu sein, obwohl sichtbar nur "Aktualisiert am" stand.
    */
   published?: string;
+  /**
+   * Seite bleibt erreichbar und verlinkt, aber raus aus dem Index
+   * (`noindex, follow`) und aus der Sitemap. Fuer Artikel, die eine
+   * staerkere Seite zum selben Thema kannibalisieren.
+   */
+  noindex?: boolean;
   readingMinutes: number;
   /** Lead-Absatz oben im Artikel. */
   intro: string;

@@ -90,6 +90,24 @@ export type CaseStudyData = {
   ctaLabel: string;
 };
 
+/**
+ * Fallbeispiele, deren Seite seit der SEO-Konsolidierung vom 14.11.2026 per
+ * 301 weiterleitet (next.config.ts). Die Daten bleiben hier stehen, bis
+ * entschieden ist, was davon in die Zielseiten wandert – verlinkt werden
+ * duerfen sie nicht mehr. Wer `/cases/${slug}` aus einer Liste baut
+ * (OutcomeWand, /ratgeber), filtert mit `fallIstOnline`.
+ */
+export const UMGELEITETE_FAELLE = new Set([
+  "nachbarschaft-laerm",
+  "nachbarschaft-parken",
+  "trennung-mit-kindern",
+  "trennung-vermoegen-aufteilen",
+  "trennung-nach-langer-ehe",
+  "team-konflikt",
+]);
+
+export const fallIstOnline = (slug: string) => !UMGELEITETE_FAELLE.has(slug);
+
 export const caseStudies: Record<string, CaseStudyData> = {
   "trennung-mit-kindern": {
     slug: "trennung-mit-kindern",

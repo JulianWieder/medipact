@@ -22,7 +22,7 @@ export default function Page() {
       ]}
       relatedCases={[
         { label: "Gesellschafterstreit", href: "/cases/gesellschafter-streit" },
-        { label: "Teamkonflikt im Mittelstand", href: "/cases/team-konflikt" },
+        { label: "Teamkonflikt im Mittelstand", href: "/ratgeber/wirtschaftsmediation" },
       ]}
       faq={[
         {

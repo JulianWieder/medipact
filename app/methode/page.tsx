@@ -228,19 +228,19 @@ const odrTypes = [
 
 const exampleCases = [
   {
-    href: "/cases/trennung-mit-kindern",
+    href: "/scheidungsmediation",
     eyebrow: "Trennung mit Kindern",
     title: "Maria & Thomas",
     text: "12 Jahre verheiratet, 2 Kinder. Lösung in 5 Monaten statt 3 Jahre Gericht.",
   },
   {
-    href: "/cases/trennung-nach-langer-ehe",
+    href: "/scheidungsmediation",
     eyebrow: "Scheidung nach 38 Jahren",
     title: "Rolf & Helga",
     text: "Beamten-Pension trifft geringe Rente. Klarheit in 6 Monaten statt 2+ Jahre Verfahren.",
   },
   {
-    href: "/cases/nachbarschaft-laerm",
+    href: "/konflikte/nachbarschaft",
     eyebrow: "Nachbarschaft & Lärm",
     title: "Familie Schneider",
     text: "Monatelanger Streit um nächtlichen Lärm, mehrfach Polizei – gelöst ohne Gericht.",
@@ -854,7 +854,7 @@ export default function MethodePage() {
               streiten.
             </p>
             <div className="mt-8">
-              <ArrowLink href="/einigung/abgleich">
+              <ArrowLink href="/einigung">
                 Wie der gewichtete Abgleich funktioniert
               </ArrowLink>
             </div>
@@ -910,12 +910,6 @@ export default function MethodePage() {
                 </ArrowLink>
                 <ArrowLink href="/einigung/ohne-mediator" tone="light">
                   Wie weit kommt man ohne Mediator?
-                </ArrowLink>
-                <ArrowLink href="/einigung/abgleich" tone="light">
-                  Der gewichtete Abgleich
-                </ArrowLink>
-                <ArrowLink href="/einigung/gleichbehandlung" tone="light">
-                  Fairness und Gleichbehandlung
                 </ArrowLink>
               </div>
             </div>

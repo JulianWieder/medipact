@@ -166,9 +166,8 @@ export const article: RatgeberArticle = {
   related: [
     { label: "Zum kostenlosen Konflikt-Logbuch", href: "/konflikt-logbuch" },
     { label: "Konflikt dokumentieren: Streit-Tagebuch führen", href: "/ratgeber/konflikt-dokumentieren" },
-    { label: "Mediation am Arbeitsplatz", href: "/ratgeber/mediation-am-arbeitsplatz" },
+    { label: "Mediation am Arbeitsplatz", href: "/ratgeber/wirtschaftsmediation" },
     { label: "Kündigung ohne Gericht klären", href: "/ratgeber/kuendigung-ohne-gericht" },
-    { label: "Konflikt-Journal: Gefühle privat sortieren", href: "/ratgeber/konflikt-journal" },
     { label: "Arbeitsplatz: Mediation im Überblick", href: "/konflikte/arbeitsplatz" },
   ],
 };

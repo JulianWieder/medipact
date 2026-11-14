@@ -22,9 +22,10 @@ export const article: RatgeberArticle = {
   // "schwelender konflikt" Pos 3,8. Snippet verspricht jetzt alle drei
   // Suchintentionen (Bedeutung, Anzeichen/Beispiele, was tun); der
   // Beispiel-Abschnitt ist dafür neu dazugekommen.
-  metaTitle: "Schwelender Konflikt: Bedeutung, Anzeichen & was tun",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  metaTitle: "Schwelender Konflikt: 7 Warnsignale und was hilft",
   description:
-    "Schwelende Konflikte erkennen: was der Begriff bedeutet, 5 Anzeichen mit Beispielen aus Familie, Job und Nachbarschaft – und was Sie jetzt tun können.",
+    "Woran Sie einen schwelenden Konflikt erkennen, bevor er eskaliert – und welche drei Schritte ihn nachweislich entschärfen.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-08",
   readingMinutes: 8,
@@ -123,7 +124,7 @@ export const article: RatgeberArticle = {
     { label: "Trennung in Würde: fair auseinandergehen", href: "/ratgeber/trennung-in-wuerde" },
     { label: "Kostenrechner: Gericht oder Einigung?", href: "/kostenrechner" },
     { label: "Konflikt dokumentieren: das Streit-Tagebuch", href: "/ratgeber/konflikt-dokumentieren" },
-    { label: "Konflikt-Journal: Gefühle privat sortieren", href: "/ratgeber/konflikt-journal" },
+    { label: "Konflikt-Journal: Gefühle privat sortieren", href: "/konflikt-logbuch" },
     { label: "Akuter Konflikt: was jetzt zu tun ist", href: "/ratgeber/akuter-konflikt-was-tun" },
     { label: "Konfliktarten: heiß, kalt und schwelend", href: "/ratgeber/konfliktarten" },
     { label: "Mediation als Konfliktlösung", href: "/ratgeber/mediation-als-konfliktloesung" },

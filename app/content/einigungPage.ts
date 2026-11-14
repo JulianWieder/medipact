@@ -104,8 +104,6 @@ export const einigungPageContent = {
       "Was der Prozess nicht leistet, steht bewusst auf einer eigenen Seite und nicht im Kleingedruckten: Machtungleichgewicht, Drohung oder Gewalt, rechtlich komplexe Konstellationen und Eskalation im laufenden Verfahren gehören in menschliche Hände. Ein Verfahren, das seine eigenen Grenzen nicht benennt, ist kein gutes Verfahren.",
     links: [
       { label: "Wie weit kommt man ohne Mediator?", href: "/einigung/ohne-mediator" },
-      { label: "Der gewichtete Abgleich", href: "/einigung/abgleich" },
-      { label: "Neutralität, die nicht von Tagesform abhängt", href: "/einigung/gleichbehandlung" },
       { label: "Der Ablauf in sechs Schritten", href: "/methode" },
       { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },
       { label: "Preise und Pakete", href: "/preise" },

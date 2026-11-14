@@ -43,7 +43,7 @@ const rows: MatrixRow[] = [
       "Man redet zwar noch, aber oft aneinander vorbei. Positionen werden fester.",
     cells: [
       {
-        href: "/cases/trennung-vermoegen-aufteilen",
+        href: "/scheidungsmediation",
         title: "Streit ums Vermögen",
         text: "Haus, Ersparnisse, Rentenpunkte: Finanzielle Fragen blockieren eine faire Lösung nach 20 Jahren Ehe.",
       },
@@ -53,7 +53,7 @@ const rows: MatrixRow[] = [
         text: "Drei Erben, ein Unternehmen, verhärtete Fronten — ohne Einigung droht der Verkauf.",
       },
       {
-        href: "/cases/nachbarschaft-parken",
+        href: "/konflikte/nachbarschaft",
         title: "Jeden Tag Streit um die Einfahrt",
         text: "Aus Diskussionen werden Vorwürfe. Der Konflikt ist inzwischen persönlich geworden.",
       },
@@ -65,7 +65,7 @@ const rows: MatrixRow[] = [
       "Gespräche werden vermieden oder laufen nur noch über Dritte.",
     cells: [
       {
-        href: "/cases/trennung-mit-kindern",
+        href: "/scheidungsmediation",
         title: "Es wird nicht mehr geredet",
         text: "Die Fronten sind verhärtet, der Gang vor Gericht scheint unausweichlich — 2 Kinder mittendrin.",
       },
@@ -75,7 +75,7 @@ const rows: MatrixRow[] = [
         text: "Ein ungleiches Testament, verletzte Gefühle — die Schwestern bereiten rechtliche Schritte vor.",
       },
       {
-        href: "/cases/nachbarschaft-laerm",
+        href: "/konflikte/nachbarschaft",
         title: "Die Polizei war schon mehrfach da",
         text: "Nächtlicher Lärm seit Monaten, Gespräche eskalieren — die Situation droht zu kippen.",
       },

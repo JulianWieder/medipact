@@ -11,7 +11,7 @@ import {
   ratgeberCategories,
   type RatgeberArticle,
 } from "@/app/content/ratgeberArtikel";
-import { caseStudies } from "@/app/content/caseStudies";
+import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 import ratgeberHero from "@/fotos/medi_ratgeber.jpg";
 import { pageMetadata } from "@/lib/seo";
 
@@ -259,6 +259,7 @@ export default function RatgeberUebersichtPage() {
           const meta = kategorieMeta[category];
           const [erster, ...rest] = articles;
           const faelle = (meta?.faelle ?? [])
+            .filter(fallIstOnline)
             .map((slug) => caseStudies[slug])
             .filter(Boolean);
 

@@ -40,7 +40,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Typisch ist deshalb, dass ein einzelner Sachpunkt zum Stellvertreterkonflikt wird. Es geht formal um den Kostenverteilungsschlüssel für eine Sanierung, tatsächlich um ein Lager, das sich seit Jahren gebildet hat – Selbstnutzer gegen Vermieter, Erdgeschoss gegen Dachgeschoss, alteingesessen gegen neu eingezogen. Oft beginnt es mit Alltagsärger im Haus – ist der [Nachbar zu laut](/ratgeber/nachbar-laerm-was-tun), helfen zuerst Protokoll und Gespräch.",
+      text: "Typisch ist deshalb, dass ein einzelner Sachpunkt zum Stellvertreterkonflikt wird. Es geht formal um den Kostenverteilungsschlüssel für eine Sanierung, tatsächlich um ein Lager, das sich seit Jahren gebildet hat – Selbstnutzer gegen Vermieter, Erdgeschoss gegen Dachgeschoss, alteingesessen gegen neu eingezogen. Oft beginnt es mit Alltagsärger im Haus – ist der [Nachbar zu laut](/konflikte/nachbarschaft), helfen zuerst Protokoll und Gespräch.",
     },
     {
       type: "list",
@@ -169,8 +169,6 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Kostenrechner: Gericht oder Einigung?", href: "/kostenrechner?art=nachbarschaft" },
-    { label: "Der Nachbar ist zu laut – was tun?", href: "/ratgeber/nachbar-laerm-was-tun" },
-    { label: "Nachbarschaftsstreit schlichten", href: "/ratgeber/nachbarschaftsstreit-was-tun" },
     { label: "Nachbarschaft: Mediation im Überblick", href: "/konflikte/nachbarschaft" },
     { label: "Gericht oder Mediation?", href: "/ratgeber/gericht-oder-mediation" },
     { label: "Preise & Business-Tarife", href: "/preise" },

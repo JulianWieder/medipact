@@ -110,7 +110,6 @@ export const trennungPageContent = {
       { label: "Guide: The 5 phases of mediation (in German)", href: "/ratgeber/5-phasen-der-mediation" },
       { label: "Guide: Divorce with a mediator – costs (in German)", href: "/ratgeber/scheidung-mediator-kosten" },
       { label: "Guide: Proving the separation year (in German)", href: "/ratgeber/trennungsjahr-nachweisen" },
-      { label: "Guide: Dividing assets in a divorce (in German)", href: "/ratgeber/vermoegensauseinandersetzung" },
       { label: "Guide: Separating from a narcissist (in German)", href: "/ratgeber/trennung-von-einem-narzissten" },
       { label: "Cost calculator: court or mediation? (in German)", href: "/kostenrechner?art=trennung" },
     ],

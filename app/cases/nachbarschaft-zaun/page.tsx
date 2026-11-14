@@ -21,8 +21,7 @@ export default function Page() {
         { label: "Familien Krüger & Hoffmann" },
       ]}
       relatedCases={[
-        { label: "Nächtlicher Lärm", href: "/cases/nachbarschaft-laerm" },
-        { label: "Parkplatz blockiert", href: "/cases/nachbarschaft-parken" },
+        { label: "Nächtlicher Lärm", href: "/konflikte/nachbarschaft" },
       ]}
       faq={[
         {

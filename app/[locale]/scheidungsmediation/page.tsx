@@ -26,11 +26,12 @@ export async function generateMetadata({
     title:
       locale === "en"
         ? "Divorce mediation online: agree fairly | medipact"
-        : "Scheidungsmediation online: fair einigen | medipact",
+        : // 14.11.2026: DE-Title + -Description aus dem SEO-Audit wortgleich.
+          "Scheidungsmediation: Ablauf, Kosten, Alternativen",
     description:
       locale === "en"
         ? "Online divorce mediation from €99 per party: settle maintenance, childcare and finances in a structured way – confidential and without a court battle."
-        : "Scheidungsmediation online ab 99 € pro Partei: Unterhalt, Betreuung und Finanzen strukturiert klären – vertraulich und ohne Rosenkrieg vor Gericht.",
+        : "Was eine Scheidungsmediation kostet, wie lange sie dauert und wann sie gegenüber dem Anwaltsweg tatsächlich günstiger ist.",
     path: "/scheidungsmediation",
     locale,
   });
@@ -85,28 +86,20 @@ const serviceSchemaEn = {
 // Label es dazu, statt eine englische Seite vorzutäuschen.
 const relatedCasesDe = [
   { label: "Ratgeber: Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
-  { label: "Ratgeber: Muss ich das Haus verkaufen?", href: "/ratgeber/haus-bei-scheidung" },
   { label: "Ratgeber: Wer muss aus der Wohnung?", href: "/ratgeber/wer-muss-aus-der-wohnung" },
   { label: "Ratgeber: Scheidung mit Mediator – Kosten", href: "/ratgeber/scheidung-mediator-kosten" },
   { label: "Ratgeber: Sorgerecht und Umgang regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
   { label: "Ratgeber: Trennung von einem Narzissten", href: "/ratgeber/trennung-von-einem-narzissten" },
   { label: "Ratgeber: Sorgerecht verloren – was tun?", href: "/ratgeber/sorgerecht-verloren-was-tun" },
-  { label: "Trennung mit 2 Kindern", href: "/cases/trennung-mit-kindern" },
-  { label: "Hohes Vermögen, komplexe Aufteilung", href: "/cases/trennung-vermoegen-aufteilen" },
-  { label: "Nach 38 Jahren Ehe", href: "/cases/trennung-nach-langer-ehe" },
 ];
 
 const relatedCasesEn = [
   { label: "Guide: What am I entitled to in a divorce? (in German)", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
-  { label: "Guide: Do I have to sell the house? (in German)", href: "/ratgeber/haus-bei-scheidung" },
   { label: "Guide: Who has to move out? (in German)", href: "/ratgeber/wer-muss-aus-der-wohnung" },
   { label: "Guide: Divorce with a mediator – costs (in German)", href: "/ratgeber/scheidung-mediator-kosten" },
   { label: "Guide: Arranging custody and contact (in German)", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
   { label: "Guide: Separating from a narcissist (in German)", href: "/ratgeber/trennung-von-einem-narzissten" },
   { label: "Guide: Lost custody – what now? (in German)", href: "/ratgeber/sorgerecht-verloren-was-tun" },
-  { label: "Case: Separation with 2 children (in German)", href: "/cases/trennung-mit-kindern" },
-  { label: "Case: High assets, complex division (in German)", href: "/cases/trennung-vermoegen-aufteilen" },
-  { label: "Case: After 38 years of marriage (in German)", href: "/cases/trennung-nach-langer-ehe" },
 ];
 
 export default async function TrennungPage({

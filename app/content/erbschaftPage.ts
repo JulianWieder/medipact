@@ -103,7 +103,7 @@ export const erbschaftPageContent = {
       "Die Alternative zur Einigung heißt Teilungsversteigerung – ein Verfahren, bei dem der Nachlass regelmäßig unter Wert verwertet wird und am Ende alle weniger haben. Genau deshalb lohnt sich der Versuch einer Vereinbarung fast immer, selbst wenn die Fronten verhärtet sind. Mediation ersetzt dabei keine Rechtsberatung: Ob Ansprüche bestehen und ob Fristen laufen, klären Sie anwaltlich – wie die Beteiligten miteinander umgehen wollen, klärt die Mediation.",
     links: [
       { label: "Ratgeber: Erbstreit lösen ohne Gericht", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
-      { label: "Ratgeber: Erbengemeinschaft blockiert – was tun?", href: "/ratgeber/erbengemeinschaft-blockade" },
+      { label: "Ratgeber: Erbengemeinschaft blockiert – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },
       { label: "Ratgeber: Pflichtteil per Mediation einfordern", href: "/ratgeber/pflichtteil-einfordern" },
       { label: "Ratgeber: Die 5 Phasen der Mediation", href: "/ratgeber/5-phasen-der-mediation" },
       { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },

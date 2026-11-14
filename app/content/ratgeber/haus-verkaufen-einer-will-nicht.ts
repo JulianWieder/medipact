@@ -29,9 +29,10 @@ export const article: RatgeberArticle = {
   slug: "haus-verkaufen-einer-will-nicht",
   category: "Trennung & Scheidung",
   title: "Haus verkaufen, aber einer will nicht: Was Miteigentümer tun können",
-  metaTitle: "Haus verkaufen, einer will nicht: Optionen für Miteigentümer",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  metaTitle: "Haus geerbt, einer will nicht verkaufen – was tun?",
   description:
-    "Haus verkaufen, aber einer will nicht? Optionen für Erbengemeinschaft, Scheidung und Miteigentümer: Einigung, Auszahlung, Anteilsverkauf, Versteigerung.",
+    "Ein Miterbe blockiert den Verkauf? Die drei realistischen Auswege ohne Teilungsversteigerung, mit Ablauf, Kosten und Zeitrahmen.",
   eyebrow: "Ratgeber · Trennung & Erbe",
   updated: "2026-11-08",
   published: "2026-10-16",
@@ -104,7 +105,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/erbengemeinschaft-blockade). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht).",
+      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/geschwister-streiten-ums-erbe). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht).",
     },
     { type: "heading", text: "Scheidung und Trennung: Haus verkaufen, wenn einer nicht will" },
     {
@@ -121,7 +122,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/ratgeber/haus-bei-scheidung); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung).",
+      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/scheidungsmediation); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung).",
     },
     { type: "heading", text: "Zwei Eigentümer, einer will nicht verkaufen: Miteigentum allgemein" },
     {
@@ -286,12 +287,10 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Muss ich bei Trennung das Haus verkaufen?", href: "/ratgeber/haus-bei-scheidung" },
-    { label: "Erbengemeinschaft: Einer blockiert – was jetzt?", href: "/ratgeber/erbengemeinschaft-blockade" },
+    { label: "Muss ich bei Trennung das Haus verkaufen?", href: "/scheidungsmediation" },
     { label: "Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
     { label: "Erbschaft & Familie: Mediation im Überblick", href: "/konflikte/erbschaft" },
     { label: "Scheidungsfolgenvereinbarung (Scheidungsvertrag)", href: "/ratgeber/scheidungsfolgenvereinbarung" },
-    { label: "Vermögen aufteilen bei Scheidung", href: "/ratgeber/vermoegensauseinandersetzung" },
     { label: "Geschwister streiten ums Erbe – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },
     { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },
   ],

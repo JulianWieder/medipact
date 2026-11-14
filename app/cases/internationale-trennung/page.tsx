@@ -22,7 +22,7 @@ export default function Page() {
       ]}
       relatedCases={[
         { label: "Alexa & David", href: "/cases/trennung-patchwork-familie" },
-        { label: "Rolf & Helga", href: "/cases/trennung-nach-langer-ehe" },
+        { label: "Rolf & Helga", href: "/scheidungsmediation" },
       ]}
       faq={[
         {

@@ -128,7 +128,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Heckenstreitigkeiten haben einen niedrigen Streitwert und eine hohe emotionale Aufladung. Das ist die schlechteste Kombination für ein Gerichtsverfahren: Die Kosten stehen in keinem Verhältnis zum Gegenstand, und am Ende wohnen Sie weiter nebeneinander, mit einem Urteil zwischen sich. Dasselbe gilt, wenn der [Nachbar zu laut](/ratgeber/nachbar-laerm-was-tun) ist.",
+      text: "Heckenstreitigkeiten haben einen niedrigen Streitwert und eine hohe emotionale Aufladung. Das ist die schlechteste Kombination für ein Gerichtsverfahren: Die Kosten stehen in keinem Verhältnis zum Gegenstand, und am Ende wohnen Sie weiter nebeneinander, mit einem Urteil zwischen sich. Dasselbe gilt, wenn der [Nachbar zu laut](/konflikte/nachbarschaft) ist.",
     },
     {
       type: "paragraph",
@@ -182,8 +182,6 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Kostenloses Konflikt-Logbuch: Fristen festhalten", href: "/konflikt-logbuch" },
-    { label: "Der Nachbar ist zu laut – was tun?", href: "/ratgeber/nachbar-laerm-was-tun" },
-    { label: "Nachbarschaftsstreit schlichten", href: "/ratgeber/nachbarschaftsstreit-was-tun" },
     { label: "Streit in der Eigentümergemeinschaft lösen", href: "/ratgeber/weg-streit-mediation" },
     { label: "Nachbarschaft: Mediation im Überblick", href: "/konflikte/nachbarschaft" },
   ],

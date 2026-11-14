@@ -16,12 +16,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const article = ratgeberBySlug[slug];
   if (!article) return {};
-  return pageMetadata({
+  const meta = pageMetadata({
     title: article.metaTitle,
     description: article.description,
     path: `/ratgeber/${article.slug}`,
     type: "article",
   });
+  return article.noindex ? { ...meta, robots: { index: false, follow: true } } : meta;
 }
 
 export default async function RatgeberArtikelPage({

@@ -19,9 +19,10 @@ import { LOGBUCH_WEB_URL } from "@/lib/logbuchApp";
 export const metadata: Metadata = pageMetadata({
   // 07.09.2026: Position 6,7 bei 3,4 % CTR. "dokumentieren" beschreibt Arbeit,
   // die der Suchende leisten soll – der Title nennt jetzt das Ergebnis.
-  title: "Konflikt-Logbuch: Ihre Chronologie, kostenlos | medipact",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  title: "Konflikt-Logbuch: Streit sachlich dokumentieren",
   description:
-    "Wer wann was gesagt hat – lückenlos festgehalten, dauerhaft kostenlos. Ihre Chronologie als Basis fürs klärende Gespräch, für Mediation oder Gericht.",
+    "Vorfälle, Absprachen und Eskalationen strukturiert festhalten – als Grundlage für eine Einigung oder, wenn nötig, für den Anwalt.",
   path: "/konflikt-logbuch",
 });
 
@@ -424,9 +425,6 @@ export default function KonfliktLogbuchPage() {
               <Link href="/ratgeber/konflikt-dokumentieren" className="font-semibold text-accent-600 hover:text-accent-700">
                 Ratgeber: Konflikt richtig dokumentieren →
               </Link>
-              <Link href="/ratgeber/konflikt-journal" className="font-semibold text-accent-600 hover:text-accent-700">
-                Ratgeber: Konflikt-Journal führen →
-              </Link>
               <Link href="/ratgeber/schwelender-konflikt" className="font-semibold text-accent-600 hover:text-accent-700">
                 Ratgeber: Schwelenden Konflikt beobachten →
               </Link>
@@ -434,7 +432,7 @@ export default function KonfliktLogbuchPage() {
               <Link href="/ratgeber/mobbing-tagebuch-fuehren" className="font-semibold text-accent-600 hover:text-accent-700">
                 Mobbing-Tagebuch mit Vorlage →
               </Link>
-              <Link href="/ratgeber/nachbar-laerm-was-tun" className="font-semibold text-accent-600 hover:text-accent-700">
+              <Link href="/konflikte/nachbarschaft" className="font-semibold text-accent-600 hover:text-accent-700">
                 Lärmprotokoll führen →
               </Link>
               <Link href="/ratgeber/sorgerecht-und-umgangsrecht" className="font-semibold text-accent-600 hover:text-accent-700">

@@ -23,32 +23,11 @@ type CaseCard = {
 
 const trennungCases: CaseCard[] = [
   {
-    slug: "trennung-mit-kindern",
-    title: "Maria & Thomas",
-    titleHighlight: "Trennung mit 2 Kindern",
-    intro:
-      "Verheiratet 12 Jahre, 2 Kinder. Mit Mediation: Lösung in 5 Monaten statt 3 Jahre Gericht.",
-  },
-  {
     slug: "trennung-patchwork-familie",
     title: "Alexa & David",
     titleHighlight: "Mit neuem Partner & Stiefkind",
     intro:
       "Neue Partnerschaft, neue Fragen: Wer macht was? Lösung in 4 Monaten ohne Gericht.",
-  },
-  {
-    slug: "trennung-vermoegen-aufteilen",
-    title: "Peter & Sarah",
-    titleHighlight: "Hohes Vermögen, komplexe Aufteilung",
-    intro:
-      "Haus, Ersparnisse, Rentenpunkte. Gericht kostet €45k+ — Mediation: €1.500, schneller, transparenter.",
-  },
-  {
-    slug: "trennung-nach-langer-ehe",
-    title: "Rolf & Helga",
-    titleHighlight: "Nach 38 Jahren Ehe",
-    intro:
-      "Beamten-Pension trifft geringe Rentenansprüche. Klarheit in 6 Monaten statt 2+ Jahre Verfahren.",
   },
   {
     slug: "trennung-gemeinsame-firma",
@@ -99,13 +78,6 @@ const geschaeftCases: CaseCard[] = [
       "Je 50% der Anteile, zwei Strategien, komplette Blockade. Gelöst in 3 Monaten — Firma und Freundschaft intakt.",
   },
   {
-    slug: "team-konflikt",
-    title: "Vertrieb gegen Entwicklung",
-    titleHighlight: "Ein Teamkonflikt legt den Mittelständler lahm",
-    intro:
-      "Krankmeldungen, drei Kündigungen, verhärtete Fronten. Nach 6 Wochen Teammediation: wieder arbeitsfähig.",
-  },
-  {
     slug: "b2b-projektstreit",
     title: "Maschinenbauer & IT-Dienstleister",
     titleHighlight: "ERP-Projekt vor dem Scherbenhaufen",
@@ -116,25 +88,11 @@ const geschaeftCases: CaseCard[] = [
 
 const nachbarschaftCases: CaseCard[] = [
   {
-    slug: "nachbarschaft-laerm",
-    title: "Familie Schneider",
-    titleHighlight: "Nächtlicher Lärm – wie viel ist zumutbar?",
-    intro:
-      "Laute Musik bis spät in die Nacht, schon mehrfach die Polizei involviert. Beide Seiten fühlen sich im Recht.",
-  },
-  {
     slug: "nachbarschaft-zaun",
     title: "Familien Krüger & Hoffmann",
     titleHighlight: "Zaun auf der Grenze",
     intro:
       "Ein neuer Zaun, zwei überzeugte Parteien. Wer hat recht — und wie geht es weiter?",
-  },
-  {
-    slug: "nachbarschaft-parken",
-    title: "Herr Wagner & Frau Lehmann",
-    titleHighlight: "Parkplatz blockiert",
-    intro:
-      "Täglich blockierte Einfahrt, eskalierende Vorwürfe. Der Konflikt ist längst persönlich geworden.",
   },
 ];
 

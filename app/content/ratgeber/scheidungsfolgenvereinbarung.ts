@@ -283,10 +283,7 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Trennungsvereinbarung: was hineingehört", href: "/ratgeber/trennungsvereinbarung" },
-    { label: "Scheidung ohne Anwalt: geht das?", href: "/ratgeber/scheidung-ohne-anwalt" },
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
-    { label: "Vermögen aufteilen bei Scheidung", href: "/ratgeber/vermoegensauseinandersetzung" },
-    { label: "Haus verkaufen bei Scheidung oder Trennung", href: "/ratgeber/haus-bei-scheidung" },
     { label: "Trennungsjahr nachweisen", href: "/ratgeber/trennungsjahr-nachweisen" },
     { label: "Sorgerecht und Umgangsrecht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Was kostet ein Mediator bei der Scheidung?", href: "/ratgeber/scheidung-mediator-kosten" },

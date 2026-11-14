@@ -7,9 +7,10 @@ import erbschaftTisch from "@/fotos/erbschaft-tisch.jpg";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Erbschaftsstreit lösen: fair einigen ohne Gericht | medipact",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  title: "Erbstreit schlichten: Wege für Erbengemeinschaften",
   description:
-    "Streit ums Erbe belastet die Familie. Mediation klärt Erbschaftskonflikte strukturiert und fair – bevor Anwalt und Gericht nötig werden. Jetzt starten.",
+    "Blockade in der Erbengemeinschaft auflösen – ohne Anwalt, ohne Gericht. Übersicht aller Wege, mit Kosten und Dauer im Vergleich.",
   path: "/konflikte/erbschaft",
 });
 
@@ -82,7 +83,6 @@ export default function ErbschaftPage() {
         einordnung
         relatedCases={[
           { label: "Ratgeber: Geschwister streiten ums Erbe", href: "/ratgeber/geschwister-streiten-ums-erbe" },
-          { label: "Ratgeber: Erbengemeinschaft blockiert", href: "/ratgeber/erbengemeinschaft-blockade" },
           { label: "Ratgeber: Erbstreit lösen ohne Gericht", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
           { label: "Ratgeber: Pflichtteil per Mediation einfordern", href: "/ratgeber/pflichtteil-einfordern" },
           { label: "Geschwister-Streit ums Haus", href: "/cases/erbstreit-haus-geschwister" },

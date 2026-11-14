@@ -295,7 +295,6 @@ export const article: RatgeberArticle = {
     { label: "Gericht oder Mediation – was ist sinnvoller?", href: "/ratgeber/gericht-oder-mediation" },
     { label: "Konflikt dokumentieren: Worauf es ankommt", href: "/ratgeber/konflikt-dokumentieren" },
     { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
-    { label: "Scheidung ohne Rosenkrieg", href: "/ratgeber/scheidung-ohne-rosenkrieg" },
     { label: "Ich will mich trennen – was jetzt?", href: "/ratgeber/ich-will-mich-trennen" },
   ],
 };

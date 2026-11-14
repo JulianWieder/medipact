@@ -21,7 +21,7 @@ export default function Page() {
         { label: "Gesellschafterstreit" },
       ]}
       relatedCases={[
-        { label: "Teamkonflikt im Mittelstand", href: "/cases/team-konflikt" },
+        { label: "Teamkonflikt im Mittelstand", href: "/ratgeber/wirtschaftsmediation" },
         { label: "ERP-Projektstreit", href: "/cases/b2b-projektstreit" },
         { label: "Carla & Marco: Trennung mit GmbH", href: "/cases/trennung-gemeinsame-firma" },
       ]}

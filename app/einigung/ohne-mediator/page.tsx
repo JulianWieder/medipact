@@ -6,9 +6,10 @@ import gespraechPhoto from "@/fotos/medi_gespraech.jpg";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Mediation ohne Mediator: Was geht und was nicht | medipact",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  title: "Einigung ohne Mediator: selbst strukturiert verhandeln",
   description:
-    "Konflikt online klären ohne Mediator und ohne Anwalt: Was der geführte Prozess allein leistet – und die fünf Fälle, in denen ein Mensch übernehmen muss.",
+    "Kein Mediator, kein Gericht: ein geführter Ablauf, mit dem zwei Parteien allein zu einer belastbaren Vereinbarung kommen.",
   path: "/einigung/ohne-mediator",
 });
 
@@ -37,8 +38,8 @@ export default function OhneMediatorPage() {
           { label: "Ohne Mediator" },
         ]}
         relatedCases={[
-          { label: "Nachbarschaft: Lärm", href: "/cases/nachbarschaft-laerm" },
-          { label: "Trennung mit Kindern", href: "/cases/trennung-mit-kindern" },
+          { label: "Nachbarschaft: Lärm", href: "/konflikte/nachbarschaft" },
+          { label: "Trennung mit Kindern", href: "/scheidungsmediation" },
           { label: "Streit ums Testament", href: "/cases/streit-ums-testament" },
         ]}
       />

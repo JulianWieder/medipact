@@ -86,7 +86,7 @@ export default function OdrPage() {
         mediatorHinweis
         relatedCases={[
           { label: "Gesellschafter-Patt", href: "/cases/gesellschafter-streit" },
-          { label: "Teamkonflikt im Mittelstand", href: "/cases/team-konflikt" },
+          { label: "Teamkonflikt im Mittelstand", href: "/ratgeber/wirtschaftsmediation" },
           { label: "B2B-Projektstreit", href: "/cases/b2b-projektstreit" },
           { label: "Ratgeber: Kündigung ohne Gericht", href: "/ratgeber/kuendigung-ohne-gericht" },
           { label: "Preise für Unternehmen", href: "/preise" },

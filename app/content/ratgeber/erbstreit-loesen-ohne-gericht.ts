@@ -24,9 +24,10 @@ export const article: RatgeberArticle = {
   slug: "erbstreit-loesen-ohne-gericht",
   category: "Familie & Erbe",
   title: "Erbstreit lösen ohne Gericht",
-  metaTitle: "Erbstreit ohne Gericht lösen: Wege für Erbengemeinschaften",
+  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
+  metaTitle: "Erbstreit ohne Gericht lösen: 5 Wege zur Einigung",
   description:
-    "Erbstreit ohne Gericht: wie eine Erbengemeinschaft Streit schlichtet – Mediation, Notar, Schiedsverfahren statt Teilungsversteigerung. Ablauf und Kosten.",
+    "Teilungsversteigerung vermeiden: So einigen sich Erbengemeinschaften ohne Klage – mit Ablauf, Fristen und was jeder Weg kostet.",
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-11-08",
   readingMinutes: 9,
@@ -92,7 +93,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "In der Erbengemeinschaft gehört der Nachlass allen gemeinsam. Über die laufende Verwaltung – Reparaturen, Vermietung, Nebenkosten – entscheidet die Mehrheit nach Erbquoten; für die endgültige Aufteilung müssen dagegen alle zustimmen. Genau deshalb kann eine einzige Person die Auseinandersetzung blockieren. Wie man mit einer solchen Blockade umgeht, beschreibt der Ratgeber [Erbengemeinschaft: Einer blockiert](/ratgeber/erbengemeinschaft-blockade); geht es um eine Immobilie, lesen Sie [Haus verkaufen, aber einer will nicht](/ratgeber/haus-verkaufen-einer-will-nicht).",
+      text: "In der Erbengemeinschaft gehört der Nachlass allen gemeinsam. Über die laufende Verwaltung – Reparaturen, Vermietung, Nebenkosten – entscheidet die Mehrheit nach Erbquoten; für die endgültige Aufteilung müssen dagegen alle zustimmen. Genau deshalb kann eine einzige Person die Auseinandersetzung blockieren. Wie man mit einer solchen Blockade umgeht, beschreibt der Ratgeber [Erbengemeinschaft: Einer blockiert](/ratgeber/geschwister-streiten-ums-erbe); geht es um eine Immobilie, lesen Sie [Haus verkaufen, aber einer will nicht](/ratgeber/haus-verkaufen-einer-will-nicht).",
     },
     {
       type: "paragraph",
@@ -235,7 +236,6 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Geschwister streiten ums Erbe – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },
-    { label: "Erbengemeinschaft: Einer blockiert", href: "/ratgeber/erbengemeinschaft-blockade" },
     { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },
     { label: "Erbschaft & Familie: Mediation im Überblick", href: "/konflikte/erbschaft" },
     { label: "Pflichtteil: streiten oder verhandeln?", href: "/ratgeber/pflichtteil-einfordern" },

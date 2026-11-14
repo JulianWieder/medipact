@@ -109,12 +109,6 @@ export default function Header() {
               icon: "home",
             },
             {
-              label: t("konflikteMietverhaeltnis"),
-              href: "/konflikte/mietverhaeltnis",
-              desc: t("konflikteMietverhaeltnisDesc"),
-              icon: "file",
-            },
-            {
               label: t("konflikteVerbraucher"),
               href: "/konflikte/verbraucher",
               desc: t("konflikteVerbraucherDesc"),
@@ -204,12 +198,6 @@ export default function Header() {
               icon: "euro",
             },
             {
-              label: t("methodeAbgleich"),
-              href: "/einigung/abgleich",
-              desc: t("methodeAbgleichDesc"),
-              icon: "scale",
-            },
-            {
               label: t("methodeOhneMediator"),
               href: "/einigung/ohne-mediator",
               desc: t("methodeOhneMediatorDesc"),
@@ -219,10 +207,6 @@ export default function Header() {
         },
       ],
       footer: [
-        {
-          label: t("methodeGleichbehandlung"),
-          href: "/einigung/gleichbehandlung",
-        },
         { label: t("kostenrechner"), href: "/kostenrechner" },
         { label: t("eignungscheck"), href: "/eignungscheck" },
       ],

@@ -159,7 +159,6 @@ export const article: RatgeberArticle = {
     { label: "Kostenrechner: Gericht oder Einigung?", href: "/kostenrechner?art=trennung" },
     { label: "Trennungsvereinbarung: was hineingehört", href: "/ratgeber/trennungsvereinbarung" },
     { label: "Trennungsjahr: Wie weist man es nach?", href: "/ratgeber/trennungsjahr-nachweisen" },
-    { label: "Muss ich bei der Scheidung das Haus verkaufen?", href: "/ratgeber/haus-bei-scheidung" },
     { label: "„Ich will mich trennen“ aussprechen", href: "/ratgeber/ich-will-mich-trennen" },
     { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
   ],

@@ -607,7 +607,7 @@ export const KONFLIKTARTEN: readonly KonfliktartInfo[] = [
     preis: 49,
     proPartei: true,
     gerichtssatz: SAETZE.gerichtZivil,
-    href: "/konflikte/mietverhaeltnis",
+    href: "/konflikte/nachbarschaft",
     // Streitwert-Vorbelegung an der häufigsten Konstellation: eine strittige
     // Nebenkostennachzahlung. Bei Streit über Bestand oder Dauer des Miet-
     // verhältnisses bemisst § 41 GKG den Wert dagegen am Entgelt für den
