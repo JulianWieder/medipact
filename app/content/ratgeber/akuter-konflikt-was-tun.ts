@@ -8,9 +8,10 @@ export const article: RatgeberArticle = {
   slug: "akuter-konflikt-was-tun",
   category: "Mediation",
   title: "Akuter Konflikt: Was Sie jetzt tun sollten – und was nicht",
-  metaTitle: "Akuter Konflikt: Was tun, wenn es eskaliert? | medipact",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "Akuter Konflikt: Was tun in den ersten 48 Stunden?",
   description:
-    "Akuter Konflikt, der Streit eskaliert gerade? Ruhe bewahren, nichts Unumkehrbares tun, sofort dokumentieren – und die nächsten Schritte klug wählen.",
+    "Der Streit eskaliert gerade? 3 Regeln für jetzt: nichts Unumkehrbares tun, sofort dokumentieren, nicht verbreitern – plus Checkliste für 48 Stunden.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-10-31",
   readingMinutes: 8,

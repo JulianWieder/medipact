@@ -11,9 +11,10 @@ export const article: RatgeberArticle = {
   slug: "was-ist-ein-mediator",
   category: "Mediation",
   title: "Was ist ein Mediator? Aufgaben, Rolle und Ausbildung",
-  metaTitle: "Was ist ein Mediator? Aufgaben und Rolle | medipact",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "Was ist ein Mediator? Aufgaben, Pflichten, Ausbildung",
   description:
-    "Was macht ein Mediator? Rolle, Aufgaben und Grenzen im Konflikt, der Unterschied zum Richter oder Anwalt und woran Sie einen guten Mediator erkennen.",
+    "Was macht ein Mediator – und was nicht? Rolle und Pflichten nach dem Mediationsgesetz, Unterschied zu Richter und Anwalt, 130 Stunden Ausbildung.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-09",
   readingMinutes: 9,

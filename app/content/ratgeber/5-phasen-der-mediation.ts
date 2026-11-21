@@ -19,9 +19,10 @@ export const article: RatgeberArticle = {
   // "mediationsprozess"). Title und Description nehmen das auf, die Zahl 5
   // bleibt vorne; zwei FAQs beantworten die Ablauf-Frage wörtlich
   // (FAQPage-JSON-LD erzeugt RatgeberArtikelTemplate automatisch).
-  metaTitle: "5 Phasen der Mediation: So läuft eine Mediation ab",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "5 Phasen der Mediation: Ablauf mit Tabelle und Beispiel",
   description:
-    "Wie läuft eine Mediation ab? Die 5 Phasen des Mediationsprozesses von der Einleitung bis zur Vereinbarung – mit Ziel je Phase, Tabelle und Praxisbeispiel.",
+    "Wie läuft eine Mediation ab? Die 5 Phasen nach Besemer von der Einleitung bis zur Vereinbarung – Ziel und Leitfrage je Phase, plus das 7-Phasen-Modell.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-08",
   readingMinutes: 8,

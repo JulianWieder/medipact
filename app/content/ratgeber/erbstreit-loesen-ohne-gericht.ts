@@ -24,10 +24,10 @@ export const article: RatgeberArticle = {
   slug: "erbstreit-loesen-ohne-gericht",
   category: "Familie & Erbe",
   title: "Erbstreit lösen ohne Gericht",
-  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
-  metaTitle: "Erbstreit ohne Gericht lösen: 5 Wege zur Einigung",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "Erbstreit ohne Gericht lösen: 5 Wege für Erbengemeinschaften",
   description:
-    "Teilungsversteigerung vermeiden: So einigen sich Erbengemeinschaften ohne Klage – mit Ablauf, Fristen und was jeder Weg kostet.",
+    "Erbengemeinschaft zerstritten? 5 Wege, den Streit ohne Gericht zu schlichten und die Teilungsversteigerung zu vermeiden. Mediation: 399 € pro Fall.",
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-11-08",
   readingMinutes: 9,

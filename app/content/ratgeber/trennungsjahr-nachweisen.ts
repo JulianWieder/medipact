@@ -17,9 +17,10 @@ export const article: RatgeberArticle = {
   slug: "trennungsjahr-nachweisen",
   category: "Trennung & Scheidung",
   title: "Trennungsjahr nachweisen: Wann es beginnt und wie es geht",
-  metaTitle: "Trennungsjahr nachweisen: So geht es | medipact",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "Trennungsjahr nachweisen: Ab wann es zählt und wie es geht",
   description:
-    "Trennungsjahr nachweisen ohne Behörde: wann es beginnt, wie Sie es belegen und warum das Datum bares Geld wert ist.",
+    "Ab wann läuft das Trennungsjahr – und wie belegen Sie den Beginn ohne Behörde? Was bei Versöhnungsversuchen gilt und warum das Datum bares Geld wert ist.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-10-31",
   published: "2026-07-31",

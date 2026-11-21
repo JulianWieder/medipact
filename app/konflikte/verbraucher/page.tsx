@@ -6,10 +6,11 @@ import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
 import verbraucherPhoto from "@/fotos/kosten.jpg";
 import { pageMetadata } from "@/lib/seo";
 
+// 21.11.2026: Snippet neu (GSC: Pos 9,3, 0 Klicks), Inhalt unverändert.
 export const metadata: Metadata = pageMetadata({
-  title: "Handwerker- & Verbraucherstreit lösen | medipact",
+  title: "Streit mit Handwerker oder Händler lösen – ohne Gericht",
   description:
-    "Strittige Rechnung, Mängel oder Leistung nicht erbracht? Online-Mediation ab 49 € pro Partei – schneller und günstiger als Gericht. Jetzt klären.",
+    "Strittige Rechnung, Mängel, Leistung nicht erbracht? Online-Mediation ab 49 € pro Partei – ohne Klage, mit schriftlicher Vereinbarung am Ende.",
   path: "/konflikte/verbraucher",
 });
 

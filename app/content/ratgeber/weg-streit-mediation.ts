@@ -21,9 +21,10 @@ export const article: RatgeberArticle = {
   slug: "weg-streit-mediation",
   category: "Nachbarschaft",
   title: "WEG-Streit: Konflikt in der Eigentümergemeinschaft lösen",
-  metaTitle: "WEG-Streit lösen: Beschluss, Kosten, Verwalter | medipact",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "WEG-Streit lösen: Beschluss, Kosten, Verwalter – ab 49 €",
   description:
-    "WEG-Streit um Beschlüsse, Kosten, Verwalter oder Sondernutzung? Wie Mediation Anfechtungsklagen vermeidet – Ablauf, Kosten, Grenzen.",
+    "Streit in der Eigentümergemeinschaft um Beschlüsse, Kosten oder Verwalter? Wie Mediation eine Anfechtungsklage vermeidet – ab 49 € pro Partei.",
   eyebrow: "Ratgeber · Nachbarschaft",
   updated: "2026-10-31",
   readingMinutes: 8,

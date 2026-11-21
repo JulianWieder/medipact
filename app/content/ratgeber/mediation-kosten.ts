@@ -24,13 +24,14 @@ export const article: RatgeberArticle = {
   // kosten" (83), "mediator kosten" (63) hatten keine passende Seite. Diese Seite
   // steht auf Pos 30 und uebernimmt die Kostenantwort; metaTitle traegt jetzt die
   // Mediation-Frage, die H1 bleibt bei der Mediator-Frage (beste Query der Seite).
-  metaTitle: "Was kostet eine Mediation? Kosten & Stundensätze | medipact",
+  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
+  metaTitle: "Was kostet eine Mediation? Stundensätze und Gesamtkosten",
   // Die Description trägt bewusst konkrete Zahlen: Wer "was kostet ein
   // mediator pro stunde" googelt, sucht einen Betrag. Ein Snippet ohne Zahl
   // verliert den Klick an Wettbewerber, die eine nennen — bei 32
   // Impressionen und 1 Klick war genau das der Fall.
   description:
-    "Was kostet eine Mediation? Gesamtkosten, übliche Stundensätze von 150–250 € und Pauschalen im Überblick – online bei medipact ab 49 € pro Partei.",
+    "Mediation nach Stunden: meist 2.000–5.000 € für beide zusammen, bei 150–250 € pro Stunde. Wer zahlt, was Gericht kostet – Festpreise ab 49 € pro Partei.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-10-16",
   readingMinutes: 8,
