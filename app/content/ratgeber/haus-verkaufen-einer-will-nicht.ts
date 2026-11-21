@@ -19,6 +19,16 @@
 // Erb-Detailfragen bleiben trotzdem in erbengemeinschaft-blockade bzw. der
 // Erb-Zielseite erbstreit-loesen-ohne-gericht.
 //
+// 21.11.2026 – GSC 3 Monate: Cluster mit 65 Queries, ~970 Impr, Pos 51,
+// 0 Klicks. Der Title "Haus geerbt, einer will nicht verkaufen" verengte auf
+// Erbe, die meisten Impressionen kommen aber aus der neutralen Formulierung
+// ("zwei eigentümer einer will nicht verkaufen", "einer will haus verkaufen
+// anderer nicht", "miteigentümer will nicht verkaufen"). Title deshalb
+// neutral, Erbengemeinschaft und Scheidung in der Description. FAQ um
+// "kann mein mann mich zwingen …" und "einer will verkaufen, der andere
+// nicht" ergänzt. Reine Immobilien-Queries (Hausanteil, halbes Haus) nur im
+// Abschnitt "Haushälfte verkaufen" mitgenommen, nicht gezielt bedient.
+//
 // Rechtliches (Teilungsversteigerung, Zustimmungserfordernis bei
 // Zugewinngemeinschaft, einstweilige Einstellung) bewusst allgemein und ohne
 // Fristen formuliert. Vor Veröffentlichung juristisch gegenlesen.
@@ -29,12 +39,12 @@ export const article: RatgeberArticle = {
   slug: "haus-verkaufen-einer-will-nicht",
   category: "Trennung & Scheidung",
   title: "Haus verkaufen, aber einer will nicht: Was Miteigentümer tun können",
-  // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
-  metaTitle: "Haus geerbt, einer will nicht verkaufen – was tun?",
+  // 21.11.2026: neutral statt "Haus geerbt" (siehe Kopfkommentar).
+  metaTitle: "Haus verkaufen, einer will nicht: 5 Wege aus der Blockade",
   description:
-    "Ein Miterbe blockiert den Verkauf? Die drei realistischen Auswege ohne Teilungsversteigerung, mit Ablauf, Kosten und Zeitrahmen.",
+    "Haus verkaufen, aber einer will nicht? Was in der Erbengemeinschaft, bei Scheidung und unter zwei Eigentümern gilt – Auszahlung, Anteil, Versteigerung.",
   eyebrow: "Ratgeber · Trennung & Erbe",
-  updated: "2026-11-08",
+  updated: "2026-11-21",
   published: "2026-10-16",
   readingMinutes: 14,
   intro:
@@ -105,7 +115,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/geschwister-streiten-ums-erbe). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht).",
+      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/geschwister-streiten-ums-erbe). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht). Wenn alle Erben eine Einigung versuchen wollen: [Verfahren starten – Erbschaftsmediation](/konflikte/erbschaft).",
     },
     { type: "heading", text: "Scheidung und Trennung: Haus verkaufen, wenn einer nicht will" },
     {
@@ -122,7 +132,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/scheidungsmediation); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung).",
+      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/scheidungsmediation); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung). Wenn beide eine Einigung versuchen wollen: [Verfahren starten – Scheidungsmediation](/scheidungsmediation).",
     },
     { type: "heading", text: "Zwei Eigentümer, einer will nicht verkaufen: Miteigentum allgemein" },
     {
@@ -220,16 +230,26 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Trennung: Haus, Unterhalt und Vermögen in einem Verfahren regeln",
+      text: "Verfahren starten: Haus, Unterhalt und Vermögen bei Trennung gemeinsam regeln",
       href: "/scheidungsmediation",
     },
     {
       type: "cta",
-      text: "Erbengemeinschaft: das Elternhaus gemeinsam regeln",
+      text: "Verfahren starten: das Elternhaus in der Erbengemeinschaft gemeinsam regeln",
       href: "/konflikte/erbschaft",
     },
   ],
   faq: [
+    {
+      question: "Einer will das Haus verkaufen, der andere nicht – was tun?",
+      answer:
+        "Verkaufen können nur alle Eigentümer gemeinsam, zwingen kann aber auch keiner den anderen, dauerhaft Miteigentümer zu bleiben. Die Wege sind Auszahlung, gemeinsamer Verkauf zu einem späteren Zeitpunkt, Verkauf des eigenen Anteils oder als letztes Mittel die Teilungsversteigerung. Zuerst lohnt es sich zu klären, warum der andere nicht verkaufen will.",
+    },
+    {
+      question: "Kann mein Mann mich zwingen, das Haus zu verkaufen?",
+      answer:
+        "Zu Ihrer Unterschrift unter einen Kaufvertrag nicht, wenn Sie beide im Grundbuch stehen. Er kann aber die Teilungsversteigerung beantragen; im gesetzlichen Güterstand braucht er dafür unter Umständen Ihre Zustimmung, wenn das Haus fast sein ganzes Vermögen ist. Gehört das Haus ihm allein, gilt diese Zustimmungsfrage für den Verkauf selbst. Lassen Sie Ihre Lage anwaltlich prüfen.",
+    },
     {
       question: "Erbengemeinschaft: Haus verkaufen, einer will nicht – was tun?",
       answer:

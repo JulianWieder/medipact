@@ -42,7 +42,7 @@ export const article: RatgeberArticle = {
   blocks: [
     {
       type: "paragraph",
-      text: "Meistens gehört das Haus beiden je zur Hälfte. Damit gilt: Keiner kann allein verkaufen, und keiner kann den anderen zum Verkauf zwingen. Diese Blockade ist zunächst ein Schutz – sie wird nur dann zum Problem, wenn die Einigung ausbleibt.",
+      text: "Meistens gehört das Haus beiden je zur Hälfte. Damit gilt: Keiner kann allein verkaufen, und keiner kann den anderen zum Verkauf zwingen. Diese Blockade ist zunächst ein Schutz – sie wird nur dann zum Problem, wenn die Einigung ausbleibt. Was dann gilt, beschreibt der Ratgeber [Haus verkaufen, wenn einer nicht will](/ratgeber/haus-verkaufen-einer-will-nicht).",
     },
     {
       type: "heading",
@@ -216,7 +216,7 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Haus verkaufen, aber einer will nicht – was tun?", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
+    { label: "Scheidung: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
     { label: "Scheidungsfolgenvereinbarung: Inhalt und Kosten", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Wer muss bei einer Trennung aus der Wohnung?", href: "/ratgeber/wer-muss-aus-der-wohnung" },
