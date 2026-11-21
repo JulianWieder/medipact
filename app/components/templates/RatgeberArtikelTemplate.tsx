@@ -137,7 +137,7 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
             {article.blocks.map((block, i) => {
               if (block.type === "heading") {
                 return (
-                  <h2 key={i} className="heading-2 mt-12 first:mt-0 scroll-mt-24">
+                  <h2 key={i} id={block.id} className="heading-2 mt-12 first:mt-0 scroll-mt-24">
                     {block.text}
                   </h2>
                 );

@@ -24,8 +24,8 @@ export const article: RatgeberArticle = {
   description:
     "Wie läuft eine Mediation ab? Die 5 Phasen nach Besemer von der Einleitung bis zur Vereinbarung – Ziel und Leitfrage je Phase, plus das 7-Phasen-Modell.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-08",
-  readingMinutes: 8,
+  updated: "2026-11-21",
+  readingMinutes: 11,
   intro:
     "Die 5 Phasen der Mediation sind der Standard-Ablauf jedes Mediationsverfahrens: Einleitung, Themensammlung, Interessenklärung, Lösungssuche und Abschlussvereinbarung. Zählt man Vorbereitung und Umsetzung dazu, ergibt sich das ausführlichere 7-Phasen-Modell – gemeint ist derselbe Prozess. Dieser Ablauf gibt dem Gespräch Struktur und sorgt dafür, dass am Ende eine tragfähige Lösung steht statt eines neuen Streits.",
   blocks: [
@@ -103,6 +103,54 @@ export const article: RatgeberArticle = {
         "Freiwilligkeit und Vertraulichkeit werden zugesichert",
         "Eine Mediationsvereinbarung kann unterzeichnet werden",
       ],
+    },
+    // 21.11.2026: Beispiel-Einleitung ergänzt (Wunsch: typischer Ablauf zum
+    // Mitlesen). Fiktiver Fall, Namen erfunden. Die Kurzfassung in
+    // was-ist-mediation verlinkt hierher, deshalb die feste id.
+    {
+      type: "heading",
+      id: "beispiel-einleitung",
+      text: "Beispiel: So klingt die Einleitung einer Mediation",
+    },
+    {
+      type: "paragraph",
+      text: "Wie die Einleitung praktisch aussieht, zeigt ein erfundener, aber typischer Fall: Frau Weber und Herr Berger wohnen im selben Mietshaus. Nach einem lauten Streit im Treppenhaus haben beide einer Mediation zugestimmt. So oder ähnlich eröffnet eine Mediatorin oder ein Mediator die erste Sitzung, Schritt für Schritt.",
+    },
+    {
+      type: "paragraph",
+      text: "1. Begrüßung und Würdigung. „Guten Tag, Frau Weber, guten Tag, Herr Berger. Schön, dass Sie beide gekommen sind. Nach dem, was im Treppenhaus passiert ist, ist das nicht selbstverständlich, und ich sehe darin schon einen ersten Schritt.“ Die Würdigung ist kein Höflichkeitsritual. Beide haben sich überwunden, und das auszusprechen nimmt dem Anfang etwas von seiner Anspannung.",
+    },
+    {
+      type: "paragraph",
+      text: "2. Die Rolle des Mediators. „Kurz zu meiner Rolle: Ich bin allparteilich. Das heißt, ich bin für Sie beide gleichermaßen da und werde nicht beurteilen, wer recht hat. Ich treffe auch keine Entscheidungen. Meine Aufgabe ist, das Gespräch so zu strukturieren, dass jeder von Ihnen gehört wird und Sie gemeinsam eine Lösung finden können.“",
+    },
+    {
+      type: "paragraph",
+      text: "3. Die Prinzipien. „Ein paar Grundsätze sind mir wichtig: Die Teilnahme ist freiwillig, Sie können die Mediation jederzeit beenden. Alles, was hier gesagt wird, bleibt vertraulich, auch gegenüber der Hausverwaltung, es sei denn, Sie vereinbaren etwas anderes. Und die Lösung entwickeln Sie selbst. Nur was Sie beide wirklich mittragen, kommt am Ende in eine Vereinbarung.“",
+    },
+    {
+      type: "paragraph",
+      text: "4. Der Ablauf. „Wir gehen in mehreren Schritten vor. Zuerst sammeln wir, welche Themen Ihnen wichtig sind. Dann schauen wir genauer hin, was hinter Ihren Standpunkten steckt. Danach entwickeln wir gemeinsam Lösungsideen, und am Ende halten wir fest, worauf Sie sich einigen. Für heute haben wir etwa 90 Minuten. Falls wir mehr Zeit brauchen, vereinbaren wir einen weiteren Termin.“ In diesen vier Sätzen stecken die Phasen, die in diesem Artikel folgen.",
+    },
+    {
+      type: "paragraph",
+      text: "5. Die Gesprächsregeln. „Damit das Gespräch gut gelingt, schlage ich zwei Regeln vor: Wir lassen einander ausreden, und jeder spricht möglichst von sich selbst, also davon, wie er etwas erlebt, statt dem anderen etwas vorzuwerfen. Es kann trotzdem mal emotional werden, das ist in Ordnung. Ich achte darauf, dass es fair bleibt. Können Sie beide diesen Regeln zustimmen? Möchten Sie noch etwas ergänzen?“ Danach wartet die Mediatorin, bis beide ausdrücklich zugestimmt haben, erst die eine Seite, dann die andere. Die Regeln gelten, weil beide Ja gesagt haben, nicht weil sie vorgegeben wurden.",
+    },
+    {
+      type: "paragraph",
+      text: "6. Offene Fragen klären. „Haben Sie noch Fragen zum Ablauf oder zu meiner Rolle, bevor wir starten?“ Wer hier nachfragt, etwa zu Kosten, Dauer oder zur Vertraulichkeit, ist nicht schwierig, sondern sorgfältig.",
+    },
+    {
+      type: "paragraph",
+      text: "7. Übergang zur Themensammlung. „Dann würde ich Sie bitten, mir nacheinander zu schildern, worum es aus Ihrer Sicht geht und was Sie heute besprechen möchten. Wer von Ihnen möchte beginnen? Der andere kommt danach genauso ausführlich zu Wort.“ Damit endet die Einleitung, und die nächste Phase beginnt.",
+    },
+    {
+      type: "callout",
+      text: "Die Einleitung dauert oft nur zehn bis fünfzehn Minuten, entscheidet aber viel: Wer erlebt, dass beide Seiten dieselben Regeln, dieselbe Redezeit und dieselbe Aufmerksamkeit bekommen, kann sich in den folgenden Phasen eher öffnen.",
+    },
+    {
+      type: "paragraph",
+      text: "Ein Hinweis zur Vertraulichkeit: Die Mediatorin selbst ist nach § 4 Mediationsgesetz zur Verschwiegenheit verpflichtet, mit wenigen gesetzlichen Ausnahmen, etwa wenn das Kindeswohl gefährdet ist. Ob auch die Beteiligten untereinander Stillschweigen bewahren, etwa gegenüber Hausverwaltung, Arbeitgeber oder Familie, legen sie selbst fest, meist in der Mediationsvereinbarung.",
     },
     { type: "heading", text: "Phase 3: Themensammlung" },
     {

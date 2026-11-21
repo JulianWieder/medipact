@@ -17,8 +17,8 @@ export const article: RatgeberArticle = {
   description:
     "Mediation einfach erklärt: Was sie bedeutet, wie ein Verfahren abläuft, wann es sich eignet und welche Vorteile es gegenüber dem Gericht hat.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-09",
-  readingMinutes: 9,
+  updated: "2026-11-21",
+  readingMinutes: 10,
   intro:
     "Die meisten Menschen suchen nicht nach „Mediation“, weil sie das Wort interessiert. Sie suchen danach, weil etwas festgefahren ist: Die Gespräche mit dem Ex-Partner enden jedes Mal im selben Vorwurf, die Schwester antwortet nicht mehr, der Geschäftspartner schreibt nur noch über seinen Anwalt. Mediation ist der Weg, einen solchen Konflikt außergerichtlich und einvernehmlich zu lösen – mit Unterstützung einer neutralen Person, aber in Ihrer eigenen Verantwortung. Dieser Artikel erklärt, was Mediation genau ist, wie sie abläuft, was das Gesetz dazu sagt und wann sie die bessere Wahl ist.",
   blocks: [
@@ -63,7 +63,32 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Den kompletten Ablauf erklären wir Schritt für Schritt im Artikel „Die Phasen der Mediation“.",
+      text: "Den kompletten Ablauf erklären wir Schritt für Schritt im Artikel [Die 5 Phasen der Mediation](/ratgeber/5-phasen-der-mediation).",
+    },
+    // 21.11.2026: typischer Beginn der ersten Sitzung als Kurzfassung. Das
+    // ausführliche Beispiel (mit wörtlichen Formulierungen) steht nur in
+    // 5-phasen-der-mediation#beispiel-einleitung, damit beide Artikel nicht
+    // denselben Text tragen.
+    { type: "heading", text: "So beginnt die erste Sitzung" },
+    {
+      type: "paragraph",
+      text: "Viele fragen sich vor allem, was sie im ersten Termin erwartet. Der Anfang folgt fast immer demselben Muster, egal ob es um eine Trennung, ein Erbe oder einen Streit im Treppenhaus geht:",
+    },
+    {
+      type: "list",
+      items: [
+        "Begrüßung und Würdigung: Die Mediatorin erkennt an, dass beide gekommen sind. Nach einem eskalierten Streit ist das schon ein erster Schritt.",
+        "Rolle: Sie erklärt, dass sie allparteilich ist, also für beide gleichermaßen da, und weder beurteilt, wer recht hat, noch etwas entscheidet.",
+        "Prinzipien: Die Teilnahme ist freiwillig und jederzeit beendbar, das Gesagte bleibt vertraulich, und in die Vereinbarung kommt nur, was beide mittragen.",
+        "Ablauf: Themen sammeln, die Interessen hinter den Standpunkten klären, Lösungen entwickeln, Einigung festhalten. Dazu der Zeitrahmen, etwa 90 Minuten, bei Bedarf ein weiterer Termin.",
+        "Gesprächsregeln: Ausreden lassen und von sich selbst sprechen statt Vorwürfe zu machen. Beide stimmen den Regeln ausdrücklich zu und können etwas ergänzen.",
+        "Offene Fragen: Bevor es losgeht, ist Raum für Fragen zu Ablauf, Rolle oder Kosten.",
+        "Übergang: Beide schildern nacheinander, worum es aus ihrer Sicht geht. Wer beginnt, ist offen, und die andere Seite kommt genauso ausführlich zu Wort.",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Wie das wörtlich klingen kann, zeigen wir an einem Beispiel aus einem Nachbarschaftsstreit im Artikel [Die 5 Phasen der Mediation](/ratgeber/5-phasen-der-mediation#beispiel-einleitung).",
     },
     {
       type: "paragraph",
