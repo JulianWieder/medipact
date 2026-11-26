@@ -4,8 +4,38 @@ import type { ReactNode } from "react";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { JsonLd } from "@/app/components/JsonLd";
 import type { RatgeberArticle } from "@/app/content/ratgeberArtikel";
+import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
+import { PAARCHECK_URL, paarcheckTeaserDe } from "@/app/content/eignungscheck";
 
 const BASE_URL = "https://medipact.de";
+
+// Eignungscheck-Band zwischen Artikel und FAQ (26.11.2026). In Trennung und
+// Erbe geht es immer um zwei Seiten – dort steht der Paar-Check vorne und der
+// kostenlose Kurz-Check als kleiner Link (wie auf /preise). Für allgemeine
+// Eskalations-Artikel umgekehrt: Kurz-Check vorne, Paar-Check als Nebenlink.
+// Vorher stand der Check auf keiner Seite mit Reichweite (GSC 26.11.2026).
+const PAARCHECK_KATEGORIEN = new Set(["Trennung & Scheidung", "Familie & Erbe"]);
+const KURZCHECK_SLUGS = new Set(["schwelender-konflikt", "akuter-konflikt-was-tun", "konfliktarten"]);
+
+function CheckBand({ article }: { article: RatgeberArticle }) {
+  if (PAARCHECK_KATEGORIEN.has(article.category)) {
+    return (
+      <EignungscheckTeaser
+        inhalt={paarcheckTeaserDe}
+        href={PAARCHECK_URL}
+        nebenlink={{ label: "Erst allein prüfen? Kostenloser Kurz-Check", href: "/eignungscheck" }}
+      />
+    );
+  }
+  if (KURZCHECK_SLUGS.has(article.slug)) {
+    return (
+      <EignungscheckTeaser
+        nebenlink={{ label: "Beide Seiten einbeziehen: Paar-Check", href: PAARCHECK_URL }}
+      />
+    );
+  }
+  return null;
+}
 
 // Interne Links im Fließtext: `[Ankertext](/pfad)` in paragraph, list und
 // callout wird zu <Link>. Nur interne Pfade (beginnen mit "/") — alles
@@ -227,6 +257,8 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
             })}
           </article>
         </section>
+
+        <CheckBand article={article} />
 
         {/* FAQ */}
         {article.faq.length > 0 && (

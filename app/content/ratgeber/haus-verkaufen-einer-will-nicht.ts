@@ -29,6 +29,9 @@
 // nicht" ergänzt. Reine Immobilien-Queries (Hausanteil, halbes Haus) nur im
 // Abschnitt "Haushälfte verkaufen" mitgenommen, nicht gezielt bedient.
 //
+// 26.11.2026 – Absatz zum Paar-Check vor den "Fünf Fragen"; das Check-Band
+// selbst rendert das Template (Kategorie Trennung & Scheidung).
+//
 // Rechtliches (Teilungsversteigerung, Zustimmungserfordernis bei
 // Zugewinngemeinschaft, einstweilige Einstellung) bewusst allgemein und ohne
 // Fristen formuliert. Vor Veröffentlichung juristisch gegenlesen.
@@ -192,6 +195,10 @@ export const article: RatgeberArticle = {
     {
       type: "paragraph",
       text: "Solange über den Preis gestritten wird, bleiben diese Gründe unausgesprochen. Eine Einigung wird erst möglich, wenn sie auf dem Tisch liegen: Ein Aufschub bis zum Schulabschluss, ein Vorkaufsrecht, ein Erinnerungsstück aus dem Haus oder eine faire Anrechnung bisher getragener Kosten lösen oft mehr als ein weiteres Wertgutachten.",
+    },
+    {
+      type: "paragraph",
+      text: "Ob der andere überhaupt zu einem Gespräch bereit ist, lässt sich vorher prüfen. Im Paar-Check beantworten beide Eigentümer dieselben Fragen getrennt; danach sehen beide, wie weit der Streit aus jeder Sicht eskaliert ist und ob es eine gemeinsame Gesprächsbasis gibt. Wer erst allein einschätzen will, wo der Konflikt steht, nutzt den kostenlosen [Eignungscheck](/eignungscheck).",
     },
     { type: "heading", text: "Fünf Fragen, die vor jeder Verhandlung geklärt sein sollten" },
     {

@@ -5,6 +5,8 @@ import { JsonLd } from "@/app/components/JsonLd";
 import erbschaftFamilie from "@/fotos/medi_Erbe.jpg";
 import erbschaftTisch from "@/fotos/erbschaft-tisch.jpg";
 import { pageMetadata } from "@/lib/seo";
+import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
+import { PAARCHECK_URL, paarcheckTeaserDe } from "@/app/content/eignungscheck";
 
 export const metadata: Metadata = pageMetadata({
   // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
@@ -66,6 +68,13 @@ export default function ErbschaftPage() {
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
         {...erbschaftPageContent}
+        afterHero={
+          <EignungscheckTeaser
+            inhalt={paarcheckTeaserDe}
+            href={PAARCHECK_URL}
+            nebenlink={{ label: "Erst allein prüfen? Kostenloser Kurz-Check", href: "/eignungscheck" }}
+          />
+        }
         heroImage={{
           src: erbschaftFamilie,
           alt: "Mehrere Generationen einer Familie besprechen den Nachlass am Tisch",

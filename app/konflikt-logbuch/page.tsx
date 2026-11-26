@@ -7,6 +7,8 @@ import { Card } from "@/app/components/ui/Card";
 import logbuchPhoto from "../../fotos/medi_gespraech.jpg";
 import Icon from "@/app/components/ui/Icon";
 import { pageMetadata } from "@/lib/seo";
+import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
+import { PAARCHECK_URL, paarcheckTeaserDe } from "@/app/content/eignungscheck";
 import { LogbuchApp } from "@/app/components/ui/LogbuchApp";
 import { LOGBUCH_WEB_URL } from "@/lib/logbuchApp";
 
@@ -408,6 +410,14 @@ export default function KonfliktLogbuchPage() {
             </div>
           </div>
         </section>
+
+        {/* PAAR-CHECK (26.11.2026): Wer dokumentiert, fragt sich als Nächstes,
+            ob ein Gespräch noch möglich ist. Meistgeklickte Seite der Site. */}
+        <EignungscheckTeaser
+          inhalt={paarcheckTeaserDe}
+          href={PAARCHECK_URL}
+          nebenlink={{ label: "Erst allein prüfen? Kostenloser Kurz-Check", href: "/eignungscheck" }}
+        />
 
         {/* FAQ */}
         <section className="section section-muted border-t border-neutral-200">
