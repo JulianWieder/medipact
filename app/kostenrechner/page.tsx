@@ -94,7 +94,7 @@ const FAQ = [
   {
     question: "Was kostet ein Sorgerechts- oder Umgangsverfahren?",
     answer:
-      "Der Verfahrenswert steht fest: 5.000 Euro je Gegenstand (§ 45 Absatz 1 FamGKG). Daraus ergeben sich bei Sorge und Umgang zusammen rund 2.100 Euro an Gerichts- und Anwaltsgebühren für beide Seiten. Diese Zahl ist allerdings irreführend, weil die größten Posten nicht am Verfahrenswert hängen: ein familienpsychologisches Gutachten kostet je nach Umfang 4.000 bis 15.000 Euro, der Verfahrensbeistand 690 Euro je Rechtszug. In hoch strittigen Verfahren mit Eilantrag, Beschwerde und späterer Abänderung liegt der Betrag pro Elternteil regelmäßig im fünfstelligen Bereich.",
+      "Der Verfahrenswert steht fest: 5.000 Euro je Gegenstand (§ 45 Absatz 1 FamGKG). Daraus ergeben sich bei Sorge und Umgang zusammen (10.000 Euro) rund 4.070 Euro an Gerichts- und Anwaltsgebühren für beide Seiten, also gut 2.000 Euro pro Elternteil. Diese Zahl ist allerdings irreführend, weil die größten Posten nicht am Verfahrenswert hängen: ein familienpsychologisches Gutachten kostet je nach Umfang 4.000 bis 15.000 Euro, der Verfahrensbeistand 690 Euro je Rechtszug. In hoch strittigen Verfahren mit Eilantrag, Beschwerde und späterer Abänderung liegt der Betrag pro Elternteil regelmäßig im fünfstelligen Bereich.",
   },
   {
     question:
@@ -230,6 +230,15 @@ export default async function Kostenrechner({
               was auf Sie zukommt, wenn es vollständig gegen Sie ausgeht — und
               niemand, auch kein Anwalt, kann Ihnen vorher sagen, wie
               wahrscheinlich das ist.
+            </p>
+            <p className="mt-4 leading-7 text-neutral-700">
+              Anders in der Familie und vor dem Arbeitsgericht: Bei einer
+              Scheidung werden die Kosten gegeneinander aufgehoben (§ 150
+              FamFG), in Sorge- und Umgangssachen meist geteilt (§ 81 FamFG),
+              und vor dem Arbeitsgericht zahlt in erster Instanz jede Seite
+              ihren Anwalt selbst (§ 12a ArbGG). Dort zeigt der Rechner, was
+              beide Seiten zusammen zahlen — gewinnen macht die eigene
+              Rechnung nicht kleiner.
             </p>
             <p className="mt-4 leading-7 text-neutral-700">
               Dazu kommt, was in keiner Tabelle steht: Ein Zivilverfahren

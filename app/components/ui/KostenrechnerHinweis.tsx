@@ -42,11 +42,22 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
   const t = useTranslations("kostenrechnerHinweis");
   const info = konfliktart(art);
   // Englische Labels gibt es nur für die Arten, die eine /en-Seite haben;
-  // sonst bleibt es beim deutschen Label aus lib/kostenrecht.ts.
-  const label = t.has(`art.${info.key}`)
-    ? t(`art.${info.key}`)
-    : info.label.toLowerCase();
+  // sonst bleibt es beim deutschen Label aus lib/kostenrecht.ts – unverändert,
+  // nicht kleingeschrieben ("für trennung & scheidung" las sich wie ein Bug).
+  const label = t.has(`art.${info.key}`) ? t(`art.${info.key}`) : info.label;
   const istTrennung = art === "trennung";
+
+  // "Wer verliert, zahlt alles" stimmt nur im Zivilprozess (§ 91 ZPO). In
+  // der Scheidung werden die Kosten gegeneinander aufgehoben (§ 150 FamFG),
+  // in Sorge-/Umgangssachen nach Ermessen geteilt (§ 81 FamFG), vor dem
+  // Arbeitsgericht zahlt in erster Instanz jede Seite ihren Anwalt selbst
+  // (§ 12a ArbGG). Dort ist die Zahl die Summe beider Seiten, kein Risiko.
+  const courtNoteKey =
+    art === "trennung" || art === "kindschaft"
+      ? "courtNoteFamilie"
+      : art === "arbeitsplatz"
+        ? "courtNoteArbeit"
+        : "courtNote";
 
   // Bei Trennung ist der Verfahrenswert kein freier Streitwert, sondern folgt
   // aus dem Einkommen (§ 43 FamGKG) plus Versorgungsausgleich (§ 50 FamGKG).
@@ -72,8 +83,9 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
 
   // Bei Trennung ist die Zahl in der medipact-Spalte erklärungsbedürftig:
   // Der größere Teil davon sind Gericht und Pflichtanwalt, an denen wir
-  // nichts ändern. Ohne diese Aufschlüsselung liest sich "4.001 €" wie ein
-  // schwaches Angebot – tatsächlich sind davon nur 798 € unser Preis.
+  // nichts ändern. Ohne diese Aufschlüsselung liest sich "3.401 €" wie ein
+  // schwaches Angebot – tatsächlich sind davon nur 198 € unser Preis
+  // (Paket "Einvernehmliche Scheidung", 2 × 99 €).
   // Gespart wird nicht das Gericht, sondern der zweite Anwalt.
   const ersparnis = gericht.gesamt - gesamt;
 
@@ -106,7 +118,7 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
                 {euroGlatt(gericht.gesamt)}
               </dd>
               <dd className="mt-1 text-xs leading-5 text-neutral-500">
-                {t("courtNote")}
+                {t(courtNoteKey)}
               </dd>
             </div>
 
@@ -132,7 +144,7 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
               <dl className="mt-3 space-y-1.5 text-sm">
                 <div className="flex justify-between gap-4">
                   <dt className="text-neutral-700">
-                    {t("mediation", { preis: euroGlatt(info.preis) })}
+                    {t("mediationTrennung", { preis: euroGlatt(info.preis) })}
                   </dt>
                   <dd className="shrink-0 font-semibold text-accent-700">
                     {euro(mediation)}

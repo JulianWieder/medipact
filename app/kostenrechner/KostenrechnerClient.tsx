@@ -114,6 +114,20 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
   const info = konfliktartAus(arten, art);
   const istTrennung = art === "trennung";
   const istKindschaft = art === "kindschaft";
+  const istArbeit = art === "arbeitsplatz";
+
+  // Was die Zahl in der Gerichtskarte bedeutet. "Wer verliert, zahlt alles"
+  // gilt nur im Zivilprozess (§ 91 ZPO): In der Scheidung werden die Kosten
+  // gegeneinander aufgehoben (§ 150 FamFG), vor dem Arbeitsgericht zahlt in
+  // erster Instanz jede Seite ihren Anwalt selbst (§ 12a ArbGG). Dort ist
+  // die Zahl die Summe beider Seiten, kein Unterliegensrisiko.
+  const gerichtNotiz = istKindschaft
+    ? "Nur die Gebührentabelle – die eigentliche Rechnung steht weiter unten"
+    : istTrennung
+      ? "Beide Seiten zusammen – jede zahlt ihren eigenen Anwalt, egal wie es ausgeht (§ 150 FamFG)"
+      : istArbeit
+        ? "Beide Seiten zusammen – in erster Instanz zahlt jede ihren Anwalt selbst (§ 12a ArbGG)"
+        : "Kostenrisiko, wenn Sie vollständig unterliegen";
 
   const anzahlGegenstaende = gegenstaende.length;
   const ehesachenwert = verfahrenswertEhesache(monatsnetto);
@@ -449,7 +463,11 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
               <span className="block text-xs text-neutral-500">
                 {istKindschaft
                   ? "In Sorge- und Umgangsverfahren besteht kein Anwaltszwang – sobald aber eine Seite anwaltlich auftritt, zieht die andere praktisch immer nach."
-                  : "Im streitigen Verfahren die Regel. Wer verliert, zahlt beide Seiten."}
+                  : istTrennung
+                    ? "Im streitigen Verfahren die Regel. Jede Seite zahlt ihren Anwalt selbst (§ 150 FamFG)."
+                    : istArbeit
+                      ? "Im streitigen Verfahren die Regel. In erster Instanz zahlt jede Seite ihren Anwalt selbst (§ 12a ArbGG)."
+                      : "Im streitigen Verfahren die Regel. Wer verliert, zahlt beide Seiten."}
               </span>
             </span>
           </label>
@@ -467,9 +485,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             {euro(gericht.gesamt)}
           </div>
           <p className="mt-1 text-xs text-neutral-500">
-            {istKindschaft
-              ? "Nur die Gebührentabelle – die eigentliche Rechnung steht weiter unten"
-              : "Kostenrisiko, wenn Sie vollständig unterliegen"}
+            {gerichtNotiz}
           </p>
 
           <details className="mt-5 group">
@@ -546,7 +562,9 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             <dl className="mt-3 space-y-2 text-sm">
               <div className="flex justify-between">
                 <span className="text-neutral-700">
-                  Mediation{info.proPartei ? " (2 × " + euroGlatt(info.preis) + ")" : ""}
+                  Mediation
+                  {istTrennung ? ", Paket „Einvernehmliche Scheidung“" : ""}
+                  {info.proPartei ? " (2 × " + euroGlatt(info.preis) + ")" : ""}
                 </span>
                 <span className="font-medium">{euro(mediation)}</span>
               </div>
@@ -883,14 +901,17 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
 
         <p className="mt-4 max-w-3xl rounded-xl bg-white/10 px-4 py-3 text-sm leading-6 text-neutral-200">
           <strong className="text-white">Der Teil, den kaum jemand erwähnt:</strong>{" "}
-          Wenn Sie gewinnen, muss die Gegenseite Ihre Anwaltskosten zahlen –
-          aber nur bis zur gesetzlichen Gebühr. Alles, was Ihr Anwalt darüber
-          hinaus abgerechnet hat, bleibt an Ihnen hängen.
+          Wenn Sie im Zivilprozess gewinnen, muss die Gegenseite Ihre
+          Anwaltskosten zahlen – aber nur bis zur gesetzlichen Gebühr. Alles,
+          was Ihr Anwalt darüber hinaus abgerechnet hat, bleibt an Ihnen hängen.
           {istTrennung
             ? " Bei einer Scheidung bekommen Sie ohnehin nichts erstattet: Jede Seite zahlt ihren eigenen Anwalt, egal wie es ausgeht."
             : ""}
           {istKindschaft
             ? " Bei Sorge und Umgang gibt es kein Gewinnen im Kostensinn: Das Gericht entscheidet nach billigem Ermessen und hebt die außergerichtlichen Kosten in aller Regel gegeneinander auf."
+            : ""}
+          {istArbeit
+            ? " Vor dem Arbeitsgericht bekommen Sie in erster Instanz gar nichts erstattet, auch wenn Sie gewinnen."
             : ""}{" "}
           Die {euro(Math.max(0, zeit.mehrkosten))} Differenz sind also in jedem
           Fall weg.
@@ -898,6 +919,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             § 91 Abs. 2 Satz 1 ZPO
             {istTrennung ? ", § 150 Abs. 1 FamFG" : ""}
             {istKindschaft ? ", § 81 FamFG" : ""}
+            {istArbeit ? ", § 12a Abs. 1 ArbGG" : ""}
           </span>
         </p>
       </div>
@@ -931,8 +953,8 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
               {euro(gericht.gesamt)}
             </div>
             <p className="mt-2 text-xs leading-5 text-neutral-600">
-              Kostenrisiko vor Gericht, wenn Sie vollständig unterliegen. Bei
-              medipact stehen dafür {euro(mediation)} fest.
+              {gerichtNotiz}. Bei medipact stehen für die Mediation{" "}
+              {euro(mediation)} fest.
             </p>
           </div>
 
@@ -999,10 +1021,14 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
       <div className="mt-8 flex flex-col items-start gap-4 rounded-2xl border-2 border-accent-300 bg-accent-50/50 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <div>
           <h2 className="font-display text-xl font-medium text-neutral-900">
-            {info.label} ohne Gericht klären
+            {istTrennung
+              ? "Scheidungsfolgen ohne Streit klären"
+              : `${info.label} ohne Gericht klären`}
           </h2>
           <p className="mt-1 max-w-xl text-sm leading-6 text-neutral-600">
-            Fester Preis, kein Kostenrisiko, kein Termindruck. Und wenn Sie
+            {istTrennung
+              ? "Fester Preis für die Mediation, kein Streit vor Gericht über die Folgen. Und wenn Sie"
+              : "Fester Preis, kein Kostenrisiko, kein Termindruck. Und wenn Sie"}
             noch nicht so weit sind: Dokumentieren Sie den Konflikt erst einmal
             kostenlos im{" "}
             <Link href="/konflikt-logbuch" className="font-semibold text-accent-700 underline">

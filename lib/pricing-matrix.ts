@@ -44,6 +44,18 @@ const TYP_MAPPING: Record<Konfliktart, string> = {
   kindschaft: "trennung",
 };
 
+/**
+ * Welches Paket aus pricing.py der Rechner je Konfliktart zeigt. Standard
+ * ist "online". Bei "trennung" vergleicht der Rechner ausdrücklich
+ * "Mediation + einvernehmliche Scheidung" mit dem streitigen Verfahren –
+ * dazu gehört das Paket "einvernehmlich" (99 € statt 399 € pro Partei).
+ * "kindschaft" bleibt beim Online-Paket: Ein Sorge- oder Umgangsstreit ist
+ * keine einvernehmliche Scheidung.
+ */
+const PAKET: Partial<Record<Konfliktart, string>> = {
+  trennung: "einvernehmlich",
+};
+
 type MatrixAntwort = {
   types?: Record<
     string,
@@ -81,7 +93,8 @@ export async function ladePreisOverlay(): Promise<PreisOverlay | undefined> {
     string,
   ][]) {
     const eintrag = typen[backendTyp];
-    const preis = eintrag?.prices?.online;
+    const paket = PAKET[key] ?? "online";
+    const preis = eintrag?.prices?.[paket] ?? eintrag?.prices?.online;
     if (typeof preis !== "number") continue;
     overlay[key] = {
       preis,
