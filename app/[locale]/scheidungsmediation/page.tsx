@@ -88,9 +88,8 @@ const relatedCasesDe = [
   { label: "Ratgeber: Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
   { label: "Ratgeber: Wer muss aus der Wohnung?", href: "/ratgeber/wer-muss-aus-der-wohnung" },
   { label: "Ratgeber: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
-  { label: "Ratgeber: Scheidung mit Mediator – Kosten", href: "/ratgeber/scheidung-mediator-kosten" },
   { label: "Ratgeber: Sorgerecht und Umgang regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
-  { label: "Ratgeber: Trennung von einem Narzissten", href: "/ratgeber/trennung-von-einem-narzissten" },
+  { label: "Ratgeber: Scheidungsfolgenvereinbarung", href: "/ratgeber/scheidungsfolgenvereinbarung" },
   { label: "Ratgeber: Sorgerecht verloren – was tun?", href: "/ratgeber/sorgerecht-verloren-was-tun" },
 ];
 
@@ -98,9 +97,8 @@ const relatedCasesEn = [
   { label: "Guide: What am I entitled to in a divorce? (in German)", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
   { label: "Guide: Who has to move out? (in German)", href: "/ratgeber/wer-muss-aus-der-wohnung" },
   { label: "Guide: Selling the house when one owner refuses (in German)", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
-  { label: "Guide: Divorce with a mediator – costs (in German)", href: "/ratgeber/scheidung-mediator-kosten" },
   { label: "Guide: Arranging custody and contact (in German)", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
-  { label: "Guide: Separating from a narcissist (in German)", href: "/ratgeber/trennung-von-einem-narzissten" },
+  { label: "Guide: Divorce settlement agreement (in German)", href: "/ratgeber/scheidungsfolgenvereinbarung" },
   { label: "Guide: Lost custody – what now? (in German)", href: "/ratgeber/sorgerecht-verloren-was-tun" },
 ];
 

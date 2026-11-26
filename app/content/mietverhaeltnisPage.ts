@@ -193,7 +193,7 @@ export const mietverhaeltnisPageContent = {
   finalCtaText:
     "Beschreiben Sie kurz Ihre Situation und finden Sie heraus, wie ein sinnvoller nächster Schritt aussehen kann.",
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };

@@ -5,7 +5,7 @@ import { nachbarschaftFacts } from "@/app/components/ui/DidYouKnowSection";
 export const nachbarschaftPageContent = {
   eyebrow: "Nachbarschaftsmediation",
   title: "Wenn der Alltag zum Konflikt wird.",
-  titleHighlight: "Finde zurück zu einem normalen Miteinander.",
+  titleHighlight: "Finden Sie zurück zu einem normalen Miteinander.",
   intro:
     "Nachbarschaftsmediation ist ein geführtes Verfahren, in dem Nachbarn mit einer Mediatorin oder einem Mediator verbindliche Absprachen erarbeiten. Nachbarschaftskonflikte beginnen oft klein: Lärm, Grenzen, Parkplätze, Garten oder Hausordnung. Schwierig wird es, weil man sich nicht einfach aus dem Weg gehen kann.",
 
@@ -178,7 +178,7 @@ export const nachbarschaftPageContent = {
   finalCtaText:
     "Beschreiben Sie kurz Ihre Situation und finden Sie heraus, wie ein sinnvoller nächster Schritt aussehen kann.",
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };

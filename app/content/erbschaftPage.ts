@@ -5,7 +5,7 @@ import { erbschaftFacts } from "@/app/components/ui/DidYouKnowSection";
 export const erbschaftPageContent = {
   eyebrow: "Erbschafts-Konflikt",
   title: "Wenn ein Nachlass zur Belastungsprobe wird.",
-  titleHighlight: "Kläre Erbe, Familie und Gerechtigkeit.",
+  titleHighlight: "Klären Sie Erbe, Familie und Gerechtigkeit.",
   intro:
     "Erbschaften sind selten nur eine Vermögensfrage. Oft treffen Trauer, Erwartungen, alte Rollen und unterschiedliche Vorstellungen von Fairness aufeinander.",
 
@@ -183,7 +183,7 @@ export const erbschaftPageContent = {
   finalCtaText:
     "Beschreiben Sie kurz den Konflikt und finden Sie heraus, welcher nächste Schritt sinnvoll ist.",
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };

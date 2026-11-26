@@ -247,7 +247,7 @@ export const arbeitsplatzPageContent = {
   finalCtaText:
     "Beschreiben Sie die Situation in wenigen Sätzen. Sie erfahren, ob eine Mediation in Ihrem Fall trägt – und wenn nicht, welcher Weg besser passt.",
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };

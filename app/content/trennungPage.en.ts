@@ -14,11 +14,12 @@
 import { trennungFactsEn } from "@/app/components/ui/DidYouKnowSection";
 
 export const trennungPageContent = {
-  eyebrow: "Separation & maintenance",
+  eyebrow: "Separation & divorce",
 
   title: "Divorce mediation online.",
   titleHighlight:
     "When a relationship ends, the open questions begin. Settle them fairly – instead of in court.",
+  titleHighlightInH1: false,
 
   intro:
     "Separation and divorce are not only emotionally draining, they also call for concrete decisions: maintenance, childcare, finances. That is exactly what divorce mediation is for – a structured process that leads both sides to a workable arrangement, even when their ideas are far apart.",
@@ -188,7 +189,7 @@ export const trennungPageContent = {
     "Briefly describe your situation and get a first assessment of how you can proceed.",
 
   finalCta: {
-    label: "Get started",
+    label: "Ask a question first",
     href: "/kontakt",
   },
 };

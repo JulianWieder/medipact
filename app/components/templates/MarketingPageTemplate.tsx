@@ -148,6 +148,15 @@ type MarketingPageTemplateProps = {
    * nur deutsch (/eingeladen gibt es nur auf Deutsch);
    * Standard aus. */
   einordnung?: boolean;
+  /** Satz mit dem Einstiegspreis für „Was es kostet“ in der Einordnung. */
+  einordnungPreis?: string;
+  /**
+   * Standard true: die Highlight-Zeile gehört zur H1 (viele Seiten teilen
+   * einen Satz auf title + titleHighlight, /konflikte/odr hat die Zielphrase
+   * im Highlight). false, wenn die H1 nur das Keyword tragen soll und das
+   * Highlight ein Claim ist (/scheidungsmediation) – optisch unverändert.
+   */
+  titleHighlightInH1?: boolean;
 };
 
 function SectionLead({
@@ -220,6 +229,8 @@ export function MarketingPageTemplate({
   showLogbuchHinweis = true,
   mediatorHinweis = false,
   einordnung = false,
+  einordnungPreis,
+  titleHighlightInH1 = true,
 }: MarketingPageTemplateProps) {
   const t = useTranslations("marketingTemplate");
   const primaryFinalCta = finalPrimaryCta ?? { label: t("start"), href: REGISTRIEREN_URL };
@@ -234,14 +245,25 @@ export function MarketingPageTemplate({
                 {breadcrumbs && <Breadcrumbs items={breadcrumbs} variant="dark" />}
                 <div className="eyebrow text-accent-300">{eyebrow}</div>
 
-                <h1 className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl">
-                  {title}
-                  {titleHighlight && (
-                    <span className="mt-2 block bg-gradient-to-r from-accent-300 via-accent-200 to-white bg-clip-text text-transparent pb-2 leading-[1.15]">
-                      {titleHighlight}
-                    </span>
-                  )}
-                </h1>
+                {titleHighlightInH1 ? (
+                  <h1 className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl">
+                    {title}
+                    {titleHighlight && (
+                      <span className="mt-2 block bg-gradient-to-r from-accent-300 via-accent-200 to-white bg-clip-text text-transparent pb-2 leading-[1.15]">
+                        {titleHighlight}
+                      </span>
+                    )}
+                  </h1>
+                ) : (
+                  <div className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl">
+                    <h1>{title}</h1>
+                    {titleHighlight && (
+                      <p className="mt-2 block bg-gradient-to-r from-accent-300 via-accent-200 to-white bg-clip-text text-transparent pb-2 leading-[1.15]">
+                        {titleHighlight}
+                      </p>
+                    )}
+                  </div>
+                )}
 
                 <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-200">
                   {intro}
@@ -542,7 +564,7 @@ export function MarketingPageTemplate({
           </section>
         )}
 
-        {einordnung && <EinordnungHinweis />}
+        {einordnung && <EinordnungHinweis preis={einordnungPreis} />}
 
         {faqs.length > 0 && (
           <section className="section section-base">

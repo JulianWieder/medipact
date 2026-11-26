@@ -104,8 +104,8 @@ export const mediationsgesetzFacts: DidYouKnowFact[] = [
 
 export const trennungFacts: DidYouKnowFact[] = [
   {
-    eyebrow: "Das Trennungsjahr ist Pflicht",
-    text: "§ 1566 Abs. 1 BGB setzt für eine einvernehmliche Scheidung ein volles Trennungsjahr voraus. Genau dieser Zeitraum bietet sich an, um Unterhalt, Betreuung und Finanzen strukturiert statt im Streit zu klären.",
+    eyebrow: "Das Trennungsjahr ist die Regel",
+    text: "Vor Ablauf eines Trennungsjahres wird eine Ehe nur in Härtefällen geschieden (§ 1565 Abs. 2 BGB). Danach gilt sie als gescheitert, wenn beide die Scheidung wollen (§ 1566 Abs. 1 BGB). Genau dieses Jahr bietet sich an, um Unterhalt, Betreuung und Finanzen strukturiert statt im Streit zu klären.",
   },
   {
     eyebrow: "Die meisten Paare einigen sich",
@@ -128,8 +128,8 @@ export const trennungFacts: DidYouKnowFact[] = [
 /** Englische Fassung von `trennungFacts` für /en/divorce-mediation – gleiche Fakten, gleiche Quellen. */
 export const trennungFactsEn: DidYouKnowFact[] = [
   {
-    eyebrow: "The separation year is mandatory",
-    text: "For an uncontested divorce, § 1566(1) of the German Civil Code (BGB) requires a full year of separation. That year is the right time to settle maintenance, childcare and finances in a structured way rather than in a dispute.",
+    eyebrow: "The separation year is the rule",
+    text: "Before a year of separation, a marriage is only dissolved in cases of hardship (§ 1565(2) of the German Civil Code, BGB). After that year it is deemed to have broken down if both spouses want the divorce (§ 1566(1) BGB). That year is the right time to settle maintenance, childcare and finances in a structured way rather than in a dispute.",
   },
   {
     eyebrow: "Most couples agree",

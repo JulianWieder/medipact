@@ -26,7 +26,12 @@ const nichtListe = [
   },
 ];
 
-export function EinordnungHinweis() {
+/**
+ * `preis`: optionaler Satz mit dem Einstiegspreis der Seite (z. B. „Bei
+ * Trennung und Scheidung ab 99 € pro Partei.“). Ohne ihn bleibt es beim
+ * neutralen Text, damit die Zeile auf jeder Konfliktseite stimmt.
+ */
+export function EinordnungHinweis({ preis }: { preis?: string } = {}) {
   return (
     <section className="section-base border-t border-neutral-100 py-16">
       <div className="container max-w-5xl">
@@ -57,6 +62,12 @@ export function EinordnungHinweis() {
                 Das Konto ist kostenlos. Kosten entstehen erst, wenn das Verfahren
                 freigeschaltet wird – zum Festpreis, kein Stundenhonorar. Den Betrag
                 sehen Sie vorher.
+                {preis && (
+                  <>
+                    {" "}
+                    <strong className="font-semibold text-neutral-900">{preis}</strong>
+                  </>
+                )}
               </p>
             </div>
             <ArrowLink href="/preise" className="text-sm">

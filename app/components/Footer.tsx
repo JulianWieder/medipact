@@ -77,8 +77,11 @@ export default function Footer({
     <footer
       className={`${isDark ? "bg-neutral-950" : "bg-neutral-950"} text-white`}
     >
-      {/* Brand statement */}
-      <div className="border-b border-white/10">
+      {/* Brand statement. Seiten mit eigenem Schluss-CTA (#cta, z. B. alle
+          MarketingPageTemplate-Seiten) blenden ihn aus – sonst stehen zwei
+          dunkle CTA-Blöcke mit fast gleicher Aussage direkt untereinander.
+          Siehe .footer-cta in globals.css. */}
+      <div className="footer-cta border-b border-white/10">
         <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8 lg:py-16">
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-accent-400">
             {t("ctaEyebrow")}

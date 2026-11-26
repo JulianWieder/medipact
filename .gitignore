@@ -33,6 +33,7 @@ yarn-error.log*
 /.next/
 /.next-build/
 /.next-alt/
+/.next-seo-test/
 /out/
 /build
 

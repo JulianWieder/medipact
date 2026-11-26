@@ -5,7 +5,7 @@ import { nachbarschaftFacts } from "@/app/components/ui/DidYouKnowSection";
 export const verbraucherPageContent = {
   eyebrow: "Verbraucher- & Handwerker-Streit",
   title: "Wenn Rechnung und Leistung nicht zusammenpassen.",
-  titleHighlight: "Einigt euch, ohne vor Gericht zu ziehen.",
+  titleHighlight: "Einigen Sie sich, ohne vor Gericht zu ziehen.",
   intro:
     "Strittige Rechnungen, Mängel oder nicht erbrachte Leistungen: Bei kleinen Streitwerten lohnt der Gang vor Gericht selten – ungelöst bleibt der Ärger trotzdem.",
 
@@ -179,7 +179,7 @@ export const verbraucherPageContent = {
   finalCtaText:
     "Beschreiben Sie kurz Ihren Fall und finden Sie heraus, wie ein sinnvoller nächster Schritt aussehen kann.",
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };

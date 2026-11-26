@@ -524,3 +524,11 @@
     animation: none !important;
   }
 }
+
+/* Footer-CTA nur, wenn die Seite keinen eigenen Schluss-CTA (#cta) hat.
+   Betrifft alle MarketingPageTemplate-Seiten, die Startseite und /preise:
+   Dort folgte auf den Schluss-CTA direkt ein zweiter dunkler CTA-Block
+   („Bereit, den Streit hinter sich zu lassen?“). */
+body:has(#cta) .footer-cta {
+  display: none;
+}

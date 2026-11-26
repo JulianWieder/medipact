@@ -8,7 +8,7 @@
 import { trennungFacts } from "@/app/components/ui/DidYouKnowSection";
 
 export const trennungPageContent = {
-  eyebrow: "Trennung & Unterhalt",
+  eyebrow: "Trennung & Scheidung",
 
   // Die H1 trägt bewusst das Keyword an erster Stelle. Vorher stand hier nur
   // der Claim ("Wenn die Beziehung endet, beginnen die offenen Fragen.") —
@@ -17,10 +17,13 @@ export const trennungPageContent = {
   // FAQ-Zwischenüberschrift vor. Der Claim lebt jetzt im Highlight weiter.
   title: "Scheidungsmediation online.",
   titleHighlight:
-    "Wenn die Beziehung endet, beginnen die offenen Fragen. Klärt sie fair – statt vor Gericht.",
+    "Wenn die Beziehung endet, beginnen die offenen Fragen. Klären Sie sie fair – statt vor Gericht.",
+  // Die H1 trägt nur das Keyword; der Claim steht optisch gleich darunter,
+  // aber außerhalb der H1 (siehe MarketingPageTemplate).
+  titleHighlightInH1: false,
 
   intro:
-    "Trennung und Scheidung bedeuten nicht nur emotionale Belastung, sondern auch konkrete Entscheidungen: Unterhalt, Betreuung, Finanzen. Genau dafür ist Scheidungsmediation da – ein strukturiertes Verfahren, das beide Seiten zu einer tragfähigen Regelung führt, auch wenn die Vorstellungen weit auseinanderliegen.",
+    "Trennung und Scheidung bedeuten nicht nur emotionale Belastung, sondern auch konkrete Entscheidungen: Unterhalt, Betreuung, Finanzen. Genau dafür ist Scheidungsmediation da – ein strukturiertes Verfahren, das beide Seiten zu einer tragfähigen Regelung führt, auch wenn die Vorstellungen weit auseinanderliegen. Zum Festpreis ab 99 € pro Partei.",
 
   primaryCta: {
     label: "Konflikt einschätzen",
@@ -161,6 +164,9 @@ export const trennungPageContent = {
 
   didYouKnowFacts: trennungFacts,
 
+  einordnungPreis:
+    "Bei Trennung und Scheidung ab 99 € pro Partei (einvernehmliche Scheidung).",
+
   faqTitle: "Häufige Fragen zur Trennungs- und Scheidungsmediation",
   faqs: [
     {
@@ -195,12 +201,12 @@ export const trennungPageContent = {
     },
   ],
 
-  finalCtaTitle: "Klär die wichtigsten Fragen, bevor es eskaliert.",
+  finalCtaTitle: "Klären Sie die wichtigsten Fragen, bevor es eskaliert.",
   finalCtaText:
     "Beschreiben Sie kurz Ihre Situation und erhalten Sie eine erste Einschätzung, wie Sie vorgehen können.",
 
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };

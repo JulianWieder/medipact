@@ -278,11 +278,11 @@ export const odrPageContent = {
     },
   ],
 
-  finalCtaTitle: "Klärt den Konflikt, bevor er das Geschäft kostet.",
+  finalCtaTitle: "Klären Sie den Konflikt, bevor er das Geschäft kostet.",
   finalCtaText:
     "Beschreiben Sie kurz die Situation – wir zeigen, welcher Weg passt: interne Klärung, externe Mediation oder ein Business-Tarif für laufenden Bedarf.",
   finalCta: {
-    label: "Jetzt starten",
+    label: "Vorab eine Frage stellen",
     href: "/kontakt",
   },
 };
