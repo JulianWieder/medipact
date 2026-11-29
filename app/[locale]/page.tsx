@@ -26,6 +26,7 @@ import type { Metadata } from "next";
 import heroPhoto from "../../fotos/medi_main.jpg";
 import { pageMetadata } from "@/lib/seo";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { MediatorSuche } from "@/app/components/MediatorSuche";
 
 // Body copy lives in messages/*.json under "home" (see migration-notes.md
 // for the lift-into-translations pattern used here and in HeroScrollPin).
@@ -356,6 +357,10 @@ export default async function MedipactLanding({
 
         {/* Kostenloser Kurz-Check (03.11.2026), Einstieg in den Paar-Check. */}
         <EignungscheckTeaser inhalt={eignungscheck} />
+
+        {/* Suche nach Schwerpunkt + PLZ/Ort → /suche (Ergebnisse statt
+            direkt Registrierung). Nur Deutsch, wie Verzeichnis und /suche. */}
+        {locale === routing.defaultLocale && <MediatorSuche />}
 
         <KampagnenKarussell />
 

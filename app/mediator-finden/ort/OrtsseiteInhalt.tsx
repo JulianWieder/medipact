@@ -2,8 +2,8 @@ import NextLink from "next/link";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { KENNENLERN_ANZAHL, KENNENLERN_MINUTEN, MERKLISTE_MAX, STARTPAKET_NAME } from "@/lib/mediatorVermittlung";
 import { ORT_UMKREIS_KM, type Ortsseite } from "@/lib/ortsseiten";
-import type { VerzeichnisMediator } from "@/lib/umkreis";
 import { MediatorenVerzeichnis } from "../MediatorenVerzeichnis";
+import type { SuchErgebnis } from "../suche";
 
 // Inhalt der Ortsseite /mediator-finden/ort/[ort] (lib/ortsseiten.ts).
 // Die Liste selbst ist das Verzeichnis mit vorbelegtem Ort – dieselben
@@ -16,11 +16,11 @@ import { MediatorenVerzeichnis } from "../MediatorenVerzeichnis";
 
 export function OrtsseiteInhalt({
   seite,
-  mediatoren,
+  ergebnis,
   weitereOrte,
 }: {
   seite: Ortsseite;
-  mediatoren: VerzeichnisMediator[];
+  ergebnis: SuchErgebnis;
   weitereOrte: Ortsseite[];
 }) {
   const ort = seite.ort.name;
@@ -49,11 +49,8 @@ export function OrtsseiteInhalt({
       </section>
 
       <MediatorenVerzeichnis
-        mediatoren={mediatoren}
-        start={{
-          ort: { ...seite.ort, label: ort },
-          umkreis: ORT_UMKREIS_KM,
-        }}
+        ergebnis={ergebnis}
+        aktion="/mediator-finden"
         kopf={{
           eyebrow: "Profile",
           titel: `Im Umkreis von ${ort}`,

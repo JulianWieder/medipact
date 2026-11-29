@@ -4,6 +4,7 @@ import SituationCheck from "@/app/components/SituationCheck";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
 import einordnenPhoto from "@/fotos/medi_einordnen.jpg";
 import { pageMetadata } from "@/lib/seo";
+import { KontaktFormular } from "./KontaktFormular";
 
 export const metadata: Metadata = pageMetadata({
   title: "Ist Mediation für Sie geeignet? 5 Fragen | medipact",
@@ -58,7 +59,10 @@ export default function KontaktPage() {
             Mediation (noch) nicht der richtige Weg ist.
           </p>
 
-          <div className="mt-8 flex flex-col items-center gap-2 text-neutral-700">
+          <KontaktFormular />
+
+          <p className="mt-10 text-sm text-neutral-500">Oder direkt:</p>
+          <div className="mt-2 flex flex-col items-center gap-2 text-neutral-700">
             <a
               href="mailto:hallo@medipact.de"
               className="text-lg font-medium text-accent-700 hover:text-accent-800"

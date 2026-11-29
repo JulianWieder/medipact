@@ -1,23 +1,15 @@
 "use client";
 
-// Verzeichnis auf /mediator-finden: Filter nach Schwerpunkt, Ort und
-// vor Ort / per Video. Die Liste kommt serverseitig aus kerno
-// (lib/mediatoren.ts) – hier wird nur noch gefiltert und vorgemerkt.
+// Verzeichnis auf /mediator-finden und den Ortsseiten. Die Treffer kommen
+// fertig vom Server (app/mediator-finden/suche.ts → Kern): Umkreis,
+// Entfernung und Reihenfolge entscheidet der Kern, nicht diese Komponente.
 //
-// Ort: PLZ oder Ortsname, aufgelöst über /api/orte (lib/geo.ts), dann
-// Umkreis in km. Die Profile kommen mit fertigen Koordinaten (punkte).
-// Lässt sich die Eingabe nicht auflösen, wird wie früher nach Text
-// gefiltert. Video-Profile außerhalb des Umkreises stehen in einer eigenen
-// Gruppe darunter – sie passen zu jedem Ort, aber nicht „in der Nähe".
-//
-// Die Ortsseiten (/mediator-finden/ort/…) nutzen dieselbe Komponente mit
-// `start` (Ort und ggf. Schwerpunkt vorbelegt) und eigenem `kopf`.
-//
-// Vormerken ist die erste Auswahl für das Starterpaket: bis zu
-// MERKLISTE_MAX Profile, ohne Konto (lib/merkliste.ts). Die Leiste unten
-// bucht das Starterpaket mit genau dieser Vorauswahl.
+// Der Filter ist ein GET-Formular (wo, umkreis, bereich, form) und
+// funktioniert ohne JavaScript. Client-Komponente ist das hier nur wegen
+// der Merkliste: bis zu MERKLISTE_MAX Profile vormerken, ohne Konto
+// (lib/merkliste.ts). Die Leiste unten bucht das Starterpaket mit genau
+// dieser Vorauswahl.
 
-import { useEffect, useMemo, useState } from "react";
 import NextLink from "next/link";
 import clsx from "clsx";
 import { Button } from "@/app/components/ui/Button";
@@ -31,96 +23,41 @@ import {
 } from "@/lib/mediatorVermittlung";
 import { useMerkliste } from "@/lib/merkliste";
 import { MerkenButton } from "./MerkenButton";
-import { BEREICHE, bereichLabel, fotoUrl, stundensatzLabel } from "@/lib/mediatoren";
 import {
-  UMKREISE,
-  UMKREIS_STANDARD,
+  BEREICHE,
+  bereichLabel,
+  fotoUrl,
+  initialen,
   kmLabel,
-  naechsteKm,
-  type Punkt,
-  type VerzeichnisMediator,
-} from "@/lib/umkreis";
+  stundensatzLabel,
+  type Mediator,
+} from "@/lib/mediatoren";
+import { UMKREISE } from "@/lib/umkreis";
+import { sucheHref, type SuchErgebnis } from "./suche";
 
-type Form = "alle" | "vor_ort" | "online";
-type Ort = Punkt & { label: string };
+const FELD =
+  "h-11 rounded-full border border-neutral-200 bg-white px-4 text-sm text-neutral-900 outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-100";
 
 export function MediatorenVerzeichnis({
-  mediatoren,
-  start,
+  ergebnis,
+  aktion = "/mediator-finden",
   kopf,
   ortsseiten = [],
 }: {
-  mediatoren: VerzeichnisMediator[];
-  start?: { ort?: Ort; umkreis?: number; bereich?: string };
+  ergebnis: SuchErgebnis;
+  /** Ziel des Suchformulars. Ortsseiten schicken auf /mediator-finden. */
+  aktion?: string;
   kopf?: { eyebrow: string; titel: string; intro: React.ReactNode };
   /** Links „Mediator:innen nach Ort" – nur indexierte Ortsseiten. */
   ortsseiten?: { slug: string; name: string }[];
 }) {
-  const [bereich, setBereich] = useState<string | null>(start?.bereich ?? null);
-  const [ortText, setOrtText] = useState(start?.ort?.label ?? "");
-  const [ort, setOrt] = useState<Ort | null>(start?.ort ?? null);
-  const [umkreis, setUmkreis] = useState<number>(start?.umkreis ?? UMKREIS_STANDARD);
-  const [form, setForm] = useState<Form>("alle");
+  const { verfuegbar, alle, nahe, perVideo, suche } = ergebnis;
   const merkliste = useMerkliste();
-
-  // Eingabe nach kurzer Pause auflösen; ältere Antworten verwerfen.
-  useEffect(() => {
-    const text = ortText.trim();
-    // Unter drei Zeichen leert onChange den Ort, hier wird nichts gefragt.
-    if (text.length < 3 || text === ort?.label) return;
-    const abbruch = new AbortController();
-    const t = setTimeout(async () => {
-      try {
-        const res = await fetch(`/api/orte?q=${encodeURIComponent(text)}`, { signal: abbruch.signal });
-        setOrt(res.ok ? ((await res.json()) as Ort) : null);
-      } catch {
-        if (!abbruch.signal.aborted) setOrt(null);
-      }
-    }, 300);
-    return () => {
-      clearTimeout(t);
-      abbruch.abort();
-    };
-  }, [ortText, ort?.label]);
-
-  // Nur Schwerpunkte anbieten, die jemand im Verzeichnis auch hat.
-  const angeboten = useMemo(
-    () => BEREICHE.filter((b) => mediatoren.some((m) => m.bereiche.includes(b.id))),
-    [mediatoren],
-  );
-
-  // nahe: im Umkreis, nächste zuerst. perVideo: weiter weg, aber per Video.
-  const { nahe, perVideo } = useMemo(() => {
-    const basis = mediatoren.filter(
-      (m) =>
-        (!bereich || m.bereiche.includes(bereich)) &&
-        (form === "alle" || (form === "online" ? m.online : m.vor_ort)),
-    );
-    if (ort) {
-      const mitKm = basis.map((m) => ({ m, km: naechsteKm(m, ort) }));
-      return {
-        nahe: mitKm
-          .filter((t): t is { m: VerzeichnisMediator; km: number } => t.km !== null && t.km <= umkreis)
-          .sort((a, b) => a.km - b.km),
-        perVideo: mitKm
-          .filter((t) => (t.km === null || t.km > umkreis) && t.m.online)
-          .map((t) => ({ m: t.m, km: null })),
-      };
-    }
-    // Nicht auflösbar (Tippfehler, Ortsteil ohne eigenen Eintrag): Textsuche.
-    // Wer per Video arbeitet, passt zu jedem Ort.
-    const o = ortText.trim().toLowerCase();
-    return {
-      nahe: basis
-        .filter((m) => !o || m.online || m.orte.some((x) => x.toLowerCase().includes(o)))
-        .map((m) => ({ m, km: null })),
-      perVideo: [],
-    };
-  }, [mediatoren, bereich, form, ort, ortText, umkreis]);
 
   // Nur Slugs, die es im Verzeichnis noch gibt – ein zurückgezogenes Profil
   // soll nicht still mitgebucht werden.
-  const vorgemerkt = merkliste.liste.filter((slug) => mediatoren.some((m) => m.slug === slug));
+  const vorgemerkt = merkliste.liste.filter((slug) => alle.some((m) => m.slug === slug));
+  const gefiltert = Boolean(suche.wo || suche.bereich || suche.form !== "alle");
 
   return (
     <section id="verzeichnis" className="section section-base">
@@ -140,116 +77,142 @@ export function MediatorenVerzeichnis({
           </p>
         </div>
 
-        {mediatoren.length === 0 ? (
-          <div className="rounded-3xl border border-neutral-200 bg-neutral-50 p-8 text-neutral-700">
-            <p className="text-lg font-semibold text-neutral-900">Das Verzeichnis wächst gerade.</p>
-            <p className="mt-2 max-w-2xl">
-              Bis die ersten Profile online sind, starten Sie ohne Vorauswahl: Nach der Interessenphase machen
-              Ihnen passende Mediator:innen Angebote.
-            </p>
-            <Button href={STARTERPAKET_URL} className="mt-6">
-              Starterpaket buchen
-            </Button>
-          </div>
+        {!verfuegbar ? (
+          <Hinweis titel="Das Verzeichnis ist gerade nicht verfügbar.">
+            Die Profile lassen sich im Moment nicht laden – bitte versuchen Sie es in ein paar Minuten noch einmal. Das
+            Starterpaket können Sie auch ohne Vorauswahl buchen: Nach der Interessenphase machen Ihnen passende
+            Mediator:innen Angebote.
+          </Hinweis>
+        ) : alle.length === 0 ? (
+          <Hinweis titel="Das Verzeichnis wächst gerade.">
+            Bis die ersten Profile online sind, starten Sie ohne Vorauswahl: Nach der Interessenphase machen Ihnen
+            passende Mediator:innen Angebote.
+          </Hinweis>
         ) : (
           <>
-            <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-              <div className="flex flex-wrap gap-2" role="group" aria-label="Schwerpunkt">
-                <Chip an={bereich === null} onClick={() => setBereich(null)}>
-                  Alle Bereiche
-                </Chip>
-                {angeboten.map((b) => (
-                  <Chip key={b.id} an={bereich === b.id} onClick={() => setBereich(bereich === b.id ? null : b.id)}>
-                    {b.label}
-                  </Chip>
-                ))}
-              </div>
-              <div className="flex flex-wrap gap-2">
+            <form
+              method="get"
+              action={`${aktion}#verzeichnis`}
+              className="mb-8 flex flex-col gap-3 rounded-3xl border border-neutral-200 bg-neutral-50 p-4 sm:flex-row sm:flex-wrap sm:items-end"
+            >
+              <Feld label="PLZ oder Ort">
                 <input
-                  value={ortText}
-                  onChange={(e) => {
-                    setOrtText(e.target.value);
-                    if (e.target.value.trim().length < 3) setOrt(null);
-                  }}
-                  placeholder="PLZ oder Ort"
-                  aria-label="PLZ oder Ort"
+                  name="wo"
+                  defaultValue={suche.wo}
+                  placeholder="z. B. 60311 oder Frankfurt"
                   inputMode="search"
-                  className="w-44 rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-100"
+                  autoComplete="postal-code"
+                  className={clsx(FELD, "w-full sm:w-56")}
                 />
-                <select
-                  value={umkreis}
-                  onChange={(e) => setUmkreis(Number(e.target.value))}
-                  aria-label="Umkreis"
-                  disabled={!ort}
-                  className="rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm outline-none focus:border-accent-400 disabled:text-neutral-400"
-                >
+              </Feld>
+              <Feld label="Umkreis">
+                <select name="umkreis" defaultValue={String(suche.umkreis)} className={FELD}>
                   {UMKREISE.map((km) => (
                     <option key={km} value={km}>
                       {`bis ${km} km`}
                     </option>
                   ))}
                 </select>
-                <select
-                  value={form}
-                  onChange={(e) => setForm(e.target.value as Form)}
-                  aria-label="Vor Ort oder per Video"
-                  className="rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm outline-none focus:border-accent-400"
-                >
+              </Feld>
+              <Feld label="Schwerpunkt">
+                <select name="bereich" defaultValue={suche.bereich} className={FELD}>
+                  <option value="">Alle Bereiche</option>
+                  {BEREICHE.map((b) => (
+                    <option key={b.id} value={b.id}>
+                      {b.label}
+                    </option>
+                  ))}
+                </select>
+              </Feld>
+              <Feld label="Form">
+                <select name="form" defaultValue={suche.form} className={FELD}>
                   <option value="alle">Vor Ort & Video</option>
                   <option value="vor_ort">Nur vor Ort</option>
                   <option value="online">Nur per Video</option>
                 </select>
-              </div>
-            </div>
-
-            {ort && (
-              <p className="-mt-4 mb-6 text-sm text-neutral-500">
-                {nahe.length === 0
-                  ? `Im Umkreis von ${umkreis} km um ${ort.label} gibt es noch kein Profil.`
-                  : `${nahe.length === 1 ? "1 Profil" : `${nahe.length} Profile`} im Umkreis von ${umkreis} km um ${ort.label}, nächste zuerst.`}
-              </p>
-            )}
-
-            {nahe.length === 0 && perVideo.length === 0 ? (
-              <p className="text-neutral-600">
-                Für diese Auswahl gibt es noch kein Profil.{" "}
-                <NextLink href={STARTERPAKET_URL} className="font-semibold text-accent-700 hover:underline">
-                  Starten Sie ohne Vorauswahl – passende Mediator:innen machen Ihnen Angebote
-                </NextLink>
-                .
-              </p>
-            ) : (
-              <>
-                {nahe.length > 0 && <Raster liste={nahe} merkliste={merkliste} />}
-                {perVideo.length > 0 && (
-                  <div className={nahe.length > 0 ? "mt-14" : undefined}>
-                    <h3 className="heading-3">Per Video, unabhängig vom Ort</h3>
-                    <p className="mb-6 mt-2 text-neutral-600">
-                      Diese Mediator:innen arbeiten weiter entfernt, führen die Mediation aber auch per Video.
-                    </p>
-                    <Raster liste={perVideo} merkliste={merkliste} />
-                  </div>
-                )}
-              </>
-            )}
-
-            {ort && (
-              <p className="mt-8 text-xs text-neutral-400">
-                Entfernung in Luftlinie. Ortsdaten:{" "}
-                <a href="https://www.geonames.org" className="underline" rel="noopener" target="_blank">
-                  GeoNames
-                </a>
-                ,{" "}
-                <a
-                  href="https://creativecommons.org/licenses/by/4.0/deed.de"
-                  className="underline"
-                  rel="noopener"
-                  target="_blank"
+              </Feld>
+              <div className="flex items-center gap-4">
+                <button
+                  type="submit"
+                  className="h-11 rounded-full bg-accent-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-accent-700"
                 >
-                  CC BY 4.0
-                </a>
+                  Suchen
+                </button>
+                {gefiltert && (
+                  <NextLink
+                    href={`${aktion}#verzeichnis`}
+                    className="text-sm font-medium text-neutral-500 hover:text-neutral-800"
+                  >
+                    Zurücksetzen
+                  </NextLink>
+                )}
+              </div>
+            </form>
+
+            {suche.wo && nahe.length > 0 && (
+              <p className="mb-6 text-sm text-neutral-500">
+                {`${nahe.length === 1 ? "1 Profil" : `${nahe.length} Profile`} im Umkreis von ${suche.umkreis} km um ${suche.wo}, nächste zuerst.`}
               </p>
             )}
+
+            {nahe.length === 0 ? (
+              <div className="rounded-3xl border border-neutral-200 bg-white p-6 text-neutral-700">
+                <p className="font-semibold text-neutral-900">
+                  {suche.wo
+                    ? `Im Umkreis von ${suche.umkreis} km um „${suche.wo}“ haben wir kein passendes Profil gefunden.`
+                    : "Für diese Auswahl gibt es noch kein Profil."}
+                </p>
+                {suche.wo && (
+                  <p className="mt-2 text-sm">
+                    Vielleicht kennen wir den Ort unter diesem Namen nicht – mit der Postleitzahl klappt es am
+                    sichersten. Oder Sie wählen einen größeren Umkreis.
+                  </p>
+                )}
+                <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
+                  <NextLink href={STARTERPAKET_URL} className="text-accent-700 hover:underline">
+                    Ohne Vorauswahl starten – passende Mediator:innen machen Ihnen Angebote
+                  </NextLink>
+                  {suche.form !== "online" && (
+                    <NextLink
+                      href={`${sucheHref(aktion, { bereich: suche.bereich, form: "online" })}#verzeichnis`}
+                      className="text-accent-700 hover:underline"
+                    >
+                      Mediator:innen per Video ansehen
+                    </NextLink>
+                  )}
+                </div>
+              </div>
+            ) : (
+              <Raster liste={nahe} merkliste={merkliste} />
+            )}
+
+            {perVideo.length > 0 && (
+              <div className="mt-14">
+                <h3 className="heading-3">Per Video, unabhängig vom Ort</h3>
+                <p className="mb-6 mt-2 text-neutral-600">
+                  Diese Mediator:innen arbeiten weiter entfernt, führen die Mediation aber auch per Video.
+                </p>
+                <Raster liste={perVideo} merkliste={merkliste} />
+              </div>
+            )}
+
+            <p className="mt-8 max-w-3xl text-xs leading-5 text-neutral-500">
+              Reihenfolge: ohne Ort alphabetisch, mit PLZ oder Ort nach Entfernung (Luftlinie zwischen
+              Postleitzahl-Mittelpunkten). Eine bezahlte Platzierung gibt es nicht. Ortsdaten:{" "}
+              <a href="https://www.geonames.org" className="underline" rel="noopener" target="_blank">
+                GeoNames
+              </a>
+              ,{" "}
+              <a
+                href="https://creativecommons.org/licenses/by/4.0/deed.de"
+                className="underline"
+                rel="noopener"
+                target="_blank"
+              >
+                CC BY 4.0
+              </a>
+              .
+            </p>
           </>
         )}
 
@@ -273,7 +236,7 @@ export function MediatorenVerzeichnis({
       </div>
       {vorgemerkt.length > 0 && (
         <MerklistenLeiste
-          namen={vorgemerkt.map((slug) => mediatoren.find((m) => m.slug === slug)?.anzeigename ?? slug)}
+          namen={vorgemerkt.map((slug) => alle.find((m) => m.slug === slug)?.anzeigename ?? slug)}
           href={starterpaketUrl(vorgemerkt)}
           onLeeren={merkliste.leeren}
         />
@@ -282,20 +245,40 @@ export function MediatorenVerzeichnis({
   );
 }
 
-function Raster({
+function Feld({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <label className="flex flex-col gap-1.5 text-xs font-semibold text-neutral-600">
+      {label}
+      {children}
+    </label>
+  );
+}
+
+function Hinweis({ titel, children }: { titel: string; children: React.ReactNode }) {
+  return (
+    <div className="rounded-3xl border border-neutral-200 bg-neutral-50 p-8 text-neutral-700">
+      <p className="text-lg font-semibold text-neutral-900">{titel}</p>
+      <p className="mt-2 max-w-2xl">{children}</p>
+      <Button href={STARTERPAKET_URL} className="mt-6">
+        Starterpaket buchen
+      </Button>
+    </div>
+  );
+}
+
+export function Raster({
   liste,
   merkliste,
 }: {
-  liste: { m: VerzeichnisMediator; km: number | null }[];
+  liste: Mediator[];
   merkliste: ReturnType<typeof useMerkliste>;
 }) {
   return (
     <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {liste.map(({ m, km }) => (
+      {liste.map((m) => (
         <li key={m.slug}>
-          <Karte
+          <MediatorKarte
             m={m}
-            km={km}
             vorgemerkt={merkliste.vorgemerkt(m.slug)}
             gesperrt={merkliste.voll && !merkliste.vorgemerkt(m.slug)}
             onMerken={() => merkliste.umschalten(m.slug)}
@@ -341,39 +324,21 @@ function MerklistenLeiste({
   );
 }
 
-function Chip({ an, onClick, children }: { an: boolean; onClick: () => void; children: React.ReactNode }) {
-  return (
-    <button
-      type="button"
-      aria-pressed={an}
-      onClick={onClick}
-      className={clsx(
-        "rounded-full border px-4 py-2 text-sm font-medium transition-colors",
-        an
-          ? "border-accent-500 bg-accent-50 text-accent-800"
-          : "border-neutral-200 bg-white text-neutral-600 hover:border-neutral-300 hover:text-neutral-900",
-      )}
-    >
-      {children}
-    </button>
-  );
-}
-
-function Karte({
+/** Karte im Verzeichnis und auf /suche. Ohne `onMerken` kein Merken-Button. */
+export function MediatorKarte({
   m,
-  km,
-  vorgemerkt,
-  gesperrt,
+  vorgemerkt = false,
+  gesperrt = false,
   onMerken,
 }: {
-  m: VerzeichnisMediator;
-  km: number | null;
-  vorgemerkt: boolean;
-  gesperrt: boolean;
-  onMerken: () => void;
+  m: Mediator;
+  vorgemerkt?: boolean;
+  gesperrt?: boolean;
+  onMerken?: () => void;
 }) {
   const foto = fotoUrl(m);
   const satz = stundensatzLabel(m.stundensatz_cent);
+  const km = m.entfernung_km;
   // Kein Button im Link: Die Karte ist ein Container, Foto und Name
   // verlinken auf das Profil, der Merken-Button steht daneben.
   return (
@@ -390,18 +355,19 @@ function Karte({
         aria-hidden
       >
         {foto ? (
-          // Bilder kommen über den eigenen Proxy; next/image bräuchte dafür nichts extra, optimiert aber
-          // auch nichts, was kerno nicht schon klein liefert.
+          // Bilder kommen über den eigenen Proxy, feste Kachelgröße.
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={foto}
-            alt=""
+            alt={`Foto von ${m.anzeigename}`}
+            width={480}
+            height={360}
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
             loading="lazy"
           />
         ) : (
           <div className="flex h-full items-center justify-center text-4xl font-semibold text-neutral-300">
-            {m.anzeigename.charAt(0)}
+            {initialen(m.anzeigename)}
           </div>
         )}
         {vorgemerkt && (
@@ -419,7 +385,7 @@ function Karte({
         </NextLink>
         {m.titel && <p className="mt-1 text-sm text-neutral-600">{m.titel}</p>}
         <p className="mt-3 text-sm text-neutral-500">
-          {[m.orte.join(", "), km !== null && kmLabel(km), m.vor_ort && "vor Ort", m.online && "per Video"]
+          {[m.orte.join(", "), km != null && kmLabel(km), m.vor_ort && "vor Ort", m.online && "per Video"]
             .filter(Boolean)
             .join(" · ")}
         </p>
@@ -434,7 +400,7 @@ function Karte({
         )}
         {satz && <p className="mt-4 text-sm text-neutral-700">{satz}</p>}
         <div className="mt-auto flex items-center justify-between gap-3 pt-6 text-sm">
-          <MerkenButton vorgemerkt={vorgemerkt} gesperrt={gesperrt} onClick={onMerken} />
+          {onMerken ? <MerkenButton vorgemerkt={vorgemerkt} gesperrt={gesperrt} onClick={onMerken} /> : <span />}
           <NextLink href={`/mediator-finden/${m.slug}`} className="font-semibold text-accent-700">
             Profil <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
           </NextLink>

@@ -1,10 +1,9 @@
 /**
- * Orte und Postleitzahlen → Koordinaten, für Umkreissuche und Ortsseiten
- * im Verzeichnis (/mediator-finden).
+ * Orte und Postleitzahlen → Koordinaten, für die Ortsseiten im
+ * Verzeichnis (/mediator-finden/ort/…, lib/ortsseiten.ts). Die Umkreissuche
+ * selbst macht der Kern (lib/mediatoren.ts).
  *
- * NUR SERVERSEITIG importieren: orte-de.json ist gut 1 MB. Der Browser
- * fragt über /api/orte (eine Zeile pro Anfrage) und bekommt die Punkte der
- * Mediator:innen fertig mitgeliefert (punkteFuer).
+ * NUR SERVERSEITIG importieren: orte-de.json ist gut 1 MB.
  *
  * Daten: GeoNames, CC BY 4.0 – erzeugt mit scripts/geo-orte.mjs.
  */

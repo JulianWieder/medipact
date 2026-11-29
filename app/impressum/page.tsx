@@ -69,6 +69,27 @@ export default function ImpressumPage() {
 
           <section>
             <h2 className="mb-3 text-sm font-bold uppercase tracking-widest text-neutral-400">
+              Quellen
+            </h2>
+            <p className="text-base leading-7">
+              Postleitzahlen:{" "}
+              <a href="https://www.geonames.org" className="text-accent-700 hover:underline" rel="noopener">
+                GeoNames (geonames.org)
+              </a>
+              ,{" "}
+              <a
+                href="https://creativecommons.org/licenses/by/4.0/deed.de"
+                className="text-accent-700 hover:underline"
+                rel="noopener"
+              >
+                CC BY 4.0
+              </a>
+              {" "}– für die Umkreissuche im Verzeichnis der Mediator:innen.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 text-sm font-bold uppercase tracking-widest text-neutral-400">
               Hinweis zur Streitbeilegung
             </h2>
             <p className="text-base leading-7">

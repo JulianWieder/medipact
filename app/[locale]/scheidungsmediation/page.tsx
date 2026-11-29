@@ -129,6 +129,7 @@ export default async function TrennungPage({
       <JsonLd data={en ? serviceSchemaEn : serviceSchemaDe} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+        mobileCta
         {...content}
         heroImage={{
           src: trennungPhoto,

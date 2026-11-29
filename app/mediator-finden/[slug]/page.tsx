@@ -7,7 +7,9 @@ import { KENNENLERN_ANZAHL, KENNENLERN_MINUTEN, STARTPAKET_DANACH, STARTPAKET_NA
 import { ProfilAuswahl } from "../MerkenButton";
 import {
   bereichLabel,
+  datumLabel,
   fotoUrl,
+  initialen,
   ladeMediator,
   ladeMediatoren,
   stundensatzLabel,
@@ -22,12 +24,17 @@ import { mitPunkten, ortsseiteZu } from "@/lib/ortsseiten";
 // Mediatorin rankt, ist eine Visitenkarte für den Direktkontakt an uns
 // vorbei. Gefunden wird über /mediator-finden und die Ortsseiten; dort
 // stehen nur Vorname und Initial, keine Kontaktdaten.
+//
+// Diese Adresse verlinkt der Workspace („Ihr Profil auf der Website
+// ansehen“) – nicht umbenennen. Ist der Kern nicht erreichbar, kommt kein
+// 404, sondern ein Hinweis (das Profil gibt es ja vermutlich).
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const m = await ladeMediator(slug);
+  if (m === undefined) return { title: "Profil gerade nicht verfügbar | medipact", robots: { index: false } };
   if (!m) return { title: "Profil nicht gefunden | medipact", robots: { index: false } };
   const ort = m.orte[0] ? ` in ${m.orte[0]}` : "";
   return {
@@ -46,10 +53,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function MediatorProfil({ params }: Props) {
   const { slug } = await params;
   const m = await ladeMediator(slug);
+  if (m === undefined) return <NichtVerfuegbar />;
   if (!m) notFound();
 
   const foto = fotoUrl(m);
   const satz = stundensatzLabel(m.stundensatz_cent);
+  const geprueft = datumLabel(m.geprueft_am);
+  const werdegang = (m.werdegang ?? []).filter((w) => w.station?.trim());
+  const mitgliedschaften = (m.mitgliedschaften ?? []).filter((x) => x.trim());
+  const veroeffentlichungen = (m.veroeffentlichungen ?? []).filter((x) => x.trim());
+  const fachanwaltschaften = (m.fachanwaltschaften ?? []).filter((x) => x.trim());
   // Ort verlinkt auf die Ortsseite (lib/ortsseiten.ts), aber nur, wenn dort
   // mehr steht als dieses eine Profil.
   const alle = mitPunkten(await ladeMediatoren());
@@ -67,10 +80,16 @@ export default async function MediatorProfil({ params }: Props) {
               <div className="aspect-square overflow-hidden rounded-3xl border border-neutral-200 bg-neutral-100">
                 {foto ? (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={foto} alt={`Foto von ${m.anzeigename}`} className="h-full w-full object-cover" />
+                  <img
+                    src={foto}
+                    alt={`Foto von ${m.anzeigename}`}
+                    width={352}
+                    height={352}
+                    className="h-full w-full object-cover"
+                  />
                 ) : (
                   <div className="flex h-full items-center justify-center text-7xl font-semibold text-neutral-300">
-                    {m.anzeigename.charAt(0)}
+                    {initialen(m.anzeigename)}
                   </div>
                 )}
               </div>
@@ -101,6 +120,8 @@ export default async function MediatorProfil({ params }: Props) {
                   </Zeile>
                   {m.sprachen.length > 0 && <Zeile label="Sprachen">{m.sprachen.join(", ")}</Zeile>}
                   {satz && <Zeile label="Honorar">{satz}</Zeile>}
+                  {m.kammer && <Zeile label="Kammer">{m.kammer}</Zeile>}
+                  {m.zulassung_jahr != null && <Zeile label="Zugelassen seit">{m.zulassung_jahr}</Zeile>}
                   <Zeile label="Kennenlernen">{KENNENLERN_MINUTEN} Min., im Starterpaket</Zeile>
                 </dl>
                 <ProfilAuswahl slug={m.slug} />
@@ -129,11 +150,36 @@ export default async function MediatorProfil({ params }: Props) {
                   <p className="mt-4 whitespace-pre-line text-lg leading-8 text-neutral-700">{m.kurzvita}</p>
                 </div>
               )}
+              {werdegang.length > 0 && (
+                <div className="mt-10">
+                  <h2 className="heading-3">Werdegang</h2>
+                  <ol className="mt-4 space-y-3 border-l border-neutral-200 pl-5">
+                    {werdegang.map((w, i) => (
+                      <li key={i} className="leading-7 text-neutral-700">
+                        {w.jahr != null && <span className="mr-3 font-semibold text-neutral-900">{w.jahr}</span>}
+                        {w.station}
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
               {m.ausbildung && (
                 <div className="mt-10">
                   <h2 className="heading-3">Ausbildung</h2>
                   <p className="mt-4 whitespace-pre-line leading-7 text-neutral-700">{m.ausbildung}</p>
                 </div>
+              )}
+              {fachanwaltschaften.length > 0 && (
+                <Liste titel="Fachanwaltschaften" eintraege={fachanwaltschaften} />
+              )}
+              {mitgliedschaften.length > 0 && <Liste titel="Mitgliedschaften" eintraege={mitgliedschaften} />}
+              {veroeffentlichungen.length > 0 && (
+                <Liste titel="Veröffentlichungen" eintraege={veroeffentlichungen} />
+              )}
+              {geprueft && (
+                <p className="mt-10 text-sm text-neutral-500">
+                  {`Angaben geprüft am ${geprueft}. Wir prüfen die Qualifikation, bevor ein Profil erscheint.`}
+                </p>
               )}
               <div className="mt-12 rounded-3xl bg-neutral-50 p-6 text-neutral-700">
                 <h2 className="heading-3">So geht es weiter</h2>
@@ -153,6 +199,38 @@ export default async function MediatorProfil({ params }: Props) {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+function Liste({ titel, eintraege }: { titel: string; eintraege: string[] }) {
+  return (
+    <div className="mt-10">
+      <h2 className="heading-3">{titel}</h2>
+      <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-neutral-700">
+        {eintraege.map((e, i) => (
+          <li key={i}>{e}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function NichtVerfuegbar() {
+  return (
+    <main>
+      <section className="section section-base pt-28 lg:pt-32">
+        <div className="container max-w-3xl">
+          <Breadcrumbs items={[{ label: "Mediator finden", href: "/mediator-finden" }, { label: "Profil" }]} />
+          <h1 className="heading-2 mt-8">Das Profil ist gerade nicht verfügbar.</h1>
+          <p className="mt-4 text-lg leading-8 text-neutral-600">
+            Wir können die Angaben im Moment nicht laden. Bitte versuchen Sie es in ein paar Minuten noch einmal.
+          </p>
+          <NextLink href="/mediator-finden" className="mt-6 inline-block font-semibold text-accent-700 hover:underline">
+            Zum Verzeichnis
+          </NextLink>
         </div>
       </section>
     </main>

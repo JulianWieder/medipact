@@ -69,6 +69,7 @@ export default function NachbarschaftPage() {
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+      mobileCta
       {...nachbarschaftPageContent}
       heroImage={{
         src: nachbarnPhoto,

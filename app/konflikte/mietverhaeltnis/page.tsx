@@ -62,6 +62,7 @@ export default function MietverhaeltnisPage() {
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+        mobileCta
         {...mietverhaeltnisPageContent}
         einordnung
         heroImage={{

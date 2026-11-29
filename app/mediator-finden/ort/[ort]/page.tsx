@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { pageMetadata } from "@/lib/seo";
 import { ladeMediatoren } from "@/lib/mediatoren";
-import { mitPunkten, ortsseite, ortsseiten } from "@/lib/ortsseiten";
+import { ORT_UMKREIS_KM, mitPunkten, ortsseite, ortsseiten } from "@/lib/ortsseiten";
 import { OrtsseiteInhalt } from "../OrtsseiteInhalt";
+import { sucheMediatoren } from "../../suche";
 
 // Ortsseite „Mediation in München" (lib/ortsseiten.ts). Es gibt sie für
 // jeden Ort, den ein Vor-Ort-Profil angibt; in den Index erst ab INDEX_AB
@@ -37,5 +38,8 @@ export default async function Ortsseite({ params }: Props) {
   const alle = ortsseiten(mediatoren);
   const seite = alle.find((s) => s.slug === ort);
   if (!seite) notFound();
-  return <OrtsseiteInhalt seite={seite} mediatoren={mediatoren} weitereOrte={alle.filter((s) => s.indexiert)} />;
+  // Welche Ortsseiten es gibt, entscheiden die Ortsangaben der Profile
+  // (lib/ortsseiten.ts); die Liste darauf kommt wie im Verzeichnis aus dem Kern.
+  const ergebnis = await sucheMediatoren({ wo: seite.ort.name, umkreis: ORT_UMKREIS_KM, bereich: "", form: "alle" });
+  return <OrtsseiteInhalt seite={seite} ergebnis={ergebnis} weitereOrte={alle.filter((s) => s.indexiert)} />;
 }

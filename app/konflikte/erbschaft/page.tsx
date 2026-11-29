@@ -67,6 +67,7 @@ export default function ErbschaftPage() {
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+        mobileCta
         {...erbschaftPageContent}
         afterHero={
           <EignungscheckTeaser

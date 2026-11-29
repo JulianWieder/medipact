@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import NextLink from "next/link";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
+import { MobileCtaLeiste } from "@/app/components/ui/MobileCtaLeiste";
 import preisPhoto from "../../fotos/medi_preis.jpg";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/app/components/JsonLd";
@@ -176,12 +178,12 @@ export default function Preise() {
                   </p>
                 </div>
               </div>
-              <a
+              <NextLink
                 href="/konflikt-logbuch"
                 className="shrink-0 rounded-xl border-2 border-accent-600 px-6 py-2.5 text-sm font-bold text-accent-700 transition hover:bg-accent-600 hover:text-white"
               >
                 Kostenlos starten →
-              </a>
+              </NextLink>
             </div>
           </div>
         </section>
@@ -203,12 +205,12 @@ export default function Preise() {
             <p className="text-sm text-neutral-600">
               Zum Vergleich: Was dieselbe Sache vor Gericht kosten würde,
               rechnet Ihnen der{" "}
-              <a
+              <NextLink
                 href="/kostenrechner"
                 className="font-semibold text-accent-700 underline"
               >
                 Prozesskosten-Rechner
-              </a>{" "}
+              </NextLink>{" "}
               nach den gesetzlichen Gebührentabellen aus – inklusive der Frage,
               was passiert, wenn Ihr Anwalt nach Stunden abrechnet.
             </p>
@@ -217,12 +219,12 @@ export default function Preise() {
             <p className="mt-3 text-sm text-neutral-600">
               Warum bei uns überhaupt ein Festpreis und kein Stundensatz steht,
               erklärt der{" "}
-              <a
+              <NextLink
                 href="/einigung"
                 className="font-semibold text-accent-700 underline"
               >
                 standardisierte Einigungsprozess
-              </a>
+              </NextLink>
               .
             </p>
           </div>
@@ -307,9 +309,9 @@ export default function Preise() {
                   </div>
                   <p className="text-xs text-neutral-600 -mt-3">
                     <Icon name="arrow-right" size={12} color="currentColor" /> Pro Partei – wenn ihr euch über die Trennung einig seid und nur noch die Folgen regeln wollt.{" "}
-                    <a href="/scheidungsmediation" className="underline">
+                    <NextLink href="/scheidungsmediation" className="underline">
                       Was zu regeln ist
-                    </a>
+                    </NextLink>
                   </p>
 
                   <div className="flex justify-between items-center mt-4">
@@ -1015,12 +1017,12 @@ export default function Preise() {
             </div>
 
             <div className="mt-8 text-center">
-              <a
+              <NextLink
                 href="/konflikte/odr"
                 className="inline-flex items-center justify-center text-sm font-semibold text-accent-300 transition hover:text-accent-200"
               >
                 Mehr zur Online Dispute Resolution (ODR) →
-              </a>
+              </NextLink>
             </div>
           </div>
         </section>
@@ -1233,6 +1235,11 @@ export default function Preise() {
           </div>
         </section>
       </main>
+      {/* Handy: Starterpaket und Rückfrage bleiben beim Scrollen erreichbar. */}
+      <MobileCtaLeiste
+        primaer={{ label: "Starterpaket buchen", href: STARTERPAKET_URL }}
+        sekundaer={{ label: "Frage stellen", href: "/kontakt" }}
+      />
     </>
   );
 }

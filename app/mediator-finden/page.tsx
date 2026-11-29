@@ -5,7 +5,6 @@ import { JsonLd } from "@/app/components/JsonLd";
 import gespraechPhoto from "@/fotos/medi_gespraech.jpg";
 import einordnenPhoto from "@/fotos/medi_einordnen.jpg";
 import { pageMetadata } from "@/lib/seo";
-import { ladeMediatoren } from "@/lib/mediatoren";
 import { mitPunkten, ortsseiten } from "@/lib/ortsseiten";
 import {
   KENNENLERN_ANZAHL,
@@ -14,6 +13,7 @@ import {
   STARTPAKET_PREIS_EUR,
 } from "@/lib/mediatorVermittlung";
 import { MediatorenVerzeichnis } from "./MediatorenVerzeichnis";
+import { sucheAus, sucheMediatoren } from "./suche";
 
 // Zusatzbaustein neben dem Online-Verfahren (siehe Kopf von
 // mediatorFindenPage.ts). Zielphrase ist „Mediator finden": Wer so sucht,
@@ -62,11 +62,15 @@ const faqSchema = {
   })),
 };
 
-export default async function MediatorFindenPage() {
-  // Aus kerno, alle fünf Minuten frisch (lib/mediatoren.ts). Leer, solange
-  // noch niemand freigegeben ist – die Seite zeigt dann den Weg über die Anfrage.
-  const mediatoren = mitPunkten(await ladeMediatoren());
-  const orte = ortsseiten(mediatoren)
+type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
+
+export default async function MediatorFindenPage({ searchParams }: Props) {
+  // Filter als GET-Parameter (wo, umkreis, bereich, form) – das Formular
+  // funktioniert ohne JavaScript. Die Treffer kommen aus dem Kern, alle fünf
+  // Minuten frisch (lib/mediatoren.ts). Ist der Kern nicht erreichbar, zeigt
+  // das Verzeichnis einen Hinweis statt Live-Daten.
+  const ergebnis = await sucheMediatoren(sucheAus(await searchParams));
+  const orte = ortsseiten(mitPunkten(ergebnis.alle))
     .filter((o) => o.indexiert)
     .map((o) => ({ slug: o.slug, name: o.ort.name }));
   return (
@@ -84,7 +88,7 @@ export default async function MediatorFindenPage() {
           alt: "Unterlagen werden gemeinsam durchgesehen und eingeordnet",
         }}
         breadcrumbs={[{ label: "Mediator finden" }]}
-        afterHero={<MediatorenVerzeichnis mediatoren={mediatoren} ortsseiten={orte} />}
+        afterHero={<MediatorenVerzeichnis ergebnis={ergebnis} ortsseiten={orte} />}
         showLogbuchHinweis={false}
         relatedCases={[
           { label: "Scheidungsmediation", href: "/scheidungsmediation" },

@@ -67,6 +67,13 @@ instead of hand-rolling the same markup per call-site:
   Wrapper-`div` legen, sonst klebt sie bis in den Footer; jeder Eintrag
   braucht eine passende `id` auf der Seite.
 
+- **`MobileCtaLeiste.tsx`** — feste CTA-Leiste unten, nur auf dem Handy:
+  erscheint nach dem Hero, verschwindet ab dem Schluss-CTA (`#cta`). Im
+  `MarketingPageTemplate` per `mobileCta` (an auf `/konflikte/*` und
+  `/scheidungsmediation`), auf `/preise` direkt. Nicht auf
+  `/mediator-finden` (dort sitzt unten die Merkliste) und nie im
+  eingeloggten Bereich.
+
 When adding a similar effect to another page, build a small page-specific
 component on top of these primitives (don't fork their internals) so
 the underlying animation behavior stays consistent across the site.
@@ -134,6 +141,16 @@ the card carries a separate `anlass: "geschaeft"` field in `messages/*.json`). W
 page lists conflict types (ThemenTabs, EmpfehlungenGrid, Header dropdown,
 `/konflikte` overview, sitemap, metadata descriptions), include all four —
 geschaeft was added last and is easy to forget.
+
+## Verzeichnis der Mediator:innen (nur über den Kern)
+
+`/mediator-finden`, `/mediator-finden/[slug]` (+ `/foto`), die Ortsseiten
+und `/suche` holen alles serverseitig aus kerno-api (`lib/mediatoren.ts`,
+`KERNO_API_URL`, `KERNO_MANDANT_HOST`). Umkreis, Entfernung und
+Reihenfolge rechnet der Kern — nicht auf der Website nachbauen; was fehlt,
+im Kern ergänzen. Kern nicht erreichbar → Hinweis statt Absturz.
+Profilseiten bleiben noindex, keine Kontaktdaten. Die Profiladresse
+verlinkt der Workspace, nicht umbenennen. Keine Fallbewertung (RDG).
 
 ## Seitenaufrufe (eigenes Log, ohne Cookies)
 

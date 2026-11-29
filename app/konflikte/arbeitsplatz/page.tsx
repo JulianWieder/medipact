@@ -62,6 +62,7 @@ export default function ArbeitsplatzPage() {
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+        mobileCta
         {...arbeitsplatzPageContent}
         heroImage={{
           src: arbeitsplatzPhoto,

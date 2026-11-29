@@ -1,5 +1,6 @@
 "use client";
 
+import { MobileCtaLeiste } from "@/app/components/ui/MobileCtaLeiste";
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import { Button } from "@/app/components/ui/Button";
 import { Card } from "@/app/components/ui/Card";
@@ -140,6 +141,10 @@ type MarketingPageTemplateProps = {
   /** Logbuch-Teaser vor dem Schluss-CTA. Standard an; aus auf Seiten, die
    * nicht die Streitpartei ansprechen oder einen anderen Einstieg verkaufen. */
   showLogbuchHinweis?: boolean;
+  /** Feste CTA-Leiste unten auf dem Handy (ui/MobileCtaLeiste) mit
+   * denselben zwei Buttons wie im Schluss-CTA. Standard aus; an auf den
+   * Konflikt-Seiten. */
+  mobileCta?: boolean;
   /** Hinweis auf die Vermittlung einer persönlichen Mediatorin
    * (/mediator-finden). Nur auf den Konflikt-Seiten; Standard aus. */
   mediatorHinweis?: boolean;
@@ -227,6 +232,7 @@ export function MarketingPageTemplate({
   finalCta,
   finalPrimaryCta,
   showLogbuchHinweis = true,
+  mobileCta = false,
   mediatorHinweis = false,
   einordnung = false,
   einordnungPreis,
@@ -658,6 +664,7 @@ export function MarketingPageTemplate({
           </div>
         </section>
       </main>
+      {mobileCta && <MobileCtaLeiste primaer={primaryFinalCta} sekundaer={finalCta} />}
     </>
   );
 }

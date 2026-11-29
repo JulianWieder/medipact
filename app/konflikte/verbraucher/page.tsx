@@ -65,6 +65,7 @@ export default function VerbraucherPage() {
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+        mobileCta
         {...verbraucherPageContent}
         einordnung
         heroImage={{

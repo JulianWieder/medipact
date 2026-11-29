@@ -69,6 +69,7 @@ export default function OdrPage() {
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
       <MarketingPageTemplate
+        mobileCta
         {...odrPageContent}
         heroImage={{
           src: teamPhoto,

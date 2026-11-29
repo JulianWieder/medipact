@@ -1,7 +1,7 @@
 /**
- * Umkreis-Rechnung fürs Verzeichnis – ohne Geodaten, also auch im Browser
- * nutzbar. Das Auflösen von PLZ/Ort zu Koordinaten macht lib/geo.ts auf dem
- * Server.
+ * Umkreis-Rechnung für die Ortsseiten (lib/ortsseiten.ts): welche Orte eine
+ * eigene Seite bekommen. Die Suche im Verzeichnis rechnet NICHT hier,
+ * sondern im Kern (lib/mediatoren.ts: ladeVerzeichnis).
  */
 
 import type { Mediator } from "./mediatoren";
@@ -28,8 +28,4 @@ export function entfernungKm(a: { lat: number; lon: number }, b: { lat: number; 
 export function naechsteKm(m: VerzeichnisMediator, punkt: Punkt): number | null {
   if (m.punkte.length === 0) return null;
   return Math.min(...m.punkte.map((p) => entfernungKm(p, punkt)));
-}
-
-export function kmLabel(km: number): string {
-  return km < 2 ? "unter 2 km" : `ca. ${Math.round(km)} km`;
 }
