@@ -15,7 +15,7 @@ export const article: RatgeberArticle = {
   description:
     "Wirtschaftsmediation erklärt: Wann sich Mediation bei Gesellschafterstreit, Teamkonflikten und B2B-Streit lohnt, wie sie abläuft und was sie kostet.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
-  updated: "2026-11-09",
+  updated: "2026-11-29",
   readingMinutes: 9,
   intro:
     "Man hat die Firma zusammen aufgebaut, Nächte durchgearbeitet, den ersten großen Auftrag gefeiert. Jetzt gehen E-Mails nur noch in Kopie an den Anwalt. Oder: Der Lieferant, mit dem man seit zehn Jahren arbeitet, schickt statt eines Anrufs eine Mahnung. Konflikte gehören zum Geschäftsleben – zwischen Gesellschaftern, im Team oder mit Geschäftspartnern. Werden sie nicht gelöst, kosten sie Zeit, Geld und oft die Geschäftsbeziehung. Wirtschaftsmediation bietet einen strukturierten Weg, solche Konflikte schnell, vertraulich und ohne Gericht zu klären.",
@@ -113,6 +113,14 @@ export const article: RatgeberArticle = {
     {
       type: "paragraph",
       text: "Besonderheit im Geschäftskontext: Häufig sitzen nicht nur zwei Personen am Tisch, sondern Organisationen. Dann ist wichtig, dass die Verhandelnden entscheidungsbefugt sind und interne Abstimmungen eingeplant werden. Auch die rechtliche Prüfung der Abschlussvereinbarung – etwa durch Anwälte oder Steuerberater – gehört bei wirtschaftlichen Konflikten zum guten Standard.",
+    },
+    {
+      type: "paragraph",
+      text: "Deshalb ist die Auftragsklärung im Geschäftskontext aufwendiger als in der Familie. Zu klären ist zuerst, wer überhaupt mit dem Mediator spricht: Häufig organisiert die Rechtsabteilung, entscheiden muss aber die Geschäftsführung oder ein Gesellschafter. Begleiten Anwälte ihre Mandanten, gehört vorab ein Gespräch über ihre Rolle dazu – beraten sie im Hintergrund, sitzen sie mit am Tisch, sprechen sie für ihre Seite?",
+    },
+    {
+      type: "paragraph",
+      text: "Am Ende der Vorbereitung steht ein Mediationsvertrag zwischen den Unternehmen und dem Mediator: wer welches Unternehmen vertritt, was das Ziel ist, was vertraulich bleibt, wie das Verfahren beendet werden kann und wer die Kosten trägt. Was typischerweise hineingehört, steht im Ratgeber [5 Phasen der Mediation](/ratgeber/5-phasen-der-mediation#mediationsvertrag).",
     },
     { type: "heading", text: "Ein Beispiel: Wenn zwei Gesellschafter nicht mehr miteinander reden" },
     {

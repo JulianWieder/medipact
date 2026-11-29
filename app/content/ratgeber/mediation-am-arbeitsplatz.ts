@@ -14,7 +14,7 @@ export const article: RatgeberArticle = {
   description:
     "Konflikte am Arbeitsplatz: Wann Mediation sinnvoll ist, wie sie zwischen Mitarbeitenden oder mit der Führungskraft abläuft und was Arbeitgeber beachten.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
-  updated: "2026-11-09",
+  updated: "2026-11-29",
   readingMinutes: 9,
   intro:
     "Sonntagabend, und der Magen zieht sich zusammen. Nicht wegen der Arbeit – wegen der Kollegin, die seit Wochen nicht mehr grüßt, oder wegen des Vorgesetzten, bei dem jede Rückfrage wie ein Angriff ankommt. Ein Konflikt am Arbeitsplatz bleibt nicht im Büro; er sitzt mit am Abendbrottisch und liegt nachts mit wach. Ungelöste Konflikte im Team gehören zu den teuersten Problemen im Arbeitsalltag: Sie kosten Motivation, Produktivität und nicht selten gute Mitarbeitende. Mediation am Arbeitsplatz setzt an, bevor Kündigung, Krankschreibung oder Arbeitsgericht die einzigen Auswege scheinen.",
@@ -97,6 +97,14 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Oft beauftragt und bezahlt der Arbeitgeber die Mediation, ist aber nicht Partei. Damit das funktioniert, braucht es Klarheit: Die Teilnahme ist freiwillig, die Inhalte sind vertraulich, und es gibt keine Nachteile für die Beteiligten. Sinnvoll ist, vorab zu vereinbaren, was der Arbeitgeber am Ende erfährt – üblicherweise nur, ob eine Einigung erzielt wurde und was für die Umsetzung nötig ist.",
     },
+    {
+      type: "paragraph",
+      text: "Wichtig für Sie als Beteiligte: Auch wenn der Arbeitgeber zahlt, arbeitet der Mediator nicht für ihn. Er ist allen Konfliktparteien gleich verpflichtet, gibt keinen Rechtsrat und entscheidet nichts. Mit der zuständigen Führungskraft klärt er vorab nur den Rahmen – Ziel, Beteiligte, was am Ende zurückgemeldet wird. Wie Sie miteinander arbeiten, vereinbaren Sie danach selbst, in der ersten gemeinsamen Sitzung.",
+    },
+    {
+      type: "paragraph",
+      text: "Wird Ihnen vor dem ersten gemeinsamen Termin ein Einzelgespräch angeboten, dürfen Sie fragen, mit wem der Mediator schon gesprochen hat und was er bereits weiß. Ein seriöser Mediator beantwortet das offen.",
+    },
     { type: "heading", text: "Ihre Rechte – und eine Frist, die Sie kennen müssen" },
     {
       type: "paragraph",
@@ -140,6 +148,11 @@ export const article: RatgeberArticle = {
       question: "Was bringt Mediation bei Konflikten am Arbeitsplatz?",
       answer:
         "Mediation klärt Konflikte strukturiert und vertraulich, bevor sie zu Kündigung, Krankenstand oder Gerichtsverfahren führen. Ziel sind konkrete Vereinbarungen, mit denen die Zusammenarbeit wieder funktioniert.",
+    },
+    {
+      question: "Arbeitet der Mediator für den Arbeitgeber, wenn dieser zahlt?",
+      answer:
+        "Nein. Der Arbeitgeber beauftragt und bezahlt die Mediation oft, ist aber nicht Partei. Der Mediator ist allen Beteiligten gleich verpflichtet, die Inhalte bleiben vertraulich, und vorab wird vereinbart, was der Arbeitgeber am Ende erfährt.",
     },
     {
       question: "Ist die Teilnahme an einer Mediation im Betrieb freiwillig?",

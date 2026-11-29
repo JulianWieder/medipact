@@ -13,8 +13,8 @@ export const article: RatgeberArticle = {
   description:
     "Der Streit eskaliert gerade? 3 Regeln für jetzt: nichts Unumkehrbares tun, sofort dokumentieren, nicht verbreitern – plus Checkliste für 48 Stunden.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-10-31",
-  readingMinutes: 8,
+  updated: "2026-11-29",
+  readingMinutes: 9,
   intro:
     "Eine wütende E-Mail, ein eskaliertes Gespräch im Treppenhaus, eine Drohung mit dem Anwalt: In der akuten Konfliktlage entscheidet sich oft, ob ein Streit lösbar bleibt oder dauerhaft vergiftet wird. Die gute Nachricht: Die ersten 48 Stunden folgen einfachen Regeln. Dieser Ratgeber zeigt, was jetzt hilft – und welche verständlichen Impulse Sie teuer zu stehen kommen können.",
   blocks: [
@@ -71,6 +71,11 @@ export const article: RatgeberArticle = {
         "Klären, was Sie eigentlich wollen: Wiedergutmachung? Ruhe? Die Beziehung retten? Ihre Antwort bestimmt den richtigen nächsten Schritt.",
         "Erst dann reagieren: kurz, sachlich, ohne Vorwürfe – oder bewusst ein Gesprächsangebot machen.",
       ],
+    },
+    { type: "heading", text: "Wenn Sie ein gemeinsames Gespräch wollen" },
+    {
+      type: "paragraph",
+      text: "Ist der erste Sturm vorbei, stellt sich die Frage, wie Sie die andere Seite überhaupt an einen Tisch bekommen. Mediatoren richten das erste Gespräch mit einer Seite genau darauf aus: nicht den Streit im Detail erzählen, sondern überlegen, wer die andere Seite am besten anspricht und wie. Manchmal sind Sie das selbst, mit einer kurzen Nachricht ohne Vorwürfe. Manchmal ist es eine dritte Person, der beide vertrauen – oder eine neutrale Einladung. Wie Sie den Vorschlag formulieren, steht im [Leitfaden zur Mediation](/ratgeber/mediation-als-konfliktloesung).",
     },
     { type: "heading", text: "Wann Sie Hilfe von außen holen sollten" },
     {

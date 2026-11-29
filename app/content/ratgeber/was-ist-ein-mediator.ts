@@ -16,8 +16,8 @@ export const article: RatgeberArticle = {
   description:
     "Was macht ein Mediator – und was nicht? Rolle und Pflichten nach dem Mediationsgesetz, Unterschied zu Richter und Anwalt, 130 Stunden Ausbildung.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-21",
-  readingMinutes: 9,
+  updated: "2026-11-29",
+  readingMinutes: 11,
   intro:
     "Wenn zwei Menschen nicht mehr miteinander reden können, braucht es jemanden, der nicht mitstreitet. Jemanden, der zuhört, ohne Partei zu ergreifen, und der einen Raum schafft, in dem beide wieder ausreden dürfen. Das ist der Mediator: die neutrale Person, die durch ein Mediationsverfahren führt. Anders als ein Richter entscheidet er nichts – seine Aufgabe ist eine andere. Dieser Artikel erklärt, was ein Mediator genau tut, wozu ihn das Gesetz verpflichtet, wo seine Grenzen liegen und woran man einen guten erkennt.",
   blocks: [
@@ -39,6 +39,23 @@ export const article: RatgeberArticle = {
     {
       type: "callout",
       text: "So stellt sich ein Mediator zu Beginn typischerweise vor: „Ich bin allparteilich. Das heißt, ich bin für Sie beide gleichermaßen da und werde nicht beurteilen, wer recht hat. Ich treffe auch keine Entscheidungen. Meine Aufgabe ist, das Gespräch so zu strukturieren, dass jeder von Ihnen gehört wird.“ Wie die ganze Einleitung klingt, zeigt das [Beispiel einer ersten Sitzung](/ratgeber/5-phasen-der-mediation#beispiel-einleitung).",
+    },
+    { type: "heading", text: "Drei Kompetenzen: Person, Problem, Prozess" },
+    {
+      type: "paragraph",
+      text: "Was einen guten Mediator ausmacht, lässt sich an drei Ebenen festmachen:",
+    },
+    {
+      type: "list",
+      items: [
+        "Person: Er baut zu beiden Seiten einen tragfähigen, vertrauensvollen Kontakt auf. Dafür braucht es eine wertschätzende Haltung, respektvolles Fragen und aktives Zuhören – und das Auftreten, schwierigen Gesprächen gewachsen zu sein.",
+        "Problem: Er kennt das System, in dem der Konflikt spielt – Paar, Familie, Unternehmen, Verwaltung. Ein Fachgutachter zum Streitstoff ist er dagegen nicht: Wer einen Teamkonflikt mit Mobbingvorwürfen begleitet, muss kein Experte im Gleichbehandlungsrecht sein, aber verstehen, wie Unternehmen aufgebaut sind und wer dort zuständig ist.",
+        "Prozess: Er schafft einen Rahmen, der trägt – mit klaren Regeln zu Vertraulichkeit, Freiwilligkeit und Ablauf, festgehalten im [Mediationsvertrag](/ratgeber/5-phasen-der-mediation#mediationsvertrag).",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Gerade die zweite Ebene wird oft missverstanden. Zu viel inhaltliches Fachwissen gerät schnell in Konflikt mit der Allparteilichkeit: Wer selbst beurteilt, wer recht hat, kann nicht mehr beide Seiten gleich führen.",
     },
     { type: "heading", text: "Aufgaben eines Mediators" },
     {
@@ -130,6 +147,26 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Dazu kommt etwas, das in keiner Urkunde steht: Sie müssen der Person beide vertrauen können. Mediation ist Beziehungsarbeit. Wenn einer von Ihnen das Gefühl hat, der Mediator sei eigentlich der Mediator des anderen, ist das Verfahren verloren, bevor es begonnen hat. Dieses Vertrauen entsteht nicht durch ein Profilfoto, sondern im Gespräch – und es darf Zeit brauchen.",
     },
+    { type: "heading", text: "So läuft ein gutes Erstgespräch ab" },
+    {
+      type: "paragraph",
+      text: "Das erste gemeinsame Gespräch ist noch keine Verhandlung. Es soll Ihnen ermöglichen, zu entscheiden, ob Mediation und dieser Mediator zu Ihnen passen. Ein guter Ablauf sieht etwa so aus:",
+    },
+    {
+      type: "list",
+      items: [
+        "Begrüßung und Vorstellung, mit einem Satz zum eigenen Rollenverständnis",
+        "Anerkennung dafür, dass beide gekommen sind – der Schritt zu einem gemeinsamen Gespräch fällt selten leicht",
+        "Ziel des Gesprächs: Erwartungen und Bedenken hören und die Arbeitsweise erklären",
+        "Transparenz: was der Mediator schon weiß und mit wem er bereits gesprochen hat",
+        "Erste Schilderungen beider Seiten, ohne schon in die Inhalte einzusteigen",
+        "Am Ende Ihre Entscheidung, ob und wie Sie weitermachen",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Achten Sie besonders auf den vierten Punkt. Hat eine Seite den Mediator zuerst kontaktiert, sollte er offenlegen, was er von ihr erfahren hat. Wer das von sich aus tut, nimmt Allparteilichkeit ernst.",
+    },
     { type: "heading", text: "Fünf Fragen für das erste Gespräch" },
     {
       type: "list",
@@ -160,6 +197,11 @@ export const article: RatgeberArticle = {
       question: "Was macht ein Mediator?",
       answer:
         "Ein Mediator führt neutral durch ein Konfliktgespräch, sorgt für faire Regeln und hilft beiden Seiten, ihre Interessen zu klären und selbst eine Lösung zu finden. Er entscheidet und urteilt dabei nicht.",
+    },
+    {
+      question: "Muss ein Mediator Fachwissen zum Streitthema haben?",
+      answer:
+        "Nein, nicht im Sinne eines Gutachters. Wichtiger ist, dass er das System kennt, in dem der Konflikt spielt – Familie, Unternehmen, Verwaltung. Zu viel inhaltliches Urteil verträgt sich nicht mit der Allparteilichkeit; Rechtsfragen klären Anwälte.",
     },
     {
       question: "Darf ein Mediator eine Lösung vorschlagen?",

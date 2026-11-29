@@ -33,7 +33,7 @@ export const article: RatgeberArticle = {
   description:
     "Mediation nach Stunden: meist 2.000–5.000 € für beide zusammen, bei 150–250 € pro Stunde. Wer zahlt, was Gericht kostet – Festpreise ab 49 € pro Partei.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-10-16",
+  updated: "2026-11-29",
   readingMinutes: 8,
   intro:
     "Ein Mediator kostet bei privaten Konflikten üblicherweise 150 bis 250 Euro pro Stunde, in der Wirtschaftsmediation deutlich mehr. Was am Ende zusammenkommt, hängt aber weniger am Stundensatz als an der Zahl der Sitzungen. Dieser Artikel zeigt die üblichen Stundensätze und Preismodelle, womit Sie insgesamt rechnen müssen, wer die Kosten trägt und wie Mediation im Vergleich zum Gericht abschneidet.",
@@ -188,6 +188,10 @@ export const article: RatgeberArticle = {
     // "mediationskosten" als ein Wort ist eine eigene Query (Pos. 39,0) und
     // kam im Artikel nirgends vor — Komposita zählen für Google nicht
     // automatisch als Treffer für ihre Bestandteile.
+    {
+      type: "paragraph",
+      text: "Verbindlich festgehalten werden Honorar, Abrechnungsmodell und die Verteilung der Kosten im Mediationsvertrag, den alle Beteiligten zu Beginn unterschreiben. Lassen Sie sich den Entwurf vor der ersten inhaltlichen Sitzung geben und lesen Sie ihn in Ruhe: Was dort nicht steht, ist später Verhandlungssache. Was ein Mediationsvertrag sonst noch regelt, erklärt der Ratgeber [5 Phasen der Mediation](/ratgeber/5-phasen-der-mediation#mediationsvertrag).",
+    },
     { type: "heading", text: "Mediationskosten im Vergleich: Gericht, klassische Mediation oder medipact" },
     {
       type: "paragraph",

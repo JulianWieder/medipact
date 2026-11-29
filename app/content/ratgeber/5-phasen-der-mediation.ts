@@ -24,8 +24,8 @@ export const article: RatgeberArticle = {
   description:
     "Wie läuft eine Mediation ab? Die 5 Phasen nach Besemer von der Einleitung bis zur Vereinbarung – Ziel und Leitfrage je Phase, plus das 7-Phasen-Modell.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-21",
-  readingMinutes: 11,
+  updated: "2026-11-29",
+  readingMinutes: 13,
   intro:
     "Die 5 Phasen der Mediation sind der Standard-Ablauf jedes Mediationsverfahrens: Einleitung, Themensammlung, Interessenklärung, Lösungssuche und Abschlussvereinbarung. Zählt man Vorbereitung und Umsetzung dazu, ergibt sich das ausführlichere 7-Phasen-Modell – gemeint ist derselbe Prozess. Dieser Ablauf gibt dem Gespräch Struktur und sorgt dafür, dass am Ende eine tragfähige Lösung steht statt eines neuen Streits.",
   blocks: [
@@ -86,6 +86,26 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Noch vor dem eigentlichen Gespräch steht die Vorbereitung. Es wird geklärt, ob Mediation für den Konflikt überhaupt geeignet ist und ob alle Beteiligten freiwillig mitmachen. Der Mediator nimmt Kontakt zu beiden Seiten auf und schafft den organisatorischen Rahmen – erst wenn alle an Bord sind, kann die Mediation beginnen. Wer dafür eine neutrale Begleitung sucht, kann über medipact einen [Mediator finden](/mediator-finden).",
     },
+    {
+      type: "paragraph",
+      text: "Gerade diese Phase wird oft unterschätzt. Die Beteiligten wollen „endlich zum Thema kommen“ – doch wenn eine Mediation später abbricht oder als gescheitert gilt, liegt die Ursache im Rückblick meist hier: in einem unklaren Auftrag oder einem Rahmen, den nicht alle mittragen. Umgekehrt hält ein Verfahren mit solidem Anfang auch spätere Schwierigkeiten im Gespräch aus.",
+    },
+    {
+      type: "paragraph",
+      text: "Die Vorbereitung umfasst typischerweise drei Schritte:",
+    },
+    {
+      type: "list",
+      items: [
+        "Erstkontakt und Auftragsklärung: Meist meldet sich zuerst eine Seite. Geklärt werden nur Rahmendaten – worum es grob geht, wer beteiligt ist, was bisher versucht wurde. Details zum Streit bespricht der Mediator bewusst noch nicht, damit kein Auftrag nur einer Seite entsteht. Im Mittelpunkt steht die Frage, wie die andere Seite für ein gemeinsames Gespräch gewonnen werden kann.",
+        "Vorbereitung durch den Mediator: Er verschafft sich ein Bild davon, wer beteiligt ist und wie die Personen zueinander stehen – in der Familienmediation etwa als Genogramm, im Unternehmen als Organigramm – und plant daraus den Einstieg.",
+        "Erste gemeinsame Sitzung: Der Mediator erklärt Rolle und Arbeitsweise, alle schildern ihre Erwartungen und Bedenken. Am Ende entscheiden die Beteiligten, ob und mit wem sie weiterarbeiten wollen.",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Manchmal zeigt sich schon in der Vorbereitung, dass ein anderes Verfahren besser passt – zum Beispiel zuerst eine Rechtsberatung, ein Coaching oder eine Moderation. Auch das ist ein gutes Ergebnis. Vorgespräche mit nur einer Seite sind möglich, etwa bei stark eskalierten Konflikten, bergen aber Risiken: Sie können intransparent wirken und laden dazu ein, den Mediator auf die eigene Seite zu ziehen. Ein guter Mediator legt deshalb offen, mit wem er bereits gesprochen hat.",
+    },
     { type: "heading", text: "Phase 2: Einleitung und Auftragsklärung" },
     {
       type: "paragraph",
@@ -103,6 +123,26 @@ export const article: RatgeberArticle = {
         "Freiwilligkeit und Vertraulichkeit werden zugesichert",
         "Eine Mediationsvereinbarung kann unterzeichnet werden",
       ],
+    },
+    { type: "heading", text: "Was steht in einem Mediationsvertrag?", id: "mediationsvertrag" },
+    {
+      type: "paragraph",
+      text: "Den Abschluss von Vorbereitung und Einleitung bildet in der Regel der Mediationsvertrag, auch Mediationsvereinbarung genannt. Er hält das Arbeitsbündnis fest – die Regeln, nach denen die Beteiligten und der Mediator zusammenarbeiten. Typische Inhalte:",
+    },
+    {
+      type: "list",
+      items: [
+        "Beteiligte: wer an der Mediation teilnimmt und wer den Mediator beauftragt",
+        "Ziel: eine faire Lösung, die alle mittragen – und wie offen das Ergebnis ist",
+        "Rolle des Mediators: allparteilich, ohne Rechtsrat und ohne Entscheidungsbefugnis; die Verantwortung für die Inhalte liegt bei den Parteien",
+        "Umgang mit Informationen: was vertraulich bleibt und welche Unterlagen offengelegt werden",
+        "Freiwilligkeit und Beendigung: jede Seite und der Mediator können das Verfahren jederzeit beenden",
+        "Organisatorisches: zeitlicher Rahmen, Ort oder Online-Ablauf, Kosten und deren Verteilung",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Unterschrieben wird oft schon in der ersten Sitzung – oder zu Beginn der zweiten, nachdem alle den Entwurf in Ruhe gelesen haben. Wichtig ist der Unterschied zur Abschlussvereinbarung: Der Mediationsvertrag regelt das Verfahren, nicht das Ergebnis. Die inhaltliche Einigung entsteht erst am Ende.",
     },
     // 21.11.2026: Beispiel-Einleitung ergänzt (Wunsch: typischer Ablauf zum
     // Mitlesen). Fiktiver Fall, Namen erfunden. Die Kurzfassung in
@@ -217,6 +257,16 @@ export const article: RatgeberArticle = {
       question: "Wie läuft eine Mediation ab?",
       answer:
         "Eine Mediation läuft in festen Phasen ab: Zuerst klärt die Mediatorin Rolle und Regeln, dann sammeln die Beteiligten die Streitthemen, arbeiten die Interessen dahinter heraus, entwickeln gemeinsam Lösungsoptionen und halten die Einigung zum Schluss schriftlich fest. Die Mediatorin entscheidet nichts, sie führt durch diesen Ablauf.",
+    },
+    {
+      question: "Was steht in einem Mediationsvertrag?",
+      answer:
+        "Ein Mediationsvertrag regelt das Verfahren, nicht das Ergebnis: Beteiligte, Ziel, Rolle des Mediators, Vertraulichkeit, Freiwilligkeit und Beendigung sowie Zeitrahmen und Kosten. Er wird zu Beginn der Mediation unterschrieben.",
+    },
+    {
+      question: "Warum ist die Vorbereitung der Mediation so wichtig?",
+      answer:
+        "Weil dort das Fundament gelegt wird. Wenn Mediationen scheitern, liegt die Ursache meist in einem unklaren Auftrag am Anfang – nicht in der Gesprächsführung später. Ein solider Rahmen trägt dagegen auch durch schwierige Phasen.",
     },
     {
       question: "Wie lange dauert ein Mediationsprozess?",

@@ -12,7 +12,7 @@ export const article: RatgeberArticle = {
   description:
     "Teamkonflikte kosten Produktivität und Mitarbeiter. Wie Mediation im Unternehmen wirkt, wann sie sich lohnt und was sie kostet – jetzt lesen.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
-  updated: "2026-11-09",
+  updated: "2026-11-29",
   readingMinutes: 9,
   intro:
     "Zwei Abteilungen blockieren sich, ein Team zerfällt in Lager, zwischen Führungskraft und Mitarbeitenden herrscht Eiszeit: Ungelöste Konflikte im Unternehmen sind teuer – durch Reibungsverluste, Krankheitstage, innere Kündigung und Fluktuation. Dieser Artikel richtet sich an Geschäftsführung, HR und Führungskräfte und zeigt, wann Mediation im Unternehmen das richtige Instrument ist und wie sie abläuft.",
@@ -94,6 +94,18 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Der häufigste Fehler ist ein verdeckter Auftrag: Die Führung wünscht sich insgeheim, dass die Mediation eine Person „zur Vernunft bringt“ oder eine Trennung vorbereitet. Ein seriöser Mediator nimmt einen solchen Auftrag nicht an – und die Beteiligten spüren ihn sofort. Wenn eine Entscheidung bereits gefallen ist, ist ein ehrliches Gespräch darüber fairer als eine Mediation zum Schein. Wie sich eine Trennung dann ohne Arbeitsgericht regeln lässt, beschreibt der Ratgeber [Kündigung ohne Gericht klären](/ratgeber/kuendigung-ohne-gericht).",
     },
+    {
+      type: "paragraph",
+      text: "In der Praxis gibt es deshalb zwei Aufträge. Den äußeren erteilt die Stelle, die im Unternehmen für den Konflikt zuständig ist: Ziel, Beteiligte, Rahmen und inhaltliche Grenzen. Den inneren schließen die Konfliktparteien untereinander und mit dem Mediator, in der ersten gemeinsamen Sitzung. Beide müssen zueinander passen.",
+    },
+    {
+      type: "paragraph",
+      text: "Oft kümmert sich zunächst eine Stabsstelle, die Personal- oder die Rechtsabteilung um die Organisation. Für die Auftragsklärung braucht der Mediator aber das Gespräch mit der Person, die hierarchisch für den Konflikt zuständig ist. Sie sollte zu Beginn der ersten Sitzung ihre Erwartungen benennen und die Leitung des Verfahrens offiziell an den Mediator übergeben. Erst dann hat er in einer Hierarchie auch im Empfinden der Beteiligten die Rolle, das Gespräch zu führen.",
+    },
+    {
+      type: "paragraph",
+      text: "Vorgespräche mit einzelnen Beteiligten können sinnvoll sein, etwa wenn das Misstrauen groß ist oder geklärt werden muss, wer überhaupt dazugehört. Sie bergen aber Risiken: Wer nicht dabei war, fragt sich, was dort besprochen wurde, und mancher nutzt das Gespräch, um den Mediator für sich einzunehmen. Ein guter Mediator kündigt solche Gespräche deshalb allen an und legt offen, mit wem er gesprochen hat.",
+    },
     { type: "heading", text: "Wann Mediation nicht das richtige Instrument ist" },
     {
       type: "paragraph",
@@ -129,6 +141,11 @@ export const article: RatgeberArticle = {
       question: "Wie läuft die Beauftragung einer Mediation im Unternehmen ab?",
       answer:
         "Das Unternehmen klärt mit dem Mediator den Auftrag: Freiwilligkeit, Vertraulichkeit, Kosten, Arbeitszeit und was der Auftraggeber am Ende erfährt. Erst dann werden die Beteiligten eingeladen. Partei der Mediation ist das Unternehmen nicht.",
+    },
+    {
+      question: "Wer muss im Unternehmen eine Mediation beauftragen?",
+      answer:
+        "Die Person, die hierarchisch für den Konflikt zuständig ist – nicht nur die Personalabteilung. Mit ihr klärt der Mediator Ziel, Beteiligte und Rahmen, und sie übergibt ihm zu Beginn offiziell die Leitung. Sonst fehlt dem Verfahren im Betrieb das Gewicht.",
     },
     {
       question: "Wann ist Mediation im Betrieb nicht geeignet?",

@@ -8,7 +8,7 @@ export const article: RatgeberArticle = {
   description:
     "Was ist Online Dispute Resolution? ODR-Verfahren erklärt: Online-Mediation, Online-Schlichtung und Massen-ODR – Ablauf, Vorteile, Grenzen und Kosten.",
   eyebrow: "Ratgeber · Online Dispute Resolution",
-  updated: "2026-07-19",
+  updated: "2026-11-29",
   readingMinutes: 9,
   intro:
     "Immer mehr Konflikte entstehen digital – und lassen sich auch digital lösen. Online Dispute Resolution (ODR) bezeichnet Verfahren, die Streitigkeiten vollständig über das Internet beilegen: von der Online-Mediation über die Online-Schlichtung bis zur automatisierten Abwicklung tausender gleichartiger Fälle. Dieser Ratgeber erklärt, welche ODR-Verfahren es gibt, wie sie ablaufen und wann sich welches lohnt.",
@@ -65,6 +65,10 @@ export const article: RatgeberArticle = {
         "Klärung und Verhandlung: Der geführte Prozess strukturiert Themen, Interessen und Optionen; eine erfahrene Mediator:in begleitet und prüft die entscheidenden Schritte.",
         "Verbindliche Vereinbarung: Das Ergebnis wird als Abschlussvereinbarung dokumentiert – auf Wunsch rechtssicher ausgestaltet, mit klaren Zuständigkeiten und Fristen.",
       ],
+    },
+    {
+      type: "paragraph",
+      text: "Vor dem ersten Schritt steht bei Konflikten innerhalb eines Unternehmens die Auftragsklärung: Ziel, Beteiligte und Rahmen werden mit der Person geklärt, die für den Konflikt zuständig ist, und diese übergibt die Leitung offiziell an den Mediator. Bei Streit zwischen zwei Unternehmen gehört dazu die Frage, wer für jede Seite verhandeln und entscheiden darf.",
     },
     { type: "heading", text: "Vorteile und Grenzen der ODR" },
     {

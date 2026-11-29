@@ -38,7 +38,7 @@ export const article: RatgeberArticle = {
   description:
     "Stundensätze, Gesamtkosten und wer was zahlt – mit Vergleich zum Anwaltsverfahren und wann Beratungshilfe greift.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
-  updated: "2026-11-08",
+  updated: "2026-11-29",
   readingMinutes: 10,
   intro:
     "Eine Scheidung mit Mediator kostet in der Regel deutlich weniger als zwei Anwälte plus Gerichtsverfahren – vor allem, weil weniger gestritten und schneller entschieden wird. Online geführt wird sie noch einmal deutlich günstiger, ohne dass inhaltlich weniger geklärt wird. Dieser Artikel zeigt, welche Preismodelle üblich sind, womit Sie insgesamt rechnen müssen, wer bezahlt, wie gut die Erfolgsaussichten stehen und wann sich Mediation nicht mehr lohnt.",
@@ -244,6 +244,10 @@ export const article: RatgeberArticle = {
     {
       type: "paragraph",
       text: "Bei medipact zahlt jede Partei ihren eigenen Anteil direkt – jede Seite bekommt eine eigene Rechnung. Damit entfällt die unangenehme Situation, dass eine Person auslegt und später beim Ex-Partner Geld eintreiben muss.",
+    },
+    {
+      type: "paragraph",
+      text: "In der klassischen Mediation steht im Mediationsvertrag, den beide zu Beginn unterschreiben, wer welchen Anteil trägt – zusammen mit Honorar, Abrechnungsmodell und der Regel, dass jede Seite das Verfahren beenden kann. Eine Aufteilung je zur Hälfte ist üblich, jede andere ist möglich, wenn beide zustimmen.",
     },
     {
       type: "heading",

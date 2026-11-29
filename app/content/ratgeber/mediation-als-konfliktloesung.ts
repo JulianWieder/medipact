@@ -14,7 +14,7 @@ export const article: RatgeberArticle = {
   description:
     "Mediation als Konfliktlösung im Überblick: Phasen, Einsatzfelder und Grenzen. Jetzt herausfinden, welcher Weg zu Ihrem Konflikt passt.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-09",
+  updated: "2026-11-29",
   readingMinutes: 12,
   intro:
     "Es gibt diesen Moment, in dem man merkt, dass ein Streit nicht mehr von allein vorbeigeht. Man formuliert nachts Antworten auf Sätze, die tagsüber gefallen sind. Man zuckt, wenn der Name auf dem Display erscheint. Ob Streit im Unternehmen, in der Familie oder mit Geschäftspartnern: Die meisten Konflikte landen entweder gar nicht auf dem Tisch – oder gleich vor Gericht. Zwischen Aussitzen und Prozess gibt es einen dritten Weg: Mediation. Dieser Leitfaden zeigt, wie Mediation als Konfliktlösung funktioniert, für welche Konflikte sie sich eignet und wie die fünf Phasen des Verfahrens ablaufen.",
@@ -145,6 +145,10 @@ export const article: RatgeberArticle = {
     {
       type: "paragraph",
       text: "Mediation braucht die Bereitschaft aller Beteiligten, an einer Lösung zu arbeiten. Sie stößt an Grenzen, wenn eine Partei das Verfahren nur taktisch nutzt, wenn ein starkes Machtgefälle nicht ausgeglichen werden kann oder wenn Gewalt im Spiel ist. Auch wenn eine rechtliche Grundsatzfrage geklärt werden muss oder ein vollstreckbarer Titel nötig ist, führt der Weg zum Gericht – oft lässt sich aber selbst dann ein Teil des Konflikts per Mediation klären.",
+    },
+    {
+      type: "paragraph",
+      text: "Dahinter steht ein einfacher Grundsatz: Nicht für jeden Konflikt ist Mediation geeignet, aber für jeden Konflikt gibt es ein passendes Verfahren. Manchmal hilft zuerst eine Konfliktberatung für das eigene Vorgehen, eine rechtliche oder therapeutische Beratung, ein Coaching oder – im Team – eine Moderation. Ein seriöser Mediator klärt das im Vorgespräch, bevor er einen Auftrag annimmt.",
     },
     { type: "heading", text: "Wie schlage ich der anderen Seite eine Mediation vor?" },
     {

@@ -15,7 +15,7 @@ export const article: RatgeberArticle = {
   description:
     "Mediation oder Gerichtsverfahren? Kosten, Dauer, Ergebnis und Vertraulichkeit im direkten Vergleich – und wann der Weg vor Gericht trotzdem richtig ist.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-08",
+  updated: "2026-11-29",
   readingMinutes: 8,
   intro:
     "„Wir sehen uns vor Gericht.“ Der Satz fühlt sich stark an. Nach Gerechtigkeit. Nach: Jetzt wird das endlich geklärt. Aber zwischen diesem Satz und einem Urteil liegen Monate oder Jahre, eine Rechnung, die du heute nicht kennst – und ein Ausgang, den dir niemand versprechen kann. Dieser Artikel zeigt, was vor Gericht wirklich passiert. Und welchen Weg du gehen kannst, bevor du diesen Satz aussprichst.",
@@ -133,6 +133,10 @@ export const article: RatgeberArticle = {
         "Planbare Kosten statt Streitwert-Spirale: keine Wette auf den Ausgang, kein Risiko, die Anwälte beider Seiten zu bezahlen.",
         "Beziehung erhalten statt verbrennen: entscheidend, wenn man sich weiter begegnet – als Familie, Nachbarn oder Geschäftspartner.",
       ],
+    },
+    {
+      type: "paragraph",
+      text: "Und falls die andere Seite schon einen Anwalt eingeschaltet hat: Auch dann ist eine Mediation nicht vom Tisch. Entscheidend ist, wie der Vorschlag ankommt – nicht als Rückzug, sondern als gemeinsames Angebot, den Ort des Streits zu wechseln. Oft hilft es, wenn nicht du selbst, sondern eine neutrale Stelle einlädt. Was vom Gegner kommt, wird im Streit zuerst misstrauisch gelesen.",
     },
     { type: "heading", text: "Warum medipact?" },
     {
