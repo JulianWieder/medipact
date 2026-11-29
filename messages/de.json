@@ -164,21 +164,21 @@
       ]
     },
     "ersteHilfe": {
-      "eyebrow": "In 3 Schritten starten",
-      "title": "So starten Sie Ihre Mediation",
-      "text": "Kein kompliziertes Verfahren – ein klarer, geführter Weg vom ersten Klick bis zur Einigung.",
+      "eyebrow": "Die erste Phase",
+      "title": "Der Anfang entscheidet.",
+      "text": "Die meisten Mediationen scheitern nicht am Streit, sondern an einem unklaren Anfang. Deshalb klären wir zuerst den Rahmen – und erst dann die Inhalte.",
       "steps": [
         {
-          "title": "Fall online anlegen",
-          "text": "Sie beschreiben Ihren Konflikt in wenigen Minuten – anonym und unverbindlich. Ohne Anwalt, ohne Termin vor Ort."
+          "title": "Prüfen, ob Mediation passt",
+          "text": "Sie schildern die Situation aus Ihrer Sicht – vertraulich und unverbindlich. Die erste Fallanalyse zeigt, ob Mediation für Ihren Konflikt der richtige Weg ist."
         },
         {
-          "title": "Andere Seite einladen und Interessen erarbeiten",
-          "text": "Die andere Seite wird neutral eingeladen. Gemeinsam legen Sie einen Termin für das erste Gespräch fest."
+          "title": "Andere Seite neutral einladen",
+          "text": "Die Einladung ist sachlich formuliert und enthält keine Vorwürfe. Die eigentliche Mediation beginnt erst, wenn beide Seiten freiwillig dabei sind."
         },
         {
-          "title": "Gemeinsame Lösung finden",
-          "text": "Strukturiert und fair arbeiten Sie eine Lösung aus, mit der beide Seiten leben können – schriftlich festgehalten."
+          "title": "Regeln vereinbaren",
+          "text": "Bevor es um Inhalte geht, legen alle gemeinsam fest, wie gearbeitet wird: Ablauf, Vertraulichkeit, Rolle der Mediatorin – für beide Seiten gleich."
         }
       ],
       "faq": [
@@ -193,6 +193,18 @@
         {
           "q": "Ist das Ergebnis rechtlich bindend?",
           "a": "Die Abschlussvereinbarung ist ein bindender Vertrag. Bei rechtlich komplexen Themen sollte sie zusätzlich anwaltlich oder notariell geprüft werden."
+        },
+        {
+          "q": "Arbeitet die Mediatorin für die Seite, die den Fall anlegt?",
+          "a": "Nein. Sie ist beiden Seiten gleich verpflichtet, gibt keinen Rechtsrat und entscheidet nichts. Die Lösung erarbeiten Sie selbst."
+        },
+        {
+          "q": "Was, wenn Mediation nicht passt?",
+          "a": "Dann sagen wir das. Nicht jeder Konflikt eignet sich für Mediation – manchmal hilft zuerst eine Rechtsberatung, ein Coaching oder ein anderes Verfahren."
+        },
+        {
+          "q": "Kann ich jederzeit aussteigen?",
+          "a": "Ja. Mediation ist freiwillig – jede Seite kann das Verfahren jederzeit beenden, auch nach dem ersten Gespräch."
         }
       ],
       "cta": "Fall kostenlos anlegen"
@@ -211,7 +223,7 @@
       "business": {
         "kicker": "Unternehmen",
         "title": "Konflikte, die jeden Tag Geld kosten.",
-        "text": "Gesellschafterstreit, Teamkonflikte, B2B: Der Streit blockiert Entscheidungen, bindet Führungszeit und beschädigt die Geschäftsbeziehung, die danach noch tragen muss. Ein Gerichtsverfahren dauert Jahre – unser Verfahren sechs Schritte.",
+        "text": "Gesellschafterstreit, Teamkonflikte, B2B: Der Streit blockiert Entscheidungen, bindet Führungszeit und beschädigt die Geschäftsbeziehung, die danach noch tragen muss. Wir klären den Auftrag mit der Stelle, die für den Konflikt zuständig ist, und den Rahmen mit allen Beteiligten – dann führt unser Verfahren in sechs Schritten zur Vereinbarung.",
         "ctaLabel": "Für Unternehmen",
         "ctaHref": "/konflikte/odr"
       }
@@ -351,11 +363,11 @@
       "steps": [
         {
           "title": "Fall anlegen",
-          "text": "Sie schildern den Konflikt aus Ihrer Sicht, im kostenlosen Konto. Eine erste Fallanalyse, ob Mediation grundsätzlich in Frage kommt, ist in jedem Paket enthalten."
+          "text": "Sie schildern den Konflikt aus Ihrer Sicht, im kostenlosen Konto. Eine erste Fallanalyse, ob Mediation grundsätzlich in Frage kommt, ist in jedem Paket enthalten. Wer den Fall anlegt, bekommt dadurch keinen Vorsprung: Die Mediatorin arbeitet für beide Seiten."
         },
         {
           "title": "Starterpaket (optional)",
-          "text": "Mediation verstehen, mehrere Mediator:innen kennenlernen und einschätzen, ob eine Lösung möglich ist. Eine Einigung entsteht hier noch nicht."
+          "text": "Mediation verstehen, mehrere Mediator:innen kennenlernen und einschätzen, ob eine Lösung möglich ist. Eine Einigung entsteht hier noch nicht – am Ende entscheiden Sie, ob Sie mit diesem Verfahren und dieser Mediatorin weiterarbeiten wollen."
         },
         {
           "title": "Weg wählen",
@@ -367,16 +379,28 @@
     },
     "processSteps": [
       {
-        "title": "Konflikt schildern",
-        "text": "Sie beschreiben die Situation aus Ihrer Sicht. Die Gegenseite wird fair eingeladen."
+        "title": "Einleitung",
+        "text": "Der Rahmen wird geklärt: Ablauf, Regeln, Vertraulichkeit – für beide Seiten gleich und schriftlich festgehalten."
       },
       {
-        "title": "Geführter Prozess",
-        "text": "Sechs Phasen nach dem Harvard-Prinzip: Themen, Interessen, faire Optionen."
+        "title": "Themensammlung",
+        "text": "Beide Seiten benennen die offenen Punkte, zunächst ohne Bewertung. Gegenübergestellt wird erst, wenn beide geantwortet haben."
       },
       {
-        "title": "Verbindliche Vereinbarung",
-        "text": "Wer macht was bis wann – festgehalten und von beiden Seiten bestätigt."
+        "title": "Interessenklärung",
+        "text": "Hinter jeder Forderung steckt ein Interesse. Positionen schließen sich oft aus, Interessen lassen sich meist vereinbaren."
+      },
+      {
+        "title": "Lösungsoptionen",
+        "text": "Möglichst viele Ideen, zunächst ohne Bewertung – Lösungen, die mehrere Interessen zugleich erfüllen."
+      },
+      {
+        "title": "Bewertung & Verhandlung",
+        "text": "Ist die Lösung fair und umsetzbar? Festgehalten wird, wo Einigkeit besteht und wo noch verhandelt wird."
+      },
+      {
+        "title": "Abschluss & Vereinbarung",
+        "text": "Wer macht was bis wann – schriftlich festgehalten und von beiden Seiten bestätigt."
       }
     ],
     "processLink": "So funktioniert medipact",
