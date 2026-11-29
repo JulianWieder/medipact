@@ -67,7 +67,7 @@ const schritte: NumberedStep[] = [
   },
   {
     title: "In Ruhe entscheiden",
-    text: "Sie sehen, worum es geht, und ggf. eine persönliche Nachricht. Dann entscheiden Sie, ob Sie teilnehmen.",
+    text: "Sie sehen, worum es geht, und ggf. eine persönliche Nachricht. Dann entscheiden Sie, ob Sie teilnehmen – und nach der Einleitung noch einmal, ob Sie weitermachen.",
   },
   {
     title: "Gemeinsam starten",
@@ -79,6 +79,14 @@ const fragen = [
   {
     q: "Ist die Einladung ein Schritt gegen mich?",
     a: "Nein. Die andere Seite versucht, den Konflikt fair und ohne Gericht zu klären. Eine Mediation ist kein Verfahren gegen jemanden, sondern ein gemeinsames.",
+  },
+  {
+    q: "Hat die andere Seite schon mit dem Mediator über mich gesprochen?",
+    a: "Die andere Seite hat ihre Sicht beim Anlegen des Falls geschildert – einen eigenen Auftrag hat sie dadurch nicht. Es gibt nur einen gemeinsamen Auftrag beider Seiten, und Sie bekommen dieselbe Gelegenheit, Ihre Sicht zu schildern, bevor es um Lösungen geht.",
+  },
+  {
+    q: "Was wird zu Beginn vereinbart?",
+    a: "Bevor es um Inhalte geht, legen beide Seiten gemeinsam den Rahmen fest: worum es gehen soll, welche Rolle der Mediator hat, was vertraulich bleibt und dass jede Seite jederzeit aussteigen kann.",
   },
   {
     q: "Was kostet mich das?",
@@ -130,8 +138,9 @@ export default function EingeladenPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-neutral-200">
             Die andere Seite möchte den Konflikt fair und ohne Gericht klären. Das ist
-            kein Schritt gegen Sie. Hier steht in Ruhe, was das bedeutet – und was
-            nicht.
+            kein Schritt gegen Sie. Dass Sie sich das hier ansehen, ist schon ein
+            Schritt – und keiner, der leichtfällt. Hier steht in Ruhe, was eine
+            Mediation bedeutet und was nicht.
           </p>
           <div className="mt-8 flex flex-col items-center gap-3">
             <Button href={ANMELDEN_URL} external size="lg">

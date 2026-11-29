@@ -124,6 +124,10 @@ export const odrPageContent = {
   processTitle: "Ablauf eines ODR-Verfahrens im Betrieb",
   process: [
     {
+      title: "Auftrag klären",
+      text: "Oft meldet sich zuerst die Personal- oder Rechtsabteilung. Ziel, Beteiligte und Rahmen klären wir aber mit der Person, die für den Konflikt zuständig ist. Zu Beginn übergibt sie die Leitung offiziell an den Mediator – erst dann vereinbaren die Konfliktparteien untereinander, wie sie arbeiten wollen.",
+    },
+    {
       title: "Diagnose zuerst",
       text: "Konfliktart (Sach-, Beziehungs-, Rollen- oder Strukturkonflikt) und Eskalationsstufe nach Glasl werden strukturiert erfasst – bevor irgendjemand über Lösungen spricht.",
     },
@@ -207,9 +211,14 @@ export const odrPageContent = {
   faqTitle: "Häufige Fragen zur Online Dispute Resolution (ODR)",
   faqs: [
     {
+      question: "Wer muss im Unternehmen hinter der Mediation stehen?",
+      answer:
+        "Die Person, die für den Konflikt zuständig ist – meist eine Führungskraft oder die Geschäftsführung, nicht nur die Personalabteilung. Mit ihr klären wir Ziel, Beteiligte und Rahmen. Sie übergibt die Leitung zu Beginn offiziell an den Mediator, damit das Verfahren im Betrieb Gewicht hat. Was die Konfliktparteien in der Mediation besprechen, bleibt vertraulich – welche Ergebnisse an die zuständige Stelle zurückgehen, wird zu Beginn gemeinsam festgelegt.",
+    },
+    {
       question: "Wie läuft eine Mediation bei Geschäftspartnern ab?",
       answer:
-        "Eine Mediation bei Geschäftspartnern läuft in vier Schritten: getrennte, vertrauliche Fallaufnahme beider Seiten, Diagnose von Konfliktart und Eskalationsstufe, moderierte Klärung mit der passenden Methode – und zum Schluss eine schriftliche, verbindliche Vereinbarung. Bei medipact läuft das vollständig online und asynchron, meist in Tagen bis wenigen Wochen statt in Monaten. Der Einzelfall kostet €1.900 – einmalig für den Fall, nicht pro Partei.",
+        "Eine Mediation bei Geschäftspartnern läuft in fünf Schritten: Klärung des Auftrags und des Rahmens, getrennte, vertrauliche Fallaufnahme beider Seiten, Diagnose von Konfliktart und Eskalationsstufe, moderierte Klärung mit der passenden Methode – und zum Schluss eine schriftliche, verbindliche Vereinbarung. Bei medipact läuft das vollständig online und asynchron, meist in Tagen bis wenigen Wochen statt in Monaten. Der Einzelfall kostet €1.900 – einmalig für den Fall, nicht pro Partei.",
     },
     {
       question: "Was kostet eine Mediation zwischen Geschäftspartnern?",

@@ -64,14 +64,14 @@ const mediationPhases = [
     num: "0",
     starter: true,
     title: "Onboarding & Einladung",
-    text: "Sie beschreiben kurz, worum es geht, die Gegenseite wird sachlich eingeladen – ohne öffentlichen Druck, ohne bloßstellende Konfrontation. Erst wenn beide Seiten freiwillig dabei sind, beginnt die eigentliche Mediation.",
-    platform: "Sie schildern die Situation zuerst allein. Die Einladung an die andere Seite ist sachlich formuliert und enthält die Vorwürfe nicht, mit denen ein solches Gespräch sonst beginnt. Fall anlegen und Situation schildern ist kostenlos.",
+    text: "Sie beschreiben kurz, worum es geht. Zuerst wird geklärt, ob Mediation für Ihren Konflikt überhaupt der richtige Weg ist – manchmal hilft vorher eine Rechtsberatung, ein Coaching oder ein anderes Verfahren. Passt Mediation, wird die Gegenseite sachlich eingeladen – ohne öffentlichen Druck, ohne bloßstellende Konfrontation. Erst wenn beide Seiten freiwillig dabei sind, beginnt die eigentliche Mediation.",
+    platform: "Sie schildern die Situation zuerst allein. Die Einladung an die andere Seite ist sachlich formuliert und enthält die Vorwürfe nicht, mit denen ein solches Gespräch sonst beginnt. Wer den Fall anlegt, bekommt dadurch keinen Vorsprung: Es gibt nur einen gemeinsamen Auftrag beider Seiten, und der Mediator arbeitet für beide. Fall anlegen und Situation schildern ist kostenlos.",
   },
   {
     num: "1",
     starter: true,
     title: "Einleitung",
-    text: "Der Rahmen wird geklärt: Wie läuft das Verfahren ab, welche Regeln gelten, was bleibt vertraulich? Beide Seiten wissen von Anfang an, worauf sie sich einlassen.",
+    text: "Der Rahmen wird geklärt, bevor es um Inhalte geht: Wer ist beteiligt, was ist das Ziel, welche Rolle hat der Mediator, welche Regeln gelten, was bleibt vertraulich – und dass jede Seite jederzeit aussteigen kann. Am Ende der Einleitung entscheiden beide Seiten, ob sie mit diesem Verfahren und diesem Mediator weiterarbeiten wollen.",
     platform: "Gesprächsregeln, Ablauf und Vertraulichkeit werden transparent festgehalten – für beide Seiten gleich.",
   },
   {
@@ -117,8 +117,12 @@ const mediationPhases = [
 // eigener Job und der einzige Teil, den das Cluster nicht abdeckt.
 const mediatorTasks = [
   {
+    title: "Vorbereitung",
+    text: "Bevor es losgeht, verschafft sich der Mediator ein Bild: Wer ist beteiligt, wie stehen die Personen zueinander, wie weit ist der Konflikt eskaliert? Daraus plant er den Einstieg.",
+  },
+  {
     title: "Verantwortung für den Fall",
-    text: "Jeder Fall hat einen verantwortlichen Mediator. Er legt fest, welche Schritte Ihr Fall in jeder Phase braucht – und passt den Ablauf an, wenn nötig.",
+    text: "Jeder Fall hat einen verantwortlichen Mediator. Er legt fest, welche Schritte Ihr Fall in jeder Phase braucht – und passt den Ablauf an, wenn nötig. Er ist allparteilich, gibt keinen Rechtsrat und entscheidet nichts: Die Lösung erarbeiten Sie selbst.",
   },
   {
     title: "Qualitätskontrolle",
@@ -328,6 +332,22 @@ const faqs = [
     a: "Nein. Wer schon weiß, dass das geführte Online-Verfahren passt, startet direkt damit. Das Starterpaket ist für alle gedacht, die erst sehen wollen, wie Mediation funktioniert, und die Person kennenlernen möchten, mit der sie den Konflikt klären.",
   },
   {
+    q: "Arbeitet der Mediator für die Seite, die den Fall anlegt?",
+    a: "Nein. Es gibt nur einen gemeinsamen Auftrag beider Seiten. Der Mediator ist allparteilich, gibt keinen Rechtsrat und entscheidet nichts – die Lösung erarbeiten die Beteiligten selbst.",
+  },
+  {
+    q: "Was wird zu Beginn vereinbart?",
+    a: "In der Einleitung halten beide Seiten fest, wer beteiligt ist, worum es gehen soll, welche Rolle der Mediator hat, was vertraulich bleibt und dass jede Seite jederzeit aussteigen kann. Erst danach geht es um die Inhalte.",
+  },
+  {
+    q: "Warum wird zuerst der Rahmen geklärt?",
+    a: "Weil dort entschieden wird, ob das Verfahren trägt. Wenn Mediationen scheitern, liegt das meist an einem unklaren Auftrag am Anfang – nicht an der Gesprächsführung später.",
+  },
+  {
+    q: "Was, wenn Mediation für meinen Konflikt nicht passt?",
+    a: "Dann sagen wir das. Nicht jeder Konflikt eignet sich für Mediation – manchmal hilft zuerst eine Rechtsberatung, ein Coaching oder ein anderes Verfahren. Die erste Fallanalyse dient genau dieser Einschätzung.",
+  },
+  {
     q: "Für welche Konflikte ist Medipact geeignet?",
     a: "Für private wie geschäftliche Konflikte, bei denen beide Seiten grundsätzlich eine Lösung suchen: Trennung und Scheidung, Nachbarschaftsstreit, Erbe und familiäre Auseinandersetzungen, Verbraucher- und Handwerkerstreit sowie Geschäftskonflikte zwischen Unternehmen (Online Dispute Resolution).",
   },
@@ -349,7 +369,7 @@ const faqs = [
   },
   {
     q: "Was passiert, wenn die andere Seite nicht mitmacht?",
-    a: "Dann kann keine gemeinsame Einigung entstehen. Sie können Ihre Sicht trotzdem sortieren und besser vorbereitet entscheiden, ob ein anderer Weg notwendig ist.",
+    a: "Oft hilft schon die Form der Einladung: Sie ist sachlich formuliert und enthält keine Vorwürfe. Kommt trotzdem keine Zusage, kann keine gemeinsame Einigung entstehen. Sie können Ihre Sicht trotzdem sortieren und besser vorbereitet entscheiden, ob ein anderer Weg notwendig ist.",
   },
   {
     q: "Ist das Ergebnis rechtlich bindend?",
@@ -594,6 +614,12 @@ export default function MethodePage() {
                 Schuldzuweisungen. Der Rahmen ist fest – welche Schritte Ihr
                 Fall in jeder Phase braucht, legt der verantwortliche Mediator
                 individuell fest.
+              </p>
+              <p className="mt-4 text-lg text-neutral-700">
+                Besonders viel hängt am Anfang. Wenn eine Mediation scheitert,
+                liegt die Ursache meist dort: ein unklarer Auftrag oder ein
+                Rahmen, den nicht alle mittragen. Deshalb nehmen sich Phase 0
+                und 1 bewusst Zeit, bevor es um die Inhalte geht.
               </p>
               <p className="mt-4 text-lg text-neutral-700">
                 Die ersten vier Phasen können Sie mit dem Starterpaket
@@ -977,6 +1003,14 @@ export default function MethodePage() {
                 unter dem Namen Online Dispute Resolution. Der Unterschied ist
                 weniger die Methode als das Tempo: Ein blockierter Auftrag oder
                 ein Gesellschafter-Patt kostet jeden Tag Geld.
+              </p>
+              <p className="mt-4 max-w-3xl leading-7 text-neutral-300">
+                Bei Konflikten innerhalb eines Unternehmens kommt ein Schritt
+                dazu. Oft meldet sich die Personal- oder Rechtsabteilung – den
+                Auftrag klären wir aber mit der Person, die für den Konflikt
+                zuständig ist: Ziel, Beteiligte, Rahmen. Zu Beginn übergibt sie
+                die Leitung offiziell an den Mediator. Erst dann vereinbaren
+                die Konfliktparteien untereinander, wie sie arbeiten wollen.
               </p>
               <ul className="mt-6 flex flex-wrap gap-2">
                 {odrTypes.map((o) => (
