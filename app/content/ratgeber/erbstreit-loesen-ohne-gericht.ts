@@ -29,7 +29,7 @@ export const article: RatgeberArticle = {
   description:
     "Erbengemeinschaft zerstritten? 5 Wege, den Streit ohne Gericht zu schlichten und die Teilungsversteigerung zu vermeiden. Mediation: 399 € pro Fall.",
   eyebrow: "Ratgeber · Familie & Erbe",
-  updated: "2026-11-08",
+  updated: "2026-12-12",
   readingMinutes: 9,
   intro:
     "Ein Erbstreit ist selten ein reiner Streit ums Geld. Es geht um Anerkennung, um alte Rollen zwischen Geschwistern und um die Frage, wer sich damals gekümmert hat. Genau deshalb lassen sich Erbstreitigkeiten vor Gericht oft nur formal beenden – und emotional gar nicht. Dieser Artikel zeigt, wie eine außergerichtliche Einigung abläuft, was sie kostet und wann sie nicht mehr funktioniert.",
@@ -227,6 +227,16 @@ export const article: RatgeberArticle = {
       question: "Was passiert, wenn sich die Erben nicht einigen?",
       answer:
         "Bleibt eine Einigung aus, kann jeder Miterbe die Teilungsversteigerung einer Immobilie beantragen. Der Nachlass wird dadurch teilbar, der erzielte Preis liegt aber meist unter dem eines normalen Verkaufs – rechnerisch verlieren alle Beteiligten. Deshalb lohnt sich ein ernsthafter Einigungsversuch fast immer, selbst bei tief zerstrittenen Geschwistern.",
+    },
+    {
+      question: "Wie lange dauert ein Erbstreit vor Gericht?",
+      answer:
+        "Ein Erbstreit vor Gericht dauert oft mehrere Monate, über mehrere Instanzen nicht selten Jahre. Wie lange genau, hängt vom Gericht ab, von Gutachten etwa zum Wert einer Immobilie und davon, ob eine Seite Rechtsmittel einlegt. Eine Mediation kommt meist deutlich schneller zu einem Ergebnis, weil die Erben Tempo und Themen selbst bestimmen.",
+    },
+    {
+      question: "Wer trägt die Kosten bei Erbstreitigkeiten?",
+      answer:
+        "Im Zivilprozess trägt grundsätzlich die unterlegene Partei die Gerichtskosten und die Anwaltskosten beider Seiten; wer nur teilweise gewinnt, zahlt anteilig. Die Höhe richtet sich nach dem Streitwert, meist dem Wert des umstrittenen Erbteils. In Nachlassverfahren wie dem Erbscheinsverfahren verteilt das Gericht die Kosten nach Ermessen. Bei medipact zahlt nur die Partei, die den Fall anlegt, die Pauschale von 399 €.",
     },
     {
       question: "Funktioniert Mediation, wenn die Geschwister nicht mehr miteinander reden?",
