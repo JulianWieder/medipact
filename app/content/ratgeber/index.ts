@@ -60,6 +60,7 @@ import { article as werMussAusDerWohnung } from "./wer-muss-aus-der-wohnung";
 import { article as trennungsjahrNachweisen } from "./trennungsjahr-nachweisen";
 import { article as geschwisterStreitenUmsErbe } from "./geschwister-streiten-ums-erbe";
 import { article as heckeNachbarHoehe } from "./hecke-nachbar-hoehe";
+import { article as kaminNachbarRauch } from "./kamin-nachbar-rauch";
 
 // 14.11.2026 – SEO-Konsolidierung: konflikt-journal, nachbar-laerm-was-tun,
 // nachbarschaftsstreit-was-tun, einvernehmliche-scheidung, scheidung-ohne-
@@ -106,6 +107,7 @@ export const ratgeberArticles: RatgeberArticle[] = [
   erbstreitLoesenOhneGericht,
   pflichtteilEinfordern,
   heckeNachbarHoehe,
+  kaminNachbarRauch,
   wegStreitMediation,
   onlineDisputeResolution,
   wirtschaftsmediation,
