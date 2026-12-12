@@ -17,6 +17,11 @@
 // Rechtliche Angaben (Teilungsversteigerung, Fristen, Erbengemeinschaft)
 // bewusst ohne Beträge und ohne Fristenzahlen formuliert – vor
 // Veröffentlichung juristisch gegenlesen.
+// Ausnahmen seit 12.12.2026 (KI-Übersicht zitiert die Seite, Fragen nach
+// Dauer/Kosten): grobe Spannen in "Wie lange dauert …" und "Wer trägt die
+// Kosten …" (Beispiel 100.000 € Streitwert, GKG/RVG 1. Instanz grob
+// gerechnet, Gutachten nicht enthalten) und die regelmäßige Verjährung des
+// Pflichtteils (3 Jahre, §§ 195, 199 BGB). Title/Description NICHT ändern.
 
 import type { RatgeberArticle } from "./types";
 
@@ -30,7 +35,7 @@ export const article: RatgeberArticle = {
     "Erbengemeinschaft zerstritten? 5 Wege, den Streit ohne Gericht zu schlichten und die Teilungsversteigerung zu vermeiden. Mediation: 399 € pro Fall.",
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-12-12",
-  readingMinutes: 9,
+  readingMinutes: 11,
   intro:
     "Ein Erbstreit ist selten ein reiner Streit ums Geld. Es geht um Anerkennung, um alte Rollen zwischen Geschwistern und um die Frage, wer sich damals gekümmert hat. Genau deshalb lassen sich Erbstreitigkeiten vor Gericht oft nur formal beenden – und emotional gar nicht. Dieser Artikel zeigt, wie eine außergerichtliche Einigung abläuft, was sie kostet und wann sie nicht mehr funktioniert.",
   blocks: [
@@ -71,6 +76,18 @@ export const article: RatgeberArticle = {
     },
     {
       type: "heading",
+      text: "Wie lange dauert ein Erbstreit vor Gericht?",
+    },
+    {
+      type: "paragraph",
+      text: "Eine Klage in erster Instanz dauert vor dem Landgericht meist ein knappes Jahr bis eineinhalb Jahre. Muss ein Gutachten etwa zum Wert einer Immobilie eingeholt werden, kommen oft mehrere Monate hinzu; legt eine Seite Berufung ein, noch einmal ein Jahr oder mehr. Erbstreitigkeiten über mehrere Instanzen dauern deshalb nicht selten zwei bis fünf Jahre. Eine Teilungsversteigerung zieht sich ebenfalls häufig über ein Jahr.",
+    },
+    {
+      type: "paragraph",
+      text: "Eine Mediation braucht in der Regel wenige Wochen bis einige Monate, je nachdem, wie viele Erben beteiligt sind und ob erst eine Bewertung des Nachlasses nötig ist. Den Takt bestimmen die Erben selbst, nicht der Terminkalender eines Gerichts. Das sind Erfahrungswerte, keine Zusage: Wie lange es im Einzelfall dauert, hängt vom Gericht, vom Nachlass und von der Bereitschaft aller Beteiligten ab.",
+    },
+    {
+      type: "heading",
       text: "Erbstreit ohne Gericht: Diese Wege gibt es",
     },
     {
@@ -93,7 +110,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "In der Erbengemeinschaft gehört der Nachlass allen gemeinsam. Über die laufende Verwaltung – Reparaturen, Vermietung, Nebenkosten – entscheidet die Mehrheit nach Erbquoten; für die endgültige Aufteilung müssen dagegen alle zustimmen. Genau deshalb kann eine einzige Person die Auseinandersetzung blockieren. Wie man mit einer solchen Blockade umgeht, beschreibt der Ratgeber [Erbengemeinschaft: Einer blockiert](/ratgeber/geschwister-streiten-ums-erbe); geht es um eine Immobilie, lesen Sie [Haus verkaufen, aber einer will nicht](/ratgeber/haus-verkaufen-einer-will-nicht).",
+      text: "In der Erbengemeinschaft gehört der Nachlass allen gemeinsam. Über die laufende Verwaltung – Reparaturen, Vermietung, Nebenkosten – entscheidet die Mehrheit nach Erbquoten; für die endgültige Aufteilung müssen dagegen alle zustimmen. Genau deshalb kann eine einzige Person die Auseinandersetzung blockieren. Wie man mit einer solchen Blockade umgeht, beschreibt der Ratgeber [Erbengemeinschaft: Einer blockiert](/ratgeber/erbengemeinschaft-blockade); geht es um eine Immobilie, lesen Sie [Haus verkaufen, aber einer will nicht](/ratgeber/haus-verkaufen-einer-will-nicht).",
     },
     {
       type: "paragraph",
@@ -127,11 +144,23 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Das ist eher der Normalfall als die Ausnahme – und kein Ausschlussgrund. Ein Online-Verfahren ist dafür sogar besser geeignet als ein gemeinsamer Termin: Jede Seite bearbeitet die strukturierte Fallaufnahme getrennt und asynchron. Wer aufschreibt, statt im Affekt zu antworten, formuliert überlegter. Erst wenn die Positionen und die dahinterliegenden Interessen erfasst sind, wird zusammengeführt.",
+      text: "Das ist eher der Normalfall als die Ausnahme – und kein Ausschlussgrund. Ein Online-Verfahren ist dafür sogar besser geeignet als ein gemeinsamer Termin: Jede Seite bearbeitet die strukturierte Fallaufnahme getrennt und asynchron. Wer aufschreibt, statt im Affekt zu antworten, formuliert überlegter. Erst wenn die Positionen und die dahinterliegenden Interessen erfasst sind, wird zusammengeführt. Was hinter einem [Erbstreit unter Geschwistern](/ratgeber/geschwister-streiten-ums-erbe) meist eigentlich steckt, beschreibt ein eigener Ratgeber.",
     },
     {
       type: "paragraph",
       text: "Bei stark eskalierten Konflikten bleibt das Verfahren durchgehend getrennt – die sogenannte Shuttle-Mediation. Die Beteiligten begegnen sich dabei nie direkt; die neutrale Person pendelt zwischen den Seiten und trägt Vorschläge hin und her. Das ist langsamer als ein gemeinsames Gespräch, aber immer noch um ein Vielfaches schneller als ein Prozess.",
+    },
+    {
+      type: "heading",
+      text: "Wer trägt die Kosten bei Erbstreitigkeiten?",
+    },
+    {
+      type: "paragraph",
+      text: "Im Zivilprozess gilt: Wer verliert, zahlt die Gerichtskosten und die Anwaltskosten beider Seiten; wer nur teilweise gewinnt, trägt die Kosten anteilig. Die Höhe richtet sich nach dem Streitwert, meist dem Wert des umstrittenen Erbteils. Als grobe Orientierung: Bei einem Streitwert von 100.000 € kommen in der ersten Instanz für Gericht und beide Anwälte zusammen schnell 12.000 bis 15.000 € zusammen – Gutachten und eine zweite Instanz nicht eingerechnet. In Nachlassverfahren wie dem Erbscheinsverfahren verteilt das Gericht die Kosten nach Ermessen. Mit eigenen Zahlen rechnen können Sie im [Kostenrechner](/kostenrechner).",
+    },
+    {
+      type: "paragraph",
+      text: "Eine Mediation bei medipact kostet dagegen pauschal 399 € pro Fall, unabhängig vom Wert des Nachlasses. Diese Angaben sind eine Orientierung, keine Rechtsberatung: Was im konkreten Fall an Kosten droht, klärt eine Anwältin oder ein Anwalt.",
     },
     {
       type: "heading",
@@ -167,6 +196,14 @@ export const article: RatgeberArticle = {
     },
     {
       type: "heading",
+      text: "Geht es um den Pflichtteil?",
+    },
+    {
+      type: "paragraph",
+      text: "Auch der Pflichtteil muss nicht eingeklagt werden: Er lässt sich außergerichtlich einfordern, und auch hier ist eine Mediation möglich – etwa, wenn über den Wert des Nachlasses oder eine Ratenzahlung gestritten wird. Beachten Sie dabei die Verjährung: Pflichtteilsansprüche verjähren in der Regel nach drei Jahren, gerechnet ab dem Ende des Jahres, in dem Sie vom Erbfall und von Ihrer Enterbung erfahren haben. Eine laufende Mediation schützt nicht automatisch davor. Mehr dazu im Ratgeber [Pflichtteil einfordern](/ratgeber/pflichtteil-einfordern).",
+    },
+    {
+      type: "heading",
       text: "Wann Mediation im Erbstreit nicht der richtige Weg ist",
     },
     {
@@ -184,7 +221,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "In allen anderen Fällen gilt: Je früher Sie ansetzen, desto größer der Spielraum. Erbstreitigkeiten werden mit der Zeit nicht klarer, sondern härter – und jede zusätzliche Runde Anwaltsschriftsätze verkleinert genau den Nachlass, um den gestritten wird. Geht es allein um den Pflichtteil, lesen Sie [Pflichtteil per Mediation einfordern](/ratgeber/pflichtteil-einfordern).",
+      text: "In allen anderen Fällen gilt: Je früher Sie ansetzen, desto größer der Spielraum. Erbstreitigkeiten werden mit der Zeit nicht klarer, sondern härter – und jede zusätzliche Runde Anwaltsschriftsätze verkleinert genau den Nachlass, um den gestritten wird.",
     },
     {
       type: "cta",
@@ -231,12 +268,12 @@ export const article: RatgeberArticle = {
     {
       question: "Wie lange dauert ein Erbstreit vor Gericht?",
       answer:
-        "Ein Erbstreit vor Gericht dauert oft mehrere Monate, über mehrere Instanzen nicht selten Jahre. Wie lange genau, hängt vom Gericht ab, von Gutachten etwa zum Wert einer Immobilie und davon, ob eine Seite Rechtsmittel einlegt. Eine Mediation kommt meist deutlich schneller zu einem Ergebnis, weil die Erben Tempo und Themen selbst bestimmen.",
+        "Die erste Instanz dauert meist ein knappes Jahr bis eineinhalb Jahre, mit Gutachten oft länger; über mehrere Instanzen sind zwei bis fünf Jahre nicht selten. Wie lange genau, hängt vom Gericht ab, von Gutachten etwa zum Wert einer Immobilie und davon, ob eine Seite Rechtsmittel einlegt. Eine Mediation dauert in der Regel wenige Wochen bis einige Monate, weil die Erben Tempo und Themen selbst bestimmen.",
     },
     {
       question: "Wer trägt die Kosten bei Erbstreitigkeiten?",
       answer:
-        "Im Zivilprozess trägt grundsätzlich die unterlegene Partei die Gerichtskosten und die Anwaltskosten beider Seiten; wer nur teilweise gewinnt, zahlt anteilig. Die Höhe richtet sich nach dem Streitwert, meist dem Wert des umstrittenen Erbteils. In Nachlassverfahren wie dem Erbscheinsverfahren verteilt das Gericht die Kosten nach Ermessen. Bei medipact zahlt nur die Partei, die den Fall anlegt, die Pauschale von 399 €.",
+        "Im Zivilprozess trägt grundsätzlich die unterlegene Partei die Gerichtskosten und die Anwaltskosten beider Seiten; wer nur teilweise gewinnt, zahlt anteilig. Die Höhe richtet sich nach dem Streitwert, meist dem Wert des umstrittenen Erbteils; bei 100.000 € kommen in der ersten Instanz für Gericht und beide Anwälte grob 12.000 bis 15.000 € zusammen. In Nachlassverfahren wie dem Erbscheinsverfahren verteilt das Gericht die Kosten nach Ermessen. Bei medipact zahlt nur die Partei, die den Fall anlegt, die Pauschale von 399 € pro Fall.",
     },
     {
       question: "Funktioniert Mediation, wenn die Geschwister nicht mehr miteinander reden?",
