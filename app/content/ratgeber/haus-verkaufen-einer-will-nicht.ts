@@ -32,26 +32,36 @@
 // 26.11.2026 – Absatz zum Paar-Check vor den "Fünf Fragen"; das Check-Band
 // selbst rendert das Template (Kategorie Trennung & Scheidung).
 //
-// Rechtliches (Teilungsversteigerung, Zustimmungserfordernis bei
-// Zugewinngemeinschaft, einstweilige Einstellung) bewusst allgemein und ohne
-// Fristen formuliert. Vor Veröffentlichung juristisch gegenlesen.
+// 14.12.2026 – größter Cluster der Website: 73 Queries, ~2.000 Impr, Pos 47
+// (Seite 2.351 Impr, Pos 41, 3 Klicks). "Zuschlag verhindern" schon auf
+// Pos 7. Suchende wollen ihre rechtlichen Wege kennen, deshalb Tiefe statt
+// Breite: Auszahlung mit Rechenbeispiel und Steuern, Verkauf des
+// Miteigentumsanteils, Teilungsversteigerung mit Ablauf, Dauer und
+// eigenem Abschnitt "verhindern / Zuschlag stoppen", Kostentabelle.
+// "2 Eigentümer, einer will nicht verkaufen" in H1 und metaTitle. Mediation
+// erst am Ende als Ausweg, nicht als Einstieg.
+//
+// Rechtliches (§ 180 ZVG Einstellung, 5/10- und 7/10-Grenze, § 1365 BGB,
+// § 745/§ 1361b BGB Nutzungsentschädigung, GrESt-Befreiungen, § 23 EStG)
+// bewusst allgemein und mit "in der Regel" formuliert. Vor Veröffentlichung
+// juristisch gegenlesen.
 
 import type { RatgeberArticle } from "./types";
 
 export const article: RatgeberArticle = {
   slug: "haus-verkaufen-einer-will-nicht",
   category: "Trennung & Scheidung",
-  title: "Haus verkaufen, aber einer will nicht: Was Miteigentümer tun können",
-  // 21.11.2026: neutral statt "Haus geerbt" (siehe Kopfkommentar).
-  metaTitle: "Haus verkaufen, einer will nicht: 5 Wege aus der Blockade",
+  title: "2 Eigentümer, einer will nicht verkaufen: Ihre Wege beim gemeinsamen Haus",
+  // 14.12.2026: Suchsprache "2 Eigentümer" vorn (siehe Kopfkommentar).
+  metaTitle: "Haus: 2 Eigentümer, einer will nicht verkaufen – was tun?",
   description:
-    "Haus verkaufen, aber einer will nicht? Was in der Erbengemeinschaft, bei Scheidung und unter zwei Eigentümern gilt – Auszahlung, Anteil, Versteigerung.",
+    "2 Eigentümer, einer will nicht verkaufen? Auszahlung, Haushälfte, Teilungsversteigerung: Ablauf, Kosten, Fristen und wie man den Zuschlag verhindert.",
   eyebrow: "Ratgeber · Trennung & Erbe",
-  updated: "2026-11-21",
+  updated: "2026-12-14",
   published: "2026-10-16",
-  readingMinutes: 14,
+  readingMinutes: 20,
   intro:
-    "Ein Haus, zwei oder mehr Eigentümer, und einer will verkaufen, während der andere nicht will: Das passiert in der Erbengemeinschaft ebenso wie nach einer Trennung oder unter Miteigentümern, die gemeinsam gekauft haben. Solange niemand nachgibt, steht alles still – die Raten laufen weiter, das Haus steht leer oder wird nur von einem genutzt, und jeder Monat verschärft den Streit. Dieser Ratgeber zeigt für jede Konstellation, welche Wege es aus der Blockade gibt – Einigung, Auszahlung, Verkauf des eigenen Anteils, Teilungsversteigerung –, was sie kosten und wie eine Einigung aussehen kann, mit der alle leben.",
+    "Ein Haus, zwei oder mehr Eigentümer, und einer will verkaufen, während der andere nicht will: Das passiert nach einer Trennung ebenso wie in der Erbengemeinschaft oder unter Miteigentümern, die gemeinsam gekauft haben. Solange niemand nachgibt, steht alles still – die Raten laufen weiter, das Haus steht leer oder wird nur von einem genutzt, und jeder Monat verschärft den Streit. Dieser Ratgeber zeigt, welche rechtlichen Wege Sie haben: Auszahlung, Verkauf der eigenen Haushälfte, Teilungsversteigerung – mit Ablauf, Fristen und Kosten. Und er zeigt, wie Sie eine laufende Versteigerung stoppen können.",
   blocks: [
     { type: "heading", text: "Warum einer allein nicht verkaufen kann" },
     {
@@ -99,6 +109,48 @@ export const article: RatgeberArticle = {
         ],
       ],
     },
+    {
+      type: "paragraph",
+      text: "Die ersten drei Wege setzen eine Einigung voraus, die letzten beiden kann jeder Miteigentümer allein gehen. Wer weiß, was die einseitigen Wege kosten, verhandelt über die einvernehmlichen meist ganz anders. Deshalb lohnt es sich, alle fünf zu kennen – auch die, die man nicht gehen will.",
+    },
+    { type: "heading", text: "Auszahlung: Wie viel bekommt der, der geht?", id: "auszahlung" },
+    {
+      type: "paragraph",
+      text: "Die Übernahme ist der häufigste Ausweg, wenn einer im Haus bleiben will. Gestritten wird dann selten über das Ob, sondern über den Betrag. Die Rechnung selbst ist einfach, wenn die Zahlen feststehen:",
+    },
+    {
+      type: "list",
+      items: [
+        "Verkehrswert ermitteln: am besten über ein gemeinsam beauftragtes Gutachten oder zwei Maklerbewertungen, deren Mittelwert beide akzeptieren.",
+        "Restschuld abziehen: Was noch auf Kredite und Grundschulden offen ist, mindert den Wert für beide.",
+        "Nach Anteilen teilen: Bei hälftigem Eigentum steht jedem die Hälfte des Nettowerts zu, bei Erben die Erbquote.",
+        "Ausgleich berücksichtigen: Wer seit der Trennung oder dem Erbfall Raten, Grundsteuer oder Reparaturen allein getragen hat, kann je nach Fall einen Ausgleich verlangen. Umgekehrt kann für die alleinige Nutzung eine Nutzungsentschädigung angerechnet werden.",
+      ],
+    },
+    {
+      type: "table",
+      caption: "Rechenbeispiel für die Auszahlung bei zwei hälftigen Eigentümern (vereinfacht, ohne Ausgleichsposten)",
+      headers: ["Posten", "Betrag"],
+      rows: [
+        ["Verkehrswert laut Gutachten", "400.000 €"],
+        ["minus Restschuld bei der Bank", "– 160.000 €"],
+        ["= Nettowert des Hauses", "240.000 €"],
+        ["davon die Hälfte (Auszahlungsbetrag)", "120.000 €"],
+        ["Bank: neue Finanzierung für den Übernehmenden", "160.000 € Restschuld + 120.000 € Auszahlung"],
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Das Beispiel zeigt den Knackpunkt: Wer übernimmt, braucht nicht nur den Auszahlungsbetrag, sondern muss auch die gesamte Restschuld allein tragen können. Die Bank muss den Ausscheidenden aus der Haftung entlassen – sonst haftet er weiter für einen Kredit auf ein Haus, das ihm nicht mehr gehört. Eine Finanzierungszusage vor der Verhandlung erspart deshalb viel Streit.",
+    },
+    {
+      type: "list",
+      items: [
+        "Notar und Grundbuch: Die Übertragung des Anteils muss notariell beurkundet werden. Als Faustregel fallen grob 1,5 bis 2 Prozent des Werts des übertragenen Anteils an; wer sie trägt, ist Verhandlungssache.",
+        "Grunderwerbsteuer: Zwischen Ehegatten, auch im Zuge von Trennung und Scheidung, und zwischen Miterben bei der Erbauseinandersetzung fällt in der Regel keine an. Unverheiratete Paare und Geschwister, die gemeinsam gekauft haben, zahlen sie dagegen auf den übernommenen Anteil.",
+        "Spekulationssteuer: Wer seinen Anteil vor weniger als zehn Jahren gekauft hat und nicht mehr selbst darin wohnt, sollte vor der Übertragung steuerlich prüfen lassen, ob auf den Gewinn Einkommensteuer anfällt.",
+      ],
+    },
     { type: "heading", text: "Erbengemeinschaft: Haus verkaufen, wenn einer nicht will" },
     {
       type: "paragraph",
@@ -108,7 +160,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Erbteil verkaufen: Jeder Miterbe kann seinen gesamten Anteil am Nachlass notariell an einen Dritten verkaufen, ohne dass die anderen zustimmen müssen. Die Miterben haben dann ein gesetzliches Vorkaufsrecht und können den Anteil zu denselben Bedingungen selbst übernehmen.",
-        "Auszahlung: Ein Erbe übernimmt das Haus und zahlt die anderen nach ihrer Quote aus. Das ist der häufigste Weg, wenn jemand das Elternhaus halten will.",
+        "Auszahlung: Ein Erbe übernimmt das Haus und zahlt die anderen nach ihrer Quote aus – Rechnung wie oben. Grunderwerbsteuer fällt dabei in der Regel nicht an.",
         "Teilungsversteigerung: Jeder Miterbe kann sie beantragen, wenn keine Einigung gelingt – mit den unten beschriebenen Nachteilen.",
       ],
     },
@@ -118,7 +170,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/geschwister-streiten-ums-erbe). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht). Wenn alle Erben eine Einigung versuchen wollen: [Verfahren starten – Erbschaftsmediation](/konflikte/erbschaft).",
+      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/erbengemeinschaft-blockade). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht).",
     },
     { type: "heading", text: "Scheidung und Trennung: Haus verkaufen, wenn einer nicht will" },
     {
@@ -129,13 +181,13 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Zustimmung des Ehepartners: Im gesetzlichen Güterstand braucht ein Ehegatte für Geschäfte über sein Vermögen im Ganzen die Zustimmung des anderen. Ist das Haus nahezu das gesamte Vermögen, kann das auch für den Antrag auf Teilungsversteigerung gelten.",
-        "Nutzung und Ausgleich: Wohnt einer weiter im Haus, kann der Ausgezogene unter Umständen eine Nutzungsentschädigung verlangen. Umgekehrt zählt, wer seit der Trennung Kredit, Grundsteuer und Reparaturen bezahlt.",
-        "Kinder: Leben gemeinsame Kinder im Haus, kann eine Teilungsversteigerung auf Antrag zeitweise eingestellt werden. Der Zeitpunkt des Verkaufs ist deshalb oft der eigentliche Streitpunkt.",
+        "Nutzung und Ausgleich: Wohnt einer weiter im Haus, kann der Ausgezogene unter Umständen eine Nutzungsentschädigung verlangen – während der Trennungszeit nach den Regeln für Ehegatten, danach wie unter allen Miteigentümern. Umgekehrt zählt, wer seit der Trennung Kredit, Grundsteuer und Reparaturen bezahlt.",
+        "Kinder: Leben gemeinsame Kinder im Haus, kann eine Teilungsversteigerung auf Antrag eingestellt werden, wenn sonst ihr Wohl ernsthaft gefährdet wäre. Der Zeitpunkt des Verkaufs ist deshalb oft der eigentliche Streitpunkt.",
       ],
     },
     {
       type: "paragraph",
-      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/scheidungsmediation); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung). Wenn beide eine Einigung versuchen wollen: [Verfahren starten – Scheidungsmediation](/scheidungsmediation).",
+      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/scheidungsmediation); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung).",
     },
     { type: "heading", text: "Zwei Eigentümer, einer will nicht verkaufen: Miteigentum allgemein" },
     {
@@ -144,48 +196,131 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Für die Praxis heißt das: Bei zwei Eigentümern, von denen einer nicht verkaufen will, stehen dieselben Wege offen wie oben – Auszahlung, gemeinsamer Verkauf, Aufschub mit Regeln, Verkauf des eigenen Anteils oder Teilungsversteigerung. Was fehlt, ist meist nur eine Struktur, in der beide ihre Gründe offenlegen.",
-    },
-    { type: "heading", text: "Haushälfte verkaufen: Geht das ohne Zustimmung?" },
-    {
-      type: "paragraph",
-      text: "Ja. Den eigenen Miteigentumsanteil – etwa eine Haushälfte – darf jeder Miteigentümer ohne Zustimmung der anderen verkaufen; nötig ist nur ein notarieller Kaufvertrag. Ein Vorkaufsrecht der übrigen Miteigentümer besteht bei der Bruchteilsgemeinschaft nur, wenn es vereinbart und im Grundbuch eingetragen ist (anders bei Erbteilen, siehe oben).",
+      text: "Bis dahin gilt: Die Lasten des Hauses – Kredit, Grundsteuer, Versicherung, notwendige Reparaturen – tragen die Miteigentümer nach ihren Anteilen. Nutzt einer das Haus allein, kann der andere eine Neuregelung der Nutzung verlangen, die oft auf eine Nutzungsentschädigung hinausläuft. Beides sollte man ab dem ersten Streit dokumentieren; es fließt später in jede Auszahlung ein.",
     },
     {
       type: "paragraph",
-      text: "Der Haken ist der Preis. Wer eine Haushälfte kauft, bekommt kein Haus, sondern einen Anteil an einem Haus, das er nicht allein nutzen kann – und einen Miteigentümer, mit dem er sich einigen muss. Entsprechend klein ist der Kreis der Interessenten, und der Erlös liegt in der Regel deutlich unter der Hälfte des Verkehrswerts. Für den Verbleibenden ist das oft ebenfalls schlecht: Er hat danach einen fremden Miteigentümer, der seinerseits die Teilungsversteigerung beantragen kann.",
+      text: "Für die Praxis heißt das: Bei zwei Eigentümern, von denen einer nicht verkaufen will, stehen dieselben Wege offen wie oben – Auszahlung, gemeinsamer Verkauf, Aufschub mit Regeln, Verkauf des eigenen Anteils oder Teilungsversteigerung.",
     },
-    { type: "heading", text: "Teilungsversteigerung: Ablauf, Nachteile und Kosten" },
+    { type: "heading", text: "Haushälfte verkaufen: Geht das ohne Zustimmung?", id: "haushaelfte" },
+    {
+      type: "paragraph",
+      text: "Ja. Den eigenen Miteigentumsanteil – etwa eine Haushälfte – darf jeder Miteigentümer ohne Zustimmung der anderen verkaufen; nötig ist nur ein notarieller Kaufvertrag. Ein Vorkaufsrecht der übrigen Miteigentümer besteht bei der Bruchteilsgemeinschaft nur, wenn es vereinbart und im Grundbuch eingetragen ist. Anders bei Erben: Wer seinen Erbteil verkauft, muss den Miterben den Vorkauf ermöglichen.",
+    },
+    {
+      type: "paragraph",
+      text: "Der Haken ist der Preis. Wer eine Haushälfte kauft, bekommt kein Haus, sondern einen Anteil an einem Haus, das er nicht allein nutzen kann – und einen Miteigentümer, mit dem er sich einigen muss. Entsprechend klein ist der Kreis der Interessenten, und der Erlös liegt in der Regel deutlich unter der Hälfte des Verkehrswerts. Ist das Haus noch mit einer gemeinsamen Grundschuld belastet, wird es noch schwieriger: Die Bank muss mitspielen.",
+    },
     {
       type: "list",
       items: [
-        "Antrag: Ein Miteigentümer beantragt die Versteigerung beim Amtsgericht, in dessen Bezirk das Haus liegt. Ein Urteil oder eine Zustimmung der anderen braucht er dafür grundsätzlich nicht.",
-        "Anordnung: Das Gericht ordnet die Versteigerung an und stellt den Beschluss den übrigen Eigentümern zu. Diese können beantragen, das Verfahren zeitweise einzustellen.",
-        "Gutachten: Ein Sachverständiger ermittelt den Verkehrswert. Wird ihm der Zutritt verweigert, schätzt er von außen – mit entsprechenden Abschlägen.",
-        "Versteigerungstermin: Jeder, auch jeder Miteigentümer, kann bieten. Im ersten Termin gelten Mindestgrenzen für den Zuschlag, in einem weiteren Termin entfallen sie.",
+        "Wer kauft: meist Investoren, die sich auf Miteigentumsanteile spezialisiert haben. Sie kalkulieren mit einer späteren Teilungsversteigerung oder damit, den Verbleibenden zur Einigung zu bewegen.",
+        "Was es für den Verbleibenden bedeutet: Er hat danach einen fremden Miteigentümer, der seinerseits die Teilungsversteigerung beantragen kann – und dabei weniger Rücksicht nimmt als ein Ex-Partner oder Geschwister.",
+        "Was es für den Verkäufer bedeutet: schnelles Geld, aber weniger als bei jedem anderen Weg. Oft ist es klüger, den Anteil zuerst dem Miteigentümer selbst anzubieten – zu einem Preis zwischen Investorenangebot und halbem Verkehrswert.",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "Schon die Ankündigung, die Haushälfte an einen Investor zu verkaufen, verändert deshalb oft die Verhandlung. Wer sie einsetzt, sollte vorher ein konkretes Angebot kennen – sonst bleibt es eine Drohung ohne Zahl.",
+    },
+    { type: "heading", text: "Teilungsversteigerung: Ablauf und Dauer", id: "teilungsversteigerung" },
+    {
+      type: "list",
+      items: [
+        "Antrag: Ein Miteigentümer beantragt die Versteigerung beim Amtsgericht, in dessen Bezirk das Haus liegt. Ein Urteil oder eine Zustimmung der anderen braucht er dafür grundsätzlich nicht – bei Ehegatten im gesetzlichen Güterstand kann eine Ausnahme gelten (siehe unten).",
+        "Anordnung: Das Gericht ordnet die Versteigerung an und stellt den Beschluss den übrigen Eigentümern zu. Ab jetzt laufen Fristen: Ein Antrag auf einstweilige Einstellung ist innerhalb von zwei Wochen nach der Belehrung zu stellen.",
+        "Gutachten: Ein Sachverständiger ermittelt den Verkehrswert. Wird ihm der Zutritt verweigert, schätzt er von außen – mit entsprechenden Abschlägen. Das Gericht setzt den Wert anschließend fest.",
+        "Versteigerungstermin: Jeder, auch jeder Miteigentümer, kann bieten. Im ersten Termin wird der Zuschlag versagt, wenn das Meistgebot unter der Hälfte des Verkehrswerts liegt; unter bestimmten Voraussetzungen auch unter sieben Zehnteln. In einem weiteren Termin entfallen diese Grenzen.",
+        "Zuschlag: Mit dem Zuschlag wird der Meistbietende Eigentümer. Er zahlt das Gebot ans Gericht; bestehen bleibende Belastungen aus dem Grundbuch übernimmt er zusätzlich.",
         "Erlös: Nach Abzug der Verfahrenskosten steht der Erlös allen bisherigen Eigentümern gemeinsam zu. Über die Aufteilung müssen sie sich dann noch einigen – sonst wird das Geld hinterlegt und der Streit geht weiter.",
       ],
     },
     {
       type: "paragraph",
-      text: "Die Teilungsversteigerung wird oft als Drohung eingesetzt, weil sie den Blockierenden zum Handeln zwingt. Sie ist aber für beide Seiten meist ein Verlustgeschäft. Bei einer Zwangsversteigerung bieten Interessenten in der Regel vorsichtiger als bei einem normalen Verkauf: Sie können das Haus oft nicht vorher von innen besichtigen, und die Käuferschicht ist kleiner. Dazu kommen Gerichtskosten, ein Gutachten und ein Verfahren, das sich über Monate bis Jahre hinziehen kann.",
+      text: "Wie lange das dauert, hängt vor allem davon ab, ob sich jemand wehrt. Ohne Einstellungsanträge vergeht vom Antrag bis zum Termin oft rund ein Jahr; mit Einstellungen und einem zweiten Termin werden es nicht selten zwei Jahre und mehr. In dieser Zeit laufen Raten, Grundsteuer und Streit weiter.",
+    },
+    {
+      type: "paragraph",
+      text: "Die Teilungsversteigerung wird oft als Drohung eingesetzt, weil sie den Blockierenden zum Handeln zwingt. Sie ist aber für beide Seiten meist ein Verlustgeschäft. Bei einer Versteigerung bieten Interessenten in der Regel vorsichtiger als bei einem normalen Verkauf: Sie können das Haus oft nicht von innen besichtigen, und die Käuferschicht ist kleiner. Der Erlös liegt deshalb häufig unter dem, was ein freihändiger Verkauf gebracht hätte – den Verlust tragen alle Eigentümer anteilig.",
+    },
+    {
+      type: "heading",
+      text: "Teilungsversteigerung verhindern oder den Zuschlag stoppen",
+      id: "zuschlag-verhindern",
+    },
+    {
+      type: "paragraph",
+      text: "Dauerhaft verhindern lässt sich eine Teilungsversteigerung in der Regel nicht – das Recht, die Gemeinschaft aufzulösen, hat jeder Miteigentümer. Aufschieben, stoppen oder überflüssig machen lässt sie sich aber durchaus. Das sind die Hebel, ungefähr in der Reihenfolge, in der sie im Verfahren eine Rolle spielen:",
     },
     {
       type: "list",
       items: [
-        "Der Erlös liegt häufig unter dem, was ein freihändiger Verkauf gebracht hätte – den Verlust tragen alle Eigentümer anteilig.",
-        "Das Verfahren kann auf Antrag zeitweise ausgesetzt werden, etwa wenn das Wohl gemeinsamer Kinder betroffen ist. Schnell geht es deshalb oft nicht.",
-        "Bei Ehegatten im gesetzlichen Güterstand kann für den Antrag die Zustimmung des anderen erforderlich sein, wenn das Haus nahezu das gesamte Vermögen ausmacht. Das sollte vorab geprüft werden.",
-        "Jeder Miteigentümer darf selbst mitbieten. Wer das Haus behalten will, kann es so ersteigern – zahlt dann aber oft mehr als bei einer verhandelten Übernahme.",
+        "Zustimmung des Ehepartners fehlt: Ist das Haus nahezu das gesamte Vermögen des Antragstellers und leben die Eheleute im gesetzlichen Güterstand, kann der Antrag ohne Zustimmung des anderen unzulässig sein. Das muss der Betroffene selbst geltend machen – anwaltlich prüfen lassen, und zwar früh.",
+        "Einstweilige Einstellung beantragen: Ein Miteigentümer kann beantragen, das Verfahren für bis zu sechs Monate einzustellen, wenn seine Interessen die des Antragstellers überwiegen. Das geht einmal erneut. Frist: zwei Wochen nach der Belehrung.",
+        "Schutz gemeinsamer Kinder: Betreibt ein Ehegatte oder früherer Ehegatte die Versteigerung, kann sie eingestellt werden, wenn sonst das Wohl eines gemeinsamen Kindes ernsthaft gefährdet wäre – auch wiederholt, insgesamt aber höchstens fünf Jahre.",
+        "Einigung vor dem Zuschlag: Der Antragsteller kann seinen Antrag bis zum Zuschlag zurücknehmen oder die Einstellung bewilligen. Eine Einigung über Auszahlung oder freihändigen Verkauf beendet die Versteigerung also auch dann noch, wenn der Termin schon feststeht.",
+        "Zuschlag im ersten Termin: Liegt das Meistgebot unter der Hälfte des Verkehrswerts, wird der Zuschlag versagt; unter bestimmten Voraussetzungen kann ein Berechtigter die Versagung auch unter sieben Zehnteln beantragen. Im zweiten Termin gilt das nicht mehr.",
+        "Selbst mitbieten: Wer das Haus behalten will, kann im Termin mitbieten. Weil ihm ein Teil des Erlöses ohnehin zusteht, muss er wirtschaftlich nur den Anteil der anderen aufbringen – braucht aber eine Finanzierung, die das Gericht akzeptiert, und kann überboten werden.",
+        "Härtefall: In seltenen Ausnahmefällen, etwa bei konkreter Gefahr für Leben oder Gesundheit, kann das Gericht die Versteigerung wegen einer sittenwidrigen Härte einstellen. Darauf sollte man nicht bauen.",
+      ],
+    },
+    {
+      type: "callout",
+      text: "Wer den Zuschlag verhindert, hat das Problem nur vertagt: Das Haus gehört weiter beiden, und der andere kann erneut beantragen. Die gewonnene Zeit lohnt sich nur, wenn sie für eine Einigung genutzt wird.",
+    },
+    { type: "heading", text: "Was kostet welcher Weg?", id: "kosten" },
+    {
+      type: "table",
+      caption: "Kosten von Teilungsversteigerung, freihändigem Verkauf und Übernahme im Vergleich",
+      headers: ["Kostenpunkt", "Teilungsversteigerung", "Freihändiger Verkauf", "Übernahme / Auszahlung"],
+      rows: [
+        [
+          "Gericht",
+          "Gebühren für Verfahren und Versteigerungstermin nach dem Verkehrswert; der Antragsteller leistet einen Vorschuss, am Ende gehen sie vorab vom Erlös ab",
+          "keine",
+          "keine",
+        ],
+        [
+          "Gutachten",
+          "Verkehrswertgutachten des Gerichts, oft mehrere Tausend Euro, ebenfalls aus dem Erlös",
+          "optional, meist Maklerbewertung",
+          "empfehlenswert, Kosten teilen sich beide",
+        ],
+        [
+          "Notar und Grundbuch",
+          "keine für die Eigentümer; die Zuschlagsgebühr zahlt der Ersteher",
+          "trägt üblicherweise der Käufer",
+          "grob 1,5 bis 2 % des übertragenen Anteils",
+        ],
+        [
+          "Makler",
+          "keine",
+          "je nach Vereinbarung anteilig",
+          "keine",
+        ],
+        [
+          "Anwälte",
+          "jede Seite selbst",
+          "meist nicht nötig",
+          "für Vertragsprüfung sinnvoll",
+        ],
+        [
+          "Mindererlös",
+          "häufig spürbar unter Marktpreis, alle tragen ihn anteilig",
+          "Marktpreis",
+          "verhandelter Wert, meist nahe am Gutachten",
+        ],
+        [
+          "Dauer",
+          "oft ein bis zwei Jahre, mit Einstellungen länger",
+          "wenige Monate",
+          "wenige Wochen bis Monate, je nach Bank",
+        ],
       ],
     },
     {
       type: "paragraph",
-      text: "Zu den Kosten: Gerichtsgebühren und das Verkehrswertgutachten richten sich nach dem Wert des Hauses. Wer den Antrag stellt, muss einen Kostenvorschuss leisten; am Ende werden die Verfahrenskosten vorab aus dem Erlös bezahlt und damit von allen getragen. Anwälte, die sich die Beteiligten nehmen, zahlt jede Seite selbst. Hinzu kommt der eigentliche Verlust – die Differenz zwischen Versteigerungserlös und dem Preis, den ein freier Verkauf gebracht hätte. Wie sich Gerichts- und Einigungskosten in Ihrem Fall unterscheiden, zeigt der [Kostenrechner](/kostenrechner).",
-    },
-    {
-      type: "callout",
-      text: "Wer mit der Teilungsversteigerung droht, gewinnt selten Geld, sondern Zeitdruck. Sinnvoll ist die Drohung nur, wenn beide verstehen, was sie kostet – dann wird sie oft zum Anlass, doch zu verhandeln.",
+      text: "Unterm Strich ist die Teilungsversteigerung fast immer der teuerste Weg – nicht wegen der Gebühren, sondern wegen des Mindererlöses und der Zeit. Wie sich Gerichts- und Einigungskosten in Ihrem Fall unterscheiden, zeigt der [Kostenrechner](/kostenrechner).",
     },
     { type: "heading", text: "Worum es in Wahrheit meistens geht" },
     {
@@ -216,14 +351,14 @@ export const article: RatgeberArticle = {
       text: "Den Verlauf festhalten: Zahlungen, Absprachen, Ablehnungen – im kostenlosen Konflikt-Logbuch",
       href: "/konflikt-logbuch",
     },
-    { type: "heading", text: "Mediation als Alternative zur Teilungsversteigerung" },
+    { type: "heading", text: "Der Ausweg vor der Versteigerung: Einigung mit Mediation" },
     {
       type: "paragraph",
-      text: "In einer Mediation werden genau diese Fragen der Reihe nach geklärt: erst die Fakten, dann die Interessen hinter den Positionen, dann die Optionen. Das Ergebnis ist eine schriftliche Vereinbarung – etwa über Übernahme und Auszahlungsbetrag, über den Verkaufszeitpunkt oder über die Aufteilung der laufenden Kosten bis dahin. Geht es um Eigentum am Haus, muss die Übertragung anschließend notariell beurkundet werden; die Mediation liefert den Inhalt, der Notar die Form.",
+      text: "Wenn direkte Gespräche gescheitert sind und keiner die Versteigerung wirklich will, ist eine Mediation oft der letzte Weg, der beiden mehr lässt als das Gericht. Darin werden genau diese Fragen der Reihe nach geklärt: erst die Fakten, dann die Interessen hinter den Positionen, dann die Optionen. Das Ergebnis ist eine schriftliche Vereinbarung – etwa über Übernahme und Auszahlungsbetrag, über den Verkaufszeitpunkt oder über die Aufteilung der laufenden Kosten bis dahin. Geht es um Eigentum am Haus, muss die Übertragung anschließend notariell beurkundet werden; die Mediation liefert den Inhalt, der Notar die Form.",
     },
     {
       type: "paragraph",
-      text: "Nach einer Trennung lässt sich die Frage nach dem Haus meist nicht losgelöst von Unterhalt und Zugewinn klären – sie gehört in die Scheidungsfolgenvereinbarung. In der Erbengemeinschaft ist das Haus oft nur der größte Posten der gesamten Auseinandersetzung.",
+      text: "Auch eine laufende Teilungsversteigerung steht dem nicht im Weg: Der Antragsteller kann die Einstellung des Verfahrens bewilligen, solange verhandelt wird, und es fortsetzen lassen, wenn die Einigung scheitert. Nach einer Trennung gehört das Haus meist mit Unterhalt und Zugewinn in eine Scheidungsfolgenvereinbarung; in der Erbengemeinschaft ist es oft nur der größte Posten der gesamten Auseinandersetzung.",
     },
     {
       type: "cta",
@@ -248,9 +383,59 @@ export const article: RatgeberArticle = {
   ],
   faq: [
     {
+      question: "Zwei Eigentümer, einer will nicht verkaufen – was nun?",
+      answer:
+        "Bei zwei Eigentümern kann keiner allein verkaufen, aber jeder kann die Aufhebung der Gemeinschaft verlangen. Die Wege sind: der andere übernimmt und zahlt aus, gemeinsamer Verkauf zu einem späteren Zeitpunkt, Verkauf des eigenen Anteils an einen Dritten oder als letztes Mittel die Teilungsversteigerung beim Amtsgericht.",
+    },
+    {
       question: "Einer will das Haus verkaufen, der andere nicht – was tun?",
       answer:
         "Verkaufen können nur alle Eigentümer gemeinsam, zwingen kann aber auch keiner den anderen, dauerhaft Miteigentümer zu bleiben. Die Wege sind Auszahlung, gemeinsamer Verkauf zu einem späteren Zeitpunkt, Verkauf des eigenen Anteils oder als letztes Mittel die Teilungsversteigerung. Zuerst lohnt es sich zu klären, warum der andere nicht verkaufen will.",
+    },
+    {
+      question: "Miteigentümer will nicht verkaufen – was kann ich tun?",
+      answer:
+        "Sie können ihm anbieten, Ihren Anteil zu übernehmen, Ihren Anteil an einen Dritten verkaufen oder die Teilungsversteigerung beim Amtsgericht beantragen. Bis dahin tragen beide die Lasten nach Anteilen, und für die alleinige Nutzung kann eine Nutzungsentschädigung fällig werden. Wer die Kosten der einseitigen Wege kennt, verhandelt meist erfolgreicher.",
+    },
+    {
+      question: "Miteigentümer will nicht verkaufen: Kann ich meine Haushälfte verkaufen?",
+      answer:
+        "Ja, den eigenen Miteigentumsanteil dürfen Sie ohne Zustimmung des anderen notariell verkaufen. Weil der Käufer nur einen Anteil und einen fremden Miteigentümer bekommt, gibt es wenige Interessenten, meist spezialisierte Investoren, und der Preis liegt in der Regel deutlich unter dem halben Verkehrswert.",
+    },
+    {
+      question: "Wie kann ich den Zuschlag bei einer Teilungsversteigerung verhindern?",
+      answer:
+        "Am sichersten durch eine Einigung: Der Antragsteller kann seinen Antrag bis zum Zuschlag zurücknehmen oder die Einstellung bewilligen. Daneben gibt es die einstweilige Einstellung auf Antrag, den Schutz gemeinsamer Kinder, im ersten Termin die Wertgrenzen von fünf bzw. sieben Zehnteln und die Möglichkeit, selbst mitzubieten. Lassen Sie die Fristen anwaltlich prüfen.",
+    },
+    {
+      question: "Kann man eine Teilungsversteigerung verhindern?",
+      answer:
+        "Dauerhaft in der Regel nicht, denn jeder Miteigentümer darf die Auflösung der Gemeinschaft verlangen. Aufschieben lässt sie sich durch Einstellungsanträge, bei Ehegatten unter Umständen durch fehlende Zustimmung, und überflüssig wird sie durch eine Einigung über Auszahlung oder freihändigen Verkauf.",
+    },
+    {
+      question: "Wie lange dauert eine Teilungsversteigerung?",
+      answer:
+        "Vom Antrag bis zum Versteigerungstermin vergeht oft rund ein Jahr. Werden Einstellungsanträge gestellt oder ist ein zweiter Termin nötig, dauert es nicht selten zwei Jahre und länger. Danach muss der Erlös noch verteilt werden.",
+    },
+    {
+      question: "Was kostet eine Teilungsversteigerung?",
+      answer:
+        "Gerichtsgebühren und das Verkehrswertgutachten richten sich nach dem Wert des Hauses und werden vorab aus dem Erlös bezahlt; wer den Antrag stellt, muss einen Vorschuss leisten. Anwaltskosten trägt jede Seite selbst. Der größte Posten ist oft unsichtbar: der Mindererlös gegenüber einem freien Verkauf, den alle anteilig tragen.",
+    },
+    {
+      question: "Kann ich bei der Teilungsversteigerung selbst mitbieten?",
+      answer:
+        "Ja, jeder Miteigentümer darf mitbieten. Weil ihm ein Teil des Erlöses ohnehin zusteht, muss er wirtschaftlich nur die Anteile der anderen aufbringen. Er braucht aber eine Finanzierung und kann von Dritten überboten werden – eine verhandelte Übernahme ist meist günstiger.",
+    },
+    {
+      question: "Wie berechne ich die Auszahlung, wenn einer das Haus übernimmt?",
+      answer:
+        "Verkehrswert minus Restschuld ergibt den Nettowert; davon steht jedem sein Anteil zu, bei hälftigem Eigentum also die Hälfte. Dazu kommen Ausgleichsposten, etwa allein getragene Raten oder eine Nutzungsentschädigung. Der Übernehmende muss außerdem die gesamte Restschuld allein finanzieren können.",
+    },
+    {
+      question: "Fällt bei der Übernahme eines Hausanteils Grunderwerbsteuer an?",
+      answer:
+        "Zwischen Ehegatten, auch bei Trennung und Scheidung, und zwischen Miterben bei der Erbauseinandersetzung in der Regel nicht. Unverheiratete Paare und Geschwister, die gemeinsam gekauft haben, zahlen sie dagegen auf den übernommenen Anteil. Im Einzelfall steuerlich prüfen lassen.",
     },
     {
       question: "Kann mein Mann mich zwingen, das Haus zu verkaufen?",
@@ -263,39 +448,24 @@ export const article: RatgeberArticle = {
         "Für den Verkauf müssen alle Erben zustimmen, ein Einzelner kann ihn also blockieren. Auflösen lässt sich die Erbengemeinschaft trotzdem: durch Auszahlung des Blockierenden, durch Verkauf eines Erbteils oder notfalls durch Teilungsversteigerung. Vorher lohnt es sich, den Grund der Ablehnung zu klären – oft geht es um Erinnerungen oder getragene Kosten, nicht um den Preis.",
     },
     {
-      question: "Zwei Eigentümer, einer will nicht verkaufen – was nun?",
-      answer:
-        "Bei zwei Eigentümern kann keiner allein verkaufen, aber jeder kann die Aufhebung der Gemeinschaft verlangen. Die Wege sind: der andere übernimmt und zahlt aus, gemeinsamer Verkauf zu einem späteren Zeitpunkt, Verkauf des eigenen Anteils an einen Dritten oder als letztes Mittel die Teilungsversteigerung beim Amtsgericht.",
-    },
-    {
-      question: "Miteigentümer will nicht verkaufen: Kann ich meine Haushälfte verkaufen?",
-      answer:
-        "Ja, den eigenen Miteigentumsanteil dürfen Sie ohne Zustimmung des anderen notariell verkaufen. Weil der Käufer nur einen Anteil und einen fremden Miteigentümer bekommt, gibt es wenige Interessenten, und der Preis liegt meist deutlich unter dem halben Verkehrswert.",
-    },
-    {
       question: "Scheidung: Haus verkaufen, einer will nicht – was gilt?",
       answer:
         "Stehen beide im Grundbuch, geht ein Verkauf nur gemeinsam. Jeder kann aber die Teilungsversteigerung beantragen; im gesetzlichen Güterstand kann dafür die Zustimmung des anderen nötig sein, wenn das Haus fast das ganze Vermögen ist. Leben Kinder im Haus, kann das Verfahren zeitweise eingestellt werden. Meist wird das Haus deshalb zusammen mit Zugewinn und Unterhalt geregelt.",
     },
     {
+      question: "Kann ich das Haus verkaufen, wenn mein Ex-Partner nicht zustimmt?",
+      answer:
+        "Freihändig nicht, wenn Sie beide im Grundbuch stehen – für den Verkauf müssen alle Eigentümer unterschreiben. Möglich ist eine Teilungsversteigerung beim Amtsgericht. Sie bringt in der Regel aber weniger ein als ein normaler Verkauf und dauert lange, deshalb lohnt sich fast immer zuerst ein Einigungsversuch.",
+    },
+    {
       question: "Haus verkaufen bei Streit: Wie geht das?",
       answer:
-        "Am günstigsten über eine Einigung, die zuerst die Fakten klärt: ein gemeinsames Wertgutachten, eine Aufstellung der bisher getragenen Kosten und eine Finanzierungsauskunft der Bank. Danach lassen sich Übernahme, gemeinsamer Verkauf oder ein Aufschub verhandeln – mit einer neutralen Person oft schneller als direkt. Die Teilungsversteigerung bleibt das teuerste Mittel.",
+        "Am günstigsten über eine Einigung, die zuerst die Fakten klärt: ein gemeinsames Wertgutachten, eine Aufstellung der bisher getragenen Kosten und eine Finanzierungsauskunft der Bank. Danach lassen sich Übernahme, gemeinsamer Verkauf oder ein Aufschub verhandeln. Gelingt das direkt nicht, hilft oft eine neutrale Person. Die Teilungsversteigerung bleibt das teuerste Mittel.",
     },
     {
       question: "Wie verkauft man das Elternhaus, wenn die Erben an anderen Orten wohnen?",
       answer:
         "Am einfachsten, indem die Erben eine Person vor Ort oder einen Makler beauftragen und dieser Person eine schriftliche Vollmacht erteilen. Beim Notartermin müssen nicht alle anwesend sein, Vollmachten oder nachträgliche Genehmigungen genügen. Wichtig ist, vorher gemeinsam festzulegen, zu welchem Mindestpreis verkauft werden darf.",
-    },
-    {
-      question: "Was kostet eine Teilungsversteigerung?",
-      answer:
-        "Gerichtsgebühren und das Verkehrswertgutachten richten sich nach dem Wert des Hauses und werden vorab aus dem Erlös bezahlt; wer den Antrag stellt, muss einen Vorschuss leisten. Anwaltskosten trägt jede Seite selbst. Der größte Posten ist oft unsichtbar: der Mindererlös gegenüber einem freien Verkauf, den alle anteilig tragen.",
-    },
-    {
-      question: "Kann ich das Haus verkaufen, wenn mein Ex-Partner nicht zustimmt?",
-      answer:
-        "Freihändig nicht, wenn Sie beide im Grundbuch stehen – für den Verkauf müssen alle Eigentümer unterschreiben. Möglich ist eine Teilungsversteigerung beim Amtsgericht. Sie bringt in der Regel aber weniger ein als ein normaler Verkauf und dauert lange, deshalb lohnt sich fast immer zuerst ein Einigungsversuch.",
     },
     {
       question: "Was ist eine Teilungsversteigerung?",
@@ -315,10 +485,11 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Muss ich bei Trennung das Haus verkaufen?", href: "/scheidungsmediation" },
+    { label: "Erbengemeinschaft: Einer blockiert – was jetzt?", href: "/ratgeber/erbengemeinschaft-blockade" },
     { label: "Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
-    { label: "Erbschaft & Familie: Mediation im Überblick", href: "/konflikte/erbschaft" },
     { label: "Scheidungsfolgenvereinbarung (Scheidungsvertrag)", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Geschwister streiten ums Erbe – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },
+    { label: "Konflikt dokumentieren: Streit-Tagebuch führen", href: "/ratgeber/konflikt-dokumentieren" },
     { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },
   ],
 };
