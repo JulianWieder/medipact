@@ -93,7 +93,7 @@ export default function ErbschaftPage() {
         einordnung
         relatedCases={[
           { label: "Ratgeber: Geschwister streiten ums Erbe", href: "/ratgeber/geschwister-streiten-ums-erbe" },
-          { label: "Ratgeber: Erbstreit lösen ohne Gericht", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
+          { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
           { label: "Ratgeber: Pflichtteil per Mediation einfordern", href: "/ratgeber/pflichtteil-einfordern" },
           { label: "Geschwister-Streit ums Haus", href: "/cases/erbstreit-haus-geschwister" },
           { label: "Testament-Konflikt", href: "/cases/streit-ums-testament" },

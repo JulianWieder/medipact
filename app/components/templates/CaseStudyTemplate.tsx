@@ -576,7 +576,9 @@ export function CaseStudyTemplate({
         {relatedCases && relatedCases.length > 0 && (
           <section className="section section-base border-t border-neutral-100">
             <div className="container max-w-5xl">
-              <SectionHeader title="Weitere Fallbeispiele" center />
+              {/* Neutral wie im MarketingPageTemplate: hier stehen auch
+                  Ratgeber-Artikel, nicht nur Fallbeispiele. */}
+              <SectionHeader eyebrow="Weiterlesen" title="Passend zum Thema" center />
               <div className="flex flex-wrap justify-center gap-4">
                 {relatedCases.map((item) => (
                   <Link

@@ -21,20 +21,26 @@
 // Dauer/Kosten): grobe Spannen in "Wie lange dauert …" und "Wer trägt die
 // Kosten …" (Beispiel 100.000 € Streitwert, GKG/RVG 1. Instanz grob
 // gerechnet, Gutachten nicht enthalten) und die regelmäßige Verjährung des
-// Pflichtteils (3 Jahre, §§ 195, 199 BGB). Title/Description NICHT ändern.
+// Pflichtteils (3 Jahre, §§ 195, 199 BGB).
+// 14.12.2026 – Snippet doch neu: Seite Pos 7, 123 Impr, 0 Klicks; Queries
+// "erbstreit ohne gericht", "erbengemeinschaft streit schlichten ohne
+// gericht", "erbengemeinschaft konfliktlösung ohne gericht" auf Pos 7–14.
+// H1, metaTitle und Description greifen die Phrasen jetzt wörtlich auf.
+// Inhalt unverändert. Interne Links aus /konflikte/erbschaft und den drei
+// Erb-Cases mit Anchor "Erbstreit ohne Gericht lösen".
 
 import type { RatgeberArticle } from "./types";
 
 export const article: RatgeberArticle = {
   slug: "erbstreit-loesen-ohne-gericht",
   category: "Familie & Erbe",
-  title: "Erbstreit lösen ohne Gericht",
-  // 21.11.2026: Snippet neu (GSC: Seite 1, 0 Klicks), Inhalt unverändert.
-  metaTitle: "Erbstreit ohne Gericht lösen: 5 Wege für Erbengemeinschaften",
+  title: "Erbstreit ohne Gericht lösen: Streit in der Erbengemeinschaft schlichten",
+  // 14.12.2026: Suchphrasen wörtlich (siehe Kopfkommentar).
+  metaTitle: "Erbstreit ohne Gericht lösen: Erbengemeinschaft schlichten",
   description:
-    "Erbengemeinschaft zerstritten? 5 Wege, den Streit ohne Gericht zu schlichten und die Teilungsversteigerung zu vermeiden. Mediation: 399 € pro Fall.",
+    "Erbstreit ohne Gericht? So schlichten Sie Streit in der Erbengemeinschaft: 5 Wege zur Konfliktlösung ohne Gericht, mit Dauer und Kosten. Mediation: 399 €.",
   eyebrow: "Ratgeber · Familie & Erbe",
-  updated: "2026-12-12",
+  updated: "2026-12-14",
   readingMinutes: 11,
   intro:
     "Ein Erbstreit ist selten ein reiner Streit ums Geld. Es geht um Anerkennung, um alte Rollen zwischen Geschwistern und um die Frage, wer sich damals gekümmert hat. Genau deshalb lassen sich Erbstreitigkeiten vor Gericht oft nur formal beenden – und emotional gar nicht. Dieser Artikel zeigt, wie eine außergerichtliche Einigung abläuft, was sie kostet und wann sie nicht mehr funktioniert.",

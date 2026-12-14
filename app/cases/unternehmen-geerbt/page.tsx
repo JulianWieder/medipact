@@ -23,6 +23,7 @@ export default function Page() {
       relatedCases={[
         { label: "Anna & Klaus", href: "/cases/erbstreit-haus-geschwister" },
         { label: "Marie & Sophie", href: "/cases/streit-ums-testament" },
+        { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
       ]}
       faq={[
         {

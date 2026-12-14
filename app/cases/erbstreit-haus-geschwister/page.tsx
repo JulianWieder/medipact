@@ -23,6 +23,7 @@ export default function Page() {
       relatedCases={[
         { label: "Marie & Sophie", href: "/cases/streit-ums-testament" },
         { label: "Familie Weber", href: "/cases/unternehmen-geerbt" },
+        { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
       ]}
       faq={[
         {
