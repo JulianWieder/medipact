@@ -47,7 +47,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Warum medipact bei Trennung und Scheidung besonders stark ist" },
     {
       type: "paragraph",
-      text: "medipact ist Online-Mediation als geführtes Verfahren - und bei Trennungen spielt es seine größten Stärken aus. Denn das Schwerste an einer Trennungsmediation ist für viele der Anfang: dem Menschen, der einen verletzt hat, an einem Tisch gegenüberzusitzen. Bei medipact müsst ihr das nicht. Ihr arbeitet online, jeder von seinem Ort aus, jeder in seinem Tempo.",
+      text: "medipact ist Online-Mediation als geführtes Verfahren - und bei Trennungen spielt es seine größten Stärken aus. Denn das Schwerste an einer Trennungsmediation ist für viele der Anfang: dem Menschen, der einen verletzt hat, an einem Tisch gegenüberzusitzen. Bei medipact müsst ihr das nicht. Ihr arbeitet online, jeder von seinem Ort aus, jeder in seinem Tempo. Wie eine [Scheidungsmediation](/scheidungsmediation) bei medipact Schritt für Schritt abläuft und was sie kostet, seht ihr in der Übersicht.",
     },
     {
       type: "list",
@@ -111,7 +111,7 @@ export const article: RatgeberArticle = {
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Trennungsjahr: Wie weist man es nach?", href: "/ratgeber/trennungsjahr-nachweisen" },
     { label: "Gericht oder Mediation? Warum Prozesse oft schiefgehen", href: "/ratgeber/gericht-oder-mediation" },
-    { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation online: so funktioniert sie", href: "/scheidungsmediation" },
     { label: "Scheidung mit Mediator: Was kostet das?", href: "/ratgeber/scheidung-mediator-kosten" },
     { label: "Sorgerecht und Umgang ohne Gericht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Was kostet eine Mediation?", href: "/ratgeber/mediation-kosten" },

@@ -83,7 +83,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Der bessere Weg: einvernehmlich einigen - mit Struktur" },
     {
       type: "paragraph",
-      text: "Die gute Nachricht: Fast alles an der Vermögensauseinandersetzung ist verhandelbar. Ihr könnt vom gesetzlichen Zugewinnausgleich abweichen, das Haus statt Geld übertragen, Raten vereinbaren, den Hausrat pragmatisch aufteilen. Das Problem ist selten das Recht - es ist das Gespräch. Genau hier setzt die Online-Mediation von medipact an:",
+      text: "Die gute Nachricht: Fast alles an der Vermögensauseinandersetzung ist verhandelbar. Ihr könnt vom gesetzlichen Zugewinnausgleich abweichen, das Haus statt Geld übertragen, Raten vereinbaren, den Hausrat pragmatisch aufteilen. Das Problem ist selten das Recht - es ist das Gespräch. Genau hier setzt die Online-Mediation von medipact an: Wie das in einer [Scheidungsmediation](/scheidungsmediation) abläuft, seht ihr in der Übersicht.",
     },
     {
       type: "list",
@@ -148,6 +148,6 @@ export const article: RatgeberArticle = {
     { label: "Gericht oder Mediation? Warum Prozesse oft schiefgehen", href: "/ratgeber/gericht-oder-mediation" },
     { label: "Scheidung mit Mediator: Was kostet das?", href: "/ratgeber/scheidung-mediator-kosten" },
     { label: "Was kostet eine Mediation?", href: "/ratgeber/mediation-kosten" },
-    { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation online: so funktioniert sie", href: "/scheidungsmediation" },
   ],
 };

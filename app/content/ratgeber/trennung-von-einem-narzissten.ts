@@ -89,7 +89,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Warum Mediation mit medipact dem Narzissten seine stärksten Waffen nimmt" },
     {
       type: "paragraph",
-      text: "Vielleicht denkst du jetzt: Mediation, mit diesem Menschen? Der berechtigte Einwand zuerst: Eine klassische Präsenz-Mediation, bei der ihr euch am Tisch gegenübersitzt, ist bei einem manipulativen Gegenüber oft genau das falsche Setting - dasselbe Heimspiel wie am Küchentisch, nur mit Publikum. Die Online-Mediation von medipact funktioniert anders. Sie ist schriftlich, asynchron und strukturiert - und entschärft damit systematisch genau die Taktiken, an denen mündliche Gespräche scheitern:",
+      text: "Vielleicht denkst du jetzt: Mediation, mit diesem Menschen? Der berechtigte Einwand zuerst: Eine klassische Präsenz-Mediation, bei der ihr euch am Tisch gegenübersitzt, ist bei einem manipulativen Gegenüber oft genau das falsche Setting - dasselbe Heimspiel wie am Küchentisch, nur mit Publikum. Die Online-Mediation von medipact funktioniert anders. Sie ist schriftlich, asynchron und strukturiert - und entschärft damit systematisch genau die Taktiken, an denen mündliche Gespräche scheitern: Wie eine [Scheidungsmediation](/scheidungsmediation) bei medipact Schritt für Schritt abläuft, kannst du dir vorher genau ansehen.",
     },
     {
       type: "list",
@@ -148,7 +148,7 @@ export const article: RatgeberArticle = {
   related: [
     { label: "Kostenloses Konflikt-Logbuch: Absprachen festhalten", href: "/konflikt-logbuch" },
     { label: "„Ich will mich trennen“ - warum dieser Satz so schwer ist", href: "/ratgeber/ich-will-mich-trennen" },
-    { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation online: so funktioniert sie", href: "/scheidungsmediation" },
     { label: "Gericht oder Mediation? Warum Prozesse oft schiefgehen", href: "/ratgeber/gericht-oder-mediation" },
   ],
 };

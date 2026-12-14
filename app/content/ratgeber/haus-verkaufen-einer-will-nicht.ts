@@ -187,7 +187,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/scheidungsmediation); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung).",
+      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/ratgeber/haus-bei-scheidung); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung), die oft in einer [Scheidungsmediation](/scheidungsmediation) entsteht.",
     },
     { type: "heading", text: "Zwei Eigentümer, einer will nicht verkaufen: Miteigentum allgemein" },
     {
@@ -484,7 +484,8 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Muss ich bei Trennung das Haus verkaufen?", href: "/scheidungsmediation" },
+    { label: "Muss ich bei Trennung das Haus verkaufen?", href: "/ratgeber/haus-bei-scheidung" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
     { label: "Erbengemeinschaft: Einer blockiert – was jetzt?", href: "/ratgeber/erbengemeinschaft-blockade" },
     { label: "Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
     { label: "Scheidungsfolgenvereinbarung (Scheidungsvertrag)", href: "/ratgeber/scheidungsfolgenvereinbarung" },

@@ -97,7 +97,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Genau hier setzt Mediation an" },
     {
       type: "paragraph",
-      text: "Mediation stellt nicht die Frage, wer recht hat. Sie stellt die Frage, wie ihr wieder so miteinander sprechen könnt, dass eine Lösung überhaupt entstehen kann. Ein neutraler Mediator sorgt dafür, dass beide gehört werden - nicht nur der, der lauter ist oder besser formuliert. Aus „du warst nie da“ wird die Frage, wie Betreuung künftig verlässlich geregelt wird. Das klingt unspektakulär und ist der ganze Unterschied.",
+      text: "Mediation stellt nicht die Frage, wer recht hat. Sie stellt die Frage, wie ihr wieder so miteinander sprechen könnt, dass eine Lösung überhaupt entstehen kann. Ein neutraler Mediator sorgt dafür, dass beide gehört werden - nicht nur der, der lauter ist oder besser formuliert. Aus „du warst nie da“ wird die Frage, wie Betreuung künftig verlässlich geregelt wird. Das klingt unspektakulär und ist der ganze Unterschied. Wie das in einer [Scheidungsmediation](/scheidungsmediation) konkret abläuft, seht ihr in der Übersicht.",
     },
     {
       type: "paragraph",
@@ -157,7 +157,7 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation online: so funktioniert sie", href: "/scheidungsmediation" },
     { label: "Ich will mich trennen - was jetzt?", href: "/ratgeber/ich-will-mich-trennen" },
     { label: "Sorgerecht und Umgang ohne Gericht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Trennungsvereinbarung: Inhalt und Ablauf", href: "/ratgeber/trennungsvereinbarung" },

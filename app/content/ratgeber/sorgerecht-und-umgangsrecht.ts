@@ -128,7 +128,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Entscheidend ist der Ton. Ein Umgangsprotokoll ist keine Sammlung von Vorwürfen gegen den anderen Elternteil, sondern dafür da, dass später über Tatsachen gesprochen wird – im Elterngespräch, beim Jugendamt oder in einer Mediation. Ein erkennbar einseitig geführtes Protokoll schadet eher, als es nützt.",
+      text: "Entscheidend ist der Ton. Ein Umgangsprotokoll ist keine Sammlung von Vorwürfen gegen den anderen Elternteil, sondern dafür da, dass später über Tatsachen gesprochen wird – im Elterngespräch, beim Jugendamt oder in einer [Mediation bei Trennung und Scheidung](/scheidungsmediation). Ein erkennbar einseitig geführtes Protokoll schadet eher, als es nützt.",
     },
     {
       type: "cta",
@@ -206,7 +206,7 @@ export const article: RatgeberArticle = {
     { label: "Kostenrechner: Sorge- und Umgangsverfahren", href: "/kostenrechner?art=kindschaft" },
     { label: "Sorgerecht verloren – was tun?", href: "/ratgeber/sorgerecht-verloren-was-tun" },
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
     { label: "Scheidung mit Mediator: Was kostet das?", href: "/ratgeber/scheidung-mediator-kosten" },
     { label: "Ich will mich trennen – was jetzt?", href: "/ratgeber/ich-will-mich-trennen" },
   ],

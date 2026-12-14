@@ -116,7 +116,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Eine gemeinsame Basis statt zwei Recherchen: So hilft medipact" },
     {
       type: "paragraph",
-      text: "medipact ist Online-Mediation als geführtes Verfahren und genau für Paare gebaut, die ihre Trennung gemeinsam regeln wollen. Der Kern ist dabei derselbe Gedanke wie oben: Beide arbeiten von Anfang an in derselben Struktur, mit denselben Informationen und entlang derselben Themenliste.",
+      text: "medipact ist Online-Mediation als geführtes Verfahren und genau für Paare gebaut, die ihre Trennung gemeinsam regeln wollen. Der Kern ist dabei derselbe Gedanke wie oben: Beide arbeiten von Anfang an in derselben Struktur, mit denselben Informationen und entlang derselben Themenliste. Wie eine [Scheidungsmediation](/scheidungsmediation) Schritt für Schritt abläuft, seht ihr in der Übersicht – inklusive des Pakets für die einvernehmliche Scheidung.",
     },
     {
       type: "list",
@@ -167,7 +167,7 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation online: so funktioniert sie", href: "/scheidungsmediation" },
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Scheidungsfolgenvereinbarung: Inhalt und Kosten", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Trennungsvereinbarung: Inhalt und Ablauf", href: "/ratgeber/trennungsvereinbarung" },

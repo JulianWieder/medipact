@@ -116,19 +116,68 @@ export const trennungPageContent = {
     ],
   },
 
-  processTitle: "How medipact helps",
+  // Same structure as trennungPage.de.ts (14.12.2026): real process and
+  // price comparison instead of three generic steps.
+  processTitle: "How divorce mediation works",
   process: [
     {
-      title: "Clarify the situation",
-      text: "Together you work out which topics really need to be settled – factually and emotionally.",
+      title: "Open your case and get an assessment",
+      text: "One side opens the case and briefly describes the situation. It starts with a case analysis built the same way for every case: is mediation an option at all? If you want to meet a mediator in person first, start with the starter package.",
     },
     {
-      title: "Make conversation possible",
-      text: "A clear framework helps you talk to each other again – without escalation.",
+      title: "Invite the other side",
+      text: "Your partner receives an invitation and decides for themselves whether to take part. Mediation is voluntary – the process only starts once both have agreed.",
     },
     {
-      title: "Develop a solution",
-      text: "The result is a fair, workable basis for your agreements.",
+      title: "Separate intake",
+      text: "Each side answers the questions on their own first, in writing and at their own pace. You don't have to sit across from each other. Writing instead of reacting in the moment leads to more considered answers.",
+    },
+    {
+      title: "Put figures and topics on the table",
+      text: "Income, accounts, loans, property, pensions: both disclose what matters for the settlement. This becomes the list of topics you need to discuss – maintenance, childcare, home, assets.",
+    },
+    {
+      title: "Clarify interests, negotiate solutions",
+      text: "First you clarify what really matters to each side, then options are developed and weighed. In writing in the online process; in hybrid and full service also in video sessions with a mediator.",
+    },
+    {
+      title: "Record the agreement – then go to the family court",
+      text: "The result is a written divorce settlement agreement. You have it reviewed by a lawyer and notarised where required. A lawyer then files the divorce petition; the court dissolves the marriage and carries out the pension equalisation – without a dispute over the consequences.",
+    },
+  ],
+
+  comparisonTitle: "What divorce mediation costs",
+  comparisonIntro:
+    "A fixed price per party, no hourly billing – however many topics you settle. Not included are the costs of the divorce itself: court fees and at least one lawyer for the petition. Both depend on the value of the proceedings, essentially three times the monthly net income of both spouses, at least €3,000. What mediation saves is the dispute over the consequences: the second lawyer and the ancillary proceedings in court.",
+  comparisonPlans: [
+    {
+      title: "Uncontested divorce",
+      status: "€99 per party",
+      features: [
+        "For couples who agree on the separation and only need to settle its consequences",
+        "Guided online process, no appointments",
+        "Result: a written agreement as the basis for the divorce petition",
+      ],
+    },
+    {
+      title: "Online process",
+      status: "€399 per party",
+      featured: true,
+      features: [
+        "For separations with open disputes: maintenance, childcare, house, assets",
+        "Does not have to be amicable",
+        "In writing and at your own pace, no waiting list",
+        "Fixed price, regardless of the number of topics",
+      ],
+    },
+    {
+      title: "Hybrid and full service",
+      status: "€499 or €899 per party",
+      features: [
+        "Hybrid: online process plus two sessions with a mediator",
+        "Full service: a dedicated contact and five mediation sessions",
+        "For larger assets, a business or a high level of conflict",
+      ],
     },
   ],
 

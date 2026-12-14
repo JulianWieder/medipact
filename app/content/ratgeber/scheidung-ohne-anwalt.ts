@@ -148,7 +148,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Genau dort setzt medipact an. Der geführte Online-Prozess klärt die strittigen Punkte, bevor sie zu Folgesachen werden – strukturiert, schriftlich und zum Festpreis pro Partei statt nach Gegenstandswert. Was medipact nicht tut und nicht tun kann: die Scheidung selbst durchführen. Dafür braucht es das Familiengericht und mindestens eine anwaltliche Vertretung.",
+      text: "Genau dort setzt medipact an. Der geführte Online-Prozess klärt die strittigen Punkte, bevor sie zu Folgesachen werden – strukturiert, schriftlich und zum Festpreis pro Partei statt nach Gegenstandswert. Was medipact nicht tut und nicht tun kann: die Scheidung selbst durchführen. Dafür braucht es das Familiengericht und mindestens eine anwaltliche Vertretung. Wie das abläuft, beschreibt die Seite zur [Scheidungsmediation](/scheidungsmediation).",
     },
     {
       type: "cta",
@@ -204,6 +204,6 @@ export const article: RatgeberArticle = {
     { label: "Was kostet ein Mediator bei der Scheidung?", href: "/ratgeber/scheidung-mediator-kosten" },
     { label: "Kostenrechner: Gericht oder Einigung?", href: "/kostenrechner" },
     { label: "Scheidung ohne Rosenkrieg", href: "/ratgeber/scheidung-ohne-rosenkrieg" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };

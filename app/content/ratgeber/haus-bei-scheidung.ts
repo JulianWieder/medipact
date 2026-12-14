@@ -161,7 +161,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Bei medipact wird dieser Teil strukturiert online abgearbeitet: Zahlen und Unterlagen zusammentragen, Bewertungsfrage klären, Szenarien durchrechnen, Ergebnis schriftlich festhalten. Die Vereinbarung lassen Sie anschließend anwaltlich prüfen und – wenn Eigentum übertragen wird – notariell beurkunden.",
+      text: "Bei medipact wird dieser Teil strukturiert online abgearbeitet: Zahlen und Unterlagen zusammentragen, Bewertungsfrage klären, Szenarien durchrechnen, Ergebnis schriftlich festhalten. Die Vereinbarung lassen Sie anschließend anwaltlich prüfen und – wenn Eigentum übertragen wird – notariell beurkunden. Das Haus ist dabei ein Thema unter mehreren – was eine [Scheidungsmediation](/scheidungsmediation) insgesamt regelt und kostet, zeigt die Übersicht.",
     },
     {
       type: "cta",
@@ -221,6 +221,6 @@ export const article: RatgeberArticle = {
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Wer muss bei einer Trennung aus der Wohnung?", href: "/ratgeber/wer-muss-aus-der-wohnung" },
     { label: "Vermögen aufteilen bei Scheidung", href: "/ratgeber/vermoegensauseinandersetzung" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };

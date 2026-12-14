@@ -232,7 +232,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Ehrlich bleiben heißt: Mediation ist kein Rechtsmittel. Sie hebt keinen Beschluss auf, sie ersetzt kein Abänderungsverfahren, und sie funktioniert nicht, wenn eine Seite gar nicht reden will. Wer bereits zwei Instanzen hinter sich hat, wird durch ein Gespräch nicht rückwirkend Recht bekommen.",
+      text: "Ehrlich bleiben heißt: Mediation ist kein Rechtsmittel. Sie hebt keinen Beschluss auf, sie ersetzt kein Abänderungsverfahren, und sie funktioniert nicht, wenn eine Seite gar nicht reden will. Wer bereits zwei Instanzen hinter sich hat, wird durch ein Gespräch nicht rückwirkend Recht bekommen. Wie eine Mediation zwischen getrennten Eltern abläuft, beschreibt die Seite zur [Trennungs- und Scheidungsmediation](/scheidungsmediation).",
     },
     {
       type: "paragraph",
@@ -294,7 +294,7 @@ export const article: RatgeberArticle = {
     { label: "Sorgerecht und Umgang: Wer bekommt was?", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Gericht oder Mediation – was ist sinnvoller?", href: "/ratgeber/gericht-oder-mediation" },
     { label: "Konflikt dokumentieren: Worauf es ankommt", href: "/ratgeber/konflikt-dokumentieren" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
     { label: "Ich will mich trennen – was jetzt?", href: "/ratgeber/ich-will-mich-trennen" },
   ],
 };

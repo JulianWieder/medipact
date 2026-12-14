@@ -213,7 +213,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "medipact ersetzt weder den Notar noch das Scheidungsverfahren. Für die Scheidung selbst braucht es nach § 114 FamFG mindestens auf einer Seite anwaltliche Vertretung, und beurkundungspflichtige Regelungen bleiben beurkundungspflichtig. Was medipact abbildet, ist der Schritt davor: die strukturierte Einigung.",
+      text: "medipact ersetzt weder den Notar noch das Scheidungsverfahren. Für die Scheidung selbst braucht es nach § 114 FamFG mindestens auf einer Seite anwaltliche Vertretung, und beurkundungspflichtige Regelungen bleiben beurkundungspflichtig. Was medipact abbildet, ist der Schritt davor: die strukturierte Einigung. Den Ablauf einer [Scheidungsmediation](/scheidungsmediation) bis zur fertigen Vereinbarung beschreibt die Übersichtsseite.",
     },
     {
       type: "list",
@@ -288,6 +288,6 @@ export const article: RatgeberArticle = {
     { label: "Sorgerecht und Umgangsrecht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Was kostet ein Mediator bei der Scheidung?", href: "/ratgeber/scheidung-mediator-kosten" },
     { label: "Kostenrechner: Gericht oder Einigung?", href: "/kostenrechner" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };

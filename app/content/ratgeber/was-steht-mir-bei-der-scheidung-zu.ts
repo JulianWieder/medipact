@@ -124,7 +124,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Eine Mediation ersetzt die Scheidung nicht. Eine Ehe wird in Deutschland nur durch gerichtlichen Beschluss geschieden, und für den Antrag ist mindestens ein Anwalt zwingend vorgeschrieben. Was die Einigung ersetzt, ist der Streit davor – und den zweiten Anwalt.",
+      text: "Eine Mediation ersetzt die Scheidung nicht. Eine Ehe wird in Deutschland nur durch gerichtlichen Beschluss geschieden, und für den Antrag ist mindestens ein Anwalt zwingend vorgeschrieben. Was die Einigung ersetzt, ist der Streit davor – und den zweiten Anwalt. Wie eine [Scheidungsmediation](/scheidungsmediation) abläuft und was sie kostet, zeigt die Übersicht.",
     },
     {
       type: "cta",
@@ -180,6 +180,6 @@ export const article: RatgeberArticle = {
     { label: "Trennungsvereinbarung: was hineingehört", href: "/ratgeber/trennungsvereinbarung" },
     { label: "Scheidungsfolgenvereinbarung: Inhalt und Kosten", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Scheidung mit Mediator: Was kostet das?", href: "/ratgeber/scheidung-mediator-kosten" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };

@@ -152,7 +152,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Bei medipact wird genau dieses Jahr strukturiert genutzt: Die offenen Punkte werden nacheinander abgearbeitet, schriftlich und ohne gemeinsame Termine. Am Ende steht eine Vereinbarung, die Sie anwaltlich prüfen und – wo nötig – notariell beurkunden lassen.",
+      text: "Bei medipact wird genau dieses Jahr strukturiert genutzt: Die offenen Punkte werden nacheinander abgearbeitet, schriftlich und ohne gemeinsame Termine. Am Ende steht eine Vereinbarung, die Sie anwaltlich prüfen und – wo nötig – notariell beurkunden lassen. Wie diese [Scheidungsmediation](/scheidungsmediation) abläuft und was sie kostet, steht in der Übersicht.",
     },
     {
       type: "callout",
@@ -202,6 +202,6 @@ export const article: RatgeberArticle = {
     { label: "Scheidungsfolgenvereinbarung: Inhalt und Kosten", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Wer muss bei einer Trennung aus der Wohnung?", href: "/ratgeber/wer-muss-aus-der-wohnung" },
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };

@@ -31,7 +31,8 @@ export async function generateMetadata({
     description:
       locale === "en"
         ? "Online divorce mediation from €99 per party: settle maintenance, childcare and finances in a structured way – confidential and without a court battle."
-        : "Was eine Scheidungsmediation kostet, wie lange sie dauert und wann sie gegenüber dem Anwaltsweg tatsächlich günstiger ist.",
+        : // 14.12.2026: Preis und Ablauf ins Snippet, Title bleibt.
+          "Scheidungsmediation online ab 99 € pro Partei: Ablauf in sechs Schritten, Kosten, Dauer – und wann sie günstiger ist als der Anwaltsweg.",
     path: "/scheidungsmediation",
     locale,
   });

@@ -69,7 +69,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Wie medipact dir den schwersten Teil leichter macht" },
     {
       type: "paragraph",
-      text: "medipact ist Online-Mediation als geführtes Verfahren - und es setzt genau an der Stelle an, an der Karin und so viele andere feststecken: beim Anfang. Denn das Schwerste an einer Trennung ist selten die Sachfrage, wer das Sofa bekommt. Es ist der erste Satz, der erste Kontakt, das erste Gespräch, in dem aus einem stillen Entschluss eine gemeinsame Realität wird.",
+      text: "medipact ist Online-Mediation als geführtes Verfahren - und es setzt genau an der Stelle an, an der Karin und so viele andere feststecken: beim Anfang. Denn das Schwerste an einer Trennung ist selten die Sachfrage, wer das Sofa bekommt. Es ist der erste Satz, der erste Kontakt, das erste Gespräch, in dem aus einem stillen Entschluss eine gemeinsame Realität wird. Wie eine [Scheidungsmediation](/scheidungsmediation) abläuft, wenn ihr so weit seid, kannst du dir vorher in Ruhe ansehen.",
     },
     {
       type: "list",
@@ -133,7 +133,7 @@ export const article: RatgeberArticle = {
     { label: "Trennung von einem Narzissten", href: "/ratgeber/trennung-von-einem-narzissten" },
     { label: "Wer muss bei einer Trennung aus der Wohnung?", href: "/ratgeber/wer-muss-aus-der-wohnung" },
     { label: "Trennungsjahr: Wie weist man es nach?", href: "/ratgeber/trennungsjahr-nachweisen" },
-    { label: "Mediation bei Trennung und Scheidung mit medipact", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation online: so funktioniert sie", href: "/scheidungsmediation" },
     { label: "Die 5 Phasen der Mediation", href: "/ratgeber/5-phasen-der-mediation" },
     { label: "Scheidung mit Mediator: Was kostet das?", href: "/ratgeber/scheidung-mediator-kosten" },
     { label: "Sorgerecht und Umgang ohne Gericht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },

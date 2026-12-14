@@ -116,7 +116,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Genau dafür ist ein strukturiertes Verfahren gemacht. Bei medipact wird das schriftlich und asynchron abgearbeitet – ohne gemeinsamen Termin, was gerade in dieser Phase oft der entscheidende Punkt ist. Beide Seiten müssen sich nicht gegenübersitzen, um zu einer Regelung zu kommen.",
+      text: "Genau dafür ist ein strukturiertes Verfahren gemacht. Bei medipact wird das schriftlich und asynchron abgearbeitet – ohne gemeinsamen Termin, was gerade in dieser Phase oft der entscheidende Punkt ist. Beide Seiten müssen sich nicht gegenübersitzen, um zu einer Regelung zu kommen. Wie eine [Scheidungsmediation](/scheidungsmediation) dabei abläuft, zeigt die Übersicht.",
     },
     {
       type: "cta",
@@ -160,6 +160,6 @@ export const article: RatgeberArticle = {
     { label: "Trennungsvereinbarung: was hineingehört", href: "/ratgeber/trennungsvereinbarung" },
     { label: "Trennungsjahr: Wie weist man es nach?", href: "/ratgeber/trennungsjahr-nachweisen" },
     { label: "„Ich will mich trennen“ aussprechen", href: "/ratgeber/ich-will-mich-trennen" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };

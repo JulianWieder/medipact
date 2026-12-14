@@ -124,25 +124,84 @@ export const trennungPageContent = {
     links: [
       { label: "Ratgeber: Die 5 Phasen der Mediation", href: "/ratgeber/5-phasen-der-mediation" },
       { label: "Ratgeber: Scheidung mit Mediator – Kosten", href: "/ratgeber/scheidung-mediator-kosten" },
+      { label: "Ratgeber: Einvernehmliche Scheidung", href: "/ratgeber/einvernehmliche-scheidung" },
+      { label: "Ratgeber: Scheidungsfolgenvereinbarung", href: "/ratgeber/scheidungsfolgenvereinbarung" },
       { label: "Ratgeber: Trennungsjahr nachweisen", href: "/ratgeber/trennungsjahr-nachweisen" },
       { label: "Ratgeber: Trennung von einem Narzissten", href: "/ratgeber/trennung-von-einem-narzissten" },
       { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner?art=trennung" },
     ],
   },
 
-  processTitle: "Wie medipact unterstützt",
+  // 14.12.2026 – "Scheidungsmediation" Pos 24, 85 Impr. Die drei
+  // allgemeinen Schritte ("Situation klären", "Gespräch ermöglichen",
+  // "Lösung entwickeln") standen wortgleich auf mehreren Seiten und
+  // beantworteten "Wie läuft eine Scheidungsmediation ab?" nicht. Jetzt der
+  // echte Ablauf bis zum Familiengericht. Starterpaket nur als optionaler
+  // Einstieg, ohne Einigung (siehe Produktverständnis).
+  processTitle: "So läuft eine Scheidungsmediation ab",
   process: [
     {
-      title: "Situation klären",
-      text: "Sie strukturieren gemeinsam, welche Themen wirklich geklärt werden müssen – sachlich und emotional.",
+      title: "Fall anlegen und einschätzen",
+      text: "Eine Seite legt den Fall an und beschreibt kurz die Lage. Am Anfang steht eine Fallanalyse, die für jeden Fall gleich aufgebaut ist: Kommt eine Mediation grundsätzlich in Frage? Wer vorher eine Mediatorin oder einen Mediator persönlich kennenlernen möchte, beginnt mit dem Starterpaket.",
     },
     {
-      title: "Gespräch ermöglichen",
-      text: "Ein klarer Rahmen hilft, wieder miteinander zu sprechen – ohne Eskalation.",
+      title: "Die andere Seite einladen",
+      text: "Ihr Partner oder Ihre Partnerin bekommt eine Einladung und entscheidet selbst, ob er oder sie mitmacht. Mediation ist freiwillig – das Verfahren beginnt erst, wenn beide zugestimmt haben.",
     },
     {
-      title: "Lösung entwickeln",
-      text: "Am Ende steht eine faire, tragfähige Grundlage für Vereinbarungen.",
+      title: "Getrennte Fallaufnahme",
+      text: "Jede Seite beantwortet die Fragen zunächst für sich, schriftlich und im eigenen Tempo. Sie müssen sich dafür nicht gegenübersitzen. Wer aufschreibt, statt im Affekt zu antworten, formuliert überlegter.",
+    },
+    {
+      title: "Zahlen und Themen auf den Tisch",
+      text: "Einkommen, Konten, Kredite, Immobilie, Altersvorsorge: Beide legen offen, was für die Regelung zählt. Daraus entsteht die Liste der Themen, über die Sie sprechen müssen – Unterhalt, Betreuung, Wohnung, Vermögen.",
+    },
+    {
+      title: "Interessen klären, Lösungen verhandeln",
+      text: "Erst wird geklärt, worum es jeder Seite wirklich geht, dann werden Optionen entwickelt und bewertet. Im Online-Verfahren schriftlich, in Hybrid und Vollservice zusätzlich in Video-Sitzungen mit Mediatorin oder Mediator.",
+    },
+    {
+      title: "Vereinbarung festhalten – dann zum Familiengericht",
+      text: "Das Ergebnis ist eine schriftliche Scheidungsfolgenvereinbarung. Sie lassen sie anwaltlich prüfen und, wo nötig, notariell beurkunden. Danach reicht ein Anwalt den Scheidungsantrag ein; das Gericht scheidet die Ehe und führt den Versorgungsausgleich durch – ohne Streit über die Folgen.",
+    },
+  ],
+
+  // Kostenblock für die Suchintention "Scheidungsmediation Kosten". Preise
+  // wie auf /preise und in der FAQ unten – bei Änderungen alle drei Stellen
+  // nachziehen. Gerichts- und Anwaltskosten bewusst nur als Regel
+  // (Verfahrenswert, § 43 FamGKG), keine Beträge.
+  comparisonTitle: "Was eine Scheidungsmediation kostet",
+  comparisonIntro:
+    "Festpreis pro Partei, keine Stundenabrechnung – egal, wie viele Themen Sie klären. Nicht enthalten sind die Kosten der Scheidung selbst: Gerichtskosten und mindestens ein Anwalt für den Antrag. Beides richtet sich nach dem Verfahrenswert, im Kern dem dreifachen monatlichen Nettoeinkommen beider Ehegatten, mindestens 3.000 €. Was die Mediation spart, ist der Streit über die Folgen: den zweiten Anwalt und die Folgesachen vor Gericht.",
+  comparisonPlans: [
+    {
+      title: "Einvernehmliche Scheidung",
+      status: "99 € pro Partei",
+      features: [
+        "Für Paare, die sich über die Trennung einig sind und nur noch die Folgen regeln wollen",
+        "Geführtes Online-Verfahren, ohne Termine",
+        "Ergebnis: schriftliche Vereinbarung als Grundlage für den Scheidungsantrag",
+      ],
+    },
+    {
+      title: "Online-Verfahren",
+      status: "399 € pro Partei",
+      featured: true,
+      features: [
+        "Für Trennungen mit offenen Streitpunkten: Unterhalt, Betreuung, Haus, Vermögen",
+        "Muss nicht einvernehmlich sein",
+        "Schriftlich und im eigenen Tempo, ohne Warteliste",
+        "Festpreis, unabhängig von der Zahl der Themen",
+      ],
+    },
+    {
+      title: "Hybrid und Vollservice",
+      status: "499 € bzw. 899 € pro Partei",
+      features: [
+        "Hybrid: Online-Verfahren plus zwei Sitzungen mit Mediator:in",
+        "Vollservice: feste Ansprechperson und fünf Mediationssitzungen",
+        "Für größeres Vermögen, eine Firma oder ein hohes Konfliktniveau",
+      ],
     },
   ],
 
@@ -173,6 +232,26 @@ export const trennungPageContent = {
       question: "Was kostet eine Mediation bei Trennung und Scheidung?",
       answer:
         "Bei medipact kostet die Trennungsmediation pauschal 99 € pro Partei bei einer einvernehmlichen Scheidung, 399 € pro Partei im reinen Online-Verfahren, 499 € in der Hybrid-Variante mit Video-Terminen und 899 € im Vollservice. Der Preis ist unabhängig davon, wie viele Themen Sie klären – es gibt keine Stundenabrechnung, die mit jeder Eskalation teurer wird. Details im Kostenüberblick.",
+    },
+    {
+      question: "Wie läuft eine Scheidungsmediation ab?",
+      answer:
+        "In sechs Schritten: Fall anlegen, die andere Seite einladen, getrennte Fallaufnahme, Zahlen und Themen offenlegen, Interessen klären und Lösungen verhandeln, Vereinbarung festhalten. Die Scheidungsfolgenvereinbarung wird anwaltlich geprüft und, wo nötig, notariell beurkundet; danach reicht ein Anwalt den Scheidungsantrag beim Familiengericht ein.",
+    },
+    {
+      question: "Wie lange dauert eine Scheidungsmediation?",
+      answer:
+        "Je nach Zahl und Schwierigkeit der Themen meist einige Wochen bis wenige Monate. Im Online-Verfahren gibt es keine Warteliste und keine Terminsuche, beide arbeiten im eigenen Tempo. Das anschließende Scheidungsverfahren ist ohne Streit über die Folgen deutlich kürzer als ein streitiges.",
+    },
+    {
+      question: "Was kostet eine Scheidung mit Mediation insgesamt?",
+      answer:
+        "Drei Posten: die Mediation zum Festpreis (bei medipact ab 99 € pro Partei), die Gerichtskosten und mindestens ein Anwalt für den Scheidungsantrag. Gericht und Anwalt richten sich nach dem Verfahrenswert, im Kern dem dreifachen monatlichen Nettoeinkommen beider Ehegatten. Was entfällt, sind der zweite Anwalt und die Folgesachen vor Gericht. Ihre Zahlen rechnet der Kostenrechner.",
+    },
+    {
+      question: "Wer zahlt die Scheidungsmediation?",
+      answer:
+        "Bei medipact zahlt jede Partei ihren Anteil zum Festpreis. Wie Sie die Kosten untereinander verteilen, etwa wenn eine Seite deutlich mehr verdient, können Sie in der Vereinbarung selbst regeln.",
     },
     {
       question: "Ersetzt die Mediation Anwalt und Gericht?",

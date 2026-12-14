@@ -134,7 +134,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Der medipact-Prozess führt beide Seiten getrennt und schriftlich durch genau die Punkte, die oben stehen – ohne gemeinsamen Termin, im eigenen Tempo und zum Festpreis pro Partei. Am Ende steht eine schriftliche Vereinbarung, die Sie anwaltlich prüfen und, falls Sie über die Trennungszeit hinausgehende Punkte aufnehmen, notariell beurkunden lassen.",
+      text: "Der medipact-Prozess führt beide Seiten getrennt und schriftlich durch genau die Punkte, die oben stehen – ohne gemeinsamen Termin, im eigenen Tempo und zum Festpreis pro Partei. Am Ende steht eine schriftliche Vereinbarung, die Sie anwaltlich prüfen und, falls Sie über die Trennungszeit hinausgehende Punkte aufnehmen, notariell beurkunden lassen. Ablauf und Pakete der [Scheidungsmediation](/scheidungsmediation) finden Sie in der Übersicht.",
     },
     {
       type: "paragraph",
@@ -185,6 +185,6 @@ export const article: RatgeberArticle = {
     { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Sorgerecht und Umgangsrecht regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
     { label: "Ich will mich trennen – die ersten Schritte", href: "/ratgeber/ich-will-mich-trennen" },
-    { label: "Trennung & Scheidung: Mediation im Überblick", href: "/scheidungsmediation" },
+    { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
   ],
 };
