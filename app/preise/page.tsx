@@ -27,7 +27,7 @@ import {
 export const metadata: Metadata = pageMetadata({
   title: "Preise: Mediation ab 49 €, Starterpaket 189 € | medipact",
   description:
-    "Online ab 49 € pro Partei, Scheidung ab 99 €, Starterpaket mit Mediator:in 189 €, Business ab 1.000 €/Monat. Transparent, ohne versteckte Kosten.",
+    "Online ab 49 € pro Partei, Scheidung ab 399 €, Starterpaket mit Mediator:in 189 €, Business ab 1.000 €/Monat. Transparent, ohne versteckte Kosten.",
   path: "/preise",
 });
 
@@ -93,9 +93,9 @@ const offerCatalogSchema = {
       {
         "@type": "Offer",
         name: "Trennung und Scheidung",
-        description: "Scheidungsmediation ab 99 € pro Partei (einvernehmliche Scheidung)",
+        description: "Scheidungsmediation ab 399 € pro Partei",
         priceCurrency: "EUR",
-        price: "99",
+        price: "399",
         url: "https://medipact.de/scheidungsmediation",
       },
       {
@@ -297,21 +297,6 @@ export default function Preise() {
                     Optional zubuchbar: Live-Videositzung mit Mediator:in
                     (+€79), geprüfte Abschlussvereinbarung (+€49),
                     Express-Bearbeitung (+€29).
-                  </p>
-
-                  <div className="flex justify-between items-center mt-4">
-                    <span className="font-medium text-neutral-900">
-                      Einvernehmliche Scheidung
-                    </span>
-                    <span className="text-lg font-bold text-accent-600">
-                      €99
-                    </span>
-                  </div>
-                  <p className="text-xs text-neutral-600 -mt-3">
-                    <Icon name="arrow-right" size={12} color="currentColor" /> Pro Partei – wenn ihr euch über die Trennung einig seid und nur noch die Folgen regeln wollt.{" "}
-                    <NextLink href="/scheidungsmediation" className="underline">
-                      Was zu regeln ist
-                    </NextLink>
                   </p>
 
                   <div className="flex justify-between items-center mt-4">

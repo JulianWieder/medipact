@@ -28,7 +28,7 @@ const nichtListe = [
 
 /**
  * `preis`: optionaler Satz mit dem Einstiegspreis der Seite (z. B. „Bei
- * Trennung und Scheidung ab 99 € pro Partei.“). Ohne ihn bleibt es beim
+ * Trennung und Scheidung ab 399 € pro Partei.“). Ohne ihn bleibt es beim
  * neutralen Text, damit die Zeile auf jeder Konfliktseite stimmt.
  */
 export function EinordnungHinweis({ preis }: { preis?: string } = {}) {

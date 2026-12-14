@@ -74,7 +74,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Bei medipact läuft die Trennungs- und [Scheidungsmediation](/scheidungsmediation) als geführtes Verfahren zum Pauschalpreis: 99 € pro Partei bei einer einvernehmlichen Scheidung, 399 € pro Partei im reinen Online-Verfahren, 499 € pro Partei in der Hybrid-Variante mit Video-Terminen und 899 € pro Partei im Vollservice mit fünf Sitzungen und anwaltlicher Ersteinschätzung. Der Preis ist unabhängig davon, wie viele Themen Sie klären – es gibt keine Stundenabrechnung, die mit jeder Eskalation teurer wird.",
+      text: "Bei medipact läuft die Trennungs- und [Scheidungsmediation](/scheidungsmediation) als geführtes Verfahren zum Pauschalpreis: 399 € pro Partei im reinen Online-Verfahren, 499 € pro Partei in der Hybrid-Variante mit Video-Terminen und 899 € pro Partei im Vollservice mit fünf Sitzungen und anwaltlicher Ersteinschätzung. Der Preis ist unabhängig davon, wie viele Themen Sie klären – es gibt keine Stundenabrechnung, die mit jeder Eskalation teurer wird.",
     },
     {
       type: "callout",

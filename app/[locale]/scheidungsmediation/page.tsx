@@ -30,9 +30,9 @@ export async function generateMetadata({
           "Scheidungsmediation: Ablauf, Kosten, Alternativen",
     description:
       locale === "en"
-        ? "Online divorce mediation from €99 per party: settle maintenance, childcare and finances in a structured way – confidential and without a court battle."
+        ? "Online divorce mediation from €399 per party: settle maintenance, childcare and finances in a structured way – confidential and without a court battle."
         : // 14.12.2026: Preis und Ablauf ins Snippet, Title bleibt.
-          "Scheidungsmediation online ab 99 € pro Partei: Ablauf in sechs Schritten, Kosten, Dauer – und wann sie günstiger ist als der Anwaltsweg.",
+          "Scheidungsmediation online ab 399 € pro Partei: Ablauf in sechs Schritten, Kosten, Dauer – und wann sie günstiger ist als der Anwaltsweg.",
     path: "/scheidungsmediation",
     locale,
   });
@@ -63,10 +63,11 @@ const serviceSchemaDe = {
   offers: {
     "@type": "AggregateOffer",
     priceCurrency: "EUR",
-    // 99 € = Paket "Einvernehmliche Scheidung" (seit 31.10.2026, vorher 299 €)
-    lowPrice: "99",
+    // 14.12.2026: Paket "Einvernehmliche Scheidung" (zuletzt 99 €) gestrichen,
+    // Einstieg ist das Online-Verfahren.
+    lowPrice: "399",
     highPrice: "899",
-    offerCount: 4,
+    offerCount: 3,
     url: "https://medipact.de/preise",
     availability: "https://schema.org/InStock",
   },

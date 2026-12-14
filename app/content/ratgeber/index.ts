@@ -74,17 +74,20 @@ export type { RatgeberArticle, RatgeberBlock, RatgeberFaq } from "./types";
 
 /** Alle Artikel; Reihenfolge bestimmt die Sortierung innerhalb der Kategorien. */
 export const ratgeberArticles: RatgeberArticle[] = [
-  mediationAlsKonfliktloesung,
-  konfliktDokumentieren,
-  mobbingTagebuchFuehren,
-  akuterKonfliktWasTun,
-  schwelenderKonflikt,
-  konfliktarten,
-  fuenfPhasenDerMediation,
+  // 14.12.2026: Kategorie "Mediation" steht auf /ratgeber jetzt vorn. Darin
+  // zuerst die allgemeinen Artikel (was, wie, wer, was kostet es), dann die
+  // Werkzeuge für den eigenen Konflikt.
   wasIstMediation,
+  fuenfPhasenDerMediation,
   wasIstEinMediator,
   mediationKosten,
   gerichtOderMediation,
+  mediationAlsKonfliktloesung,
+  konfliktarten,
+  akuterKonfliktWasTun,
+  schwelenderKonflikt,
+  konfliktDokumentieren,
+  mobbingTagebuchFuehren,
   // Die Suchsprache-Artikel stehen bewusst VORNE in ihrer Kategorie: Sie
   // sind der Einstieg für Betroffene, die den Begriff "Mediation" noch gar
   // nicht kennen. Die Verfahrens-Artikel folgen dahinter.

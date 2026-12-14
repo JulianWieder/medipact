@@ -46,15 +46,10 @@ const TYP_MAPPING: Record<Konfliktart, string> = {
 
 /**
  * Welches Paket aus pricing.py der Rechner je Konfliktart zeigt. Standard
- * ist "online". Bei "trennung" vergleicht der Rechner ausdrücklich
- * "Mediation + einvernehmliche Scheidung" mit dem streitigen Verfahren –
- * dazu gehört das Paket "einvernehmlich" (99 € statt 399 € pro Partei).
- * "kindschaft" bleibt beim Online-Paket: Ein Sorge- oder Umgangsstreit ist
- * keine einvernehmliche Scheidung.
+ * ist "online". Bis 14.12.2026 zeigte "trennung" hier das Paket
+ * "einvernehmlich" (99 €); das ist gestrichen, alle Arten nutzen "online".
  */
-const PAKET: Partial<Record<Konfliktart, string>> = {
-  trennung: "einvernehmlich",
-};
+const PAKET: Partial<Record<Konfliktart, string>> = {};
 
 type MatrixAntwort = {
   types?: Record<

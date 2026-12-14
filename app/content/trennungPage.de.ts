@@ -23,7 +23,7 @@ export const trennungPageContent = {
   titleHighlightInH1: false,
 
   intro:
-    "Trennung und Scheidung bedeuten nicht nur emotionale Belastung, sondern auch konkrete Entscheidungen: Unterhalt, Betreuung, Finanzen. Genau dafür ist Scheidungsmediation da – ein strukturiertes Verfahren, das beide Seiten zu einer tragfähigen Regelung führt, auch wenn die Vorstellungen weit auseinanderliegen. Zum Festpreis ab 99 € pro Partei.",
+    "Trennung und Scheidung bedeuten nicht nur emotionale Belastung, sondern auch konkrete Entscheidungen: Unterhalt, Betreuung, Finanzen. Genau dafür ist Scheidungsmediation da – ein strukturiertes Verfahren, das beide Seiten zu einer tragfähigen Regelung führt, auch wenn die Vorstellungen weit auseinanderliegen. Zum Festpreis ab 399 € pro Partei.",
 
   primaryCta: {
     label: "Konflikt einschätzen",
@@ -166,7 +166,8 @@ export const trennungPageContent = {
     },
   ],
 
-  // Kostenblock für die Suchintention "Scheidungsmediation Kosten". Preise
+  // Kostenblock für die Suchintention "Scheidungsmediation Kosten". Kein
+  // Paket "Einvernehmliche Scheidung" mehr (14.12.2026 gestrichen). Preise
   // wie auf /preise und in der FAQ unten – bei Änderungen alle drei Stellen
   // nachziehen. Gerichts- und Anwaltskosten bewusst nur als Regel
   // (Verfahrenswert, § 43 FamGKG), keine Beträge.
@@ -174,15 +175,6 @@ export const trennungPageContent = {
   comparisonIntro:
     "Festpreis pro Partei, keine Stundenabrechnung – egal, wie viele Themen Sie klären. Nicht enthalten sind die Kosten der Scheidung selbst: Gerichtskosten und mindestens ein Anwalt für den Antrag. Beides richtet sich nach dem Verfahrenswert, im Kern dem dreifachen monatlichen Nettoeinkommen beider Ehegatten, mindestens 3.000 €. Was die Mediation spart, ist der Streit über die Folgen: den zweiten Anwalt und die Folgesachen vor Gericht.",
   comparisonPlans: [
-    {
-      title: "Einvernehmliche Scheidung",
-      status: "99 € pro Partei",
-      features: [
-        "Für Paare, die sich über die Trennung einig sind und nur noch die Folgen regeln wollen",
-        "Geführtes Online-Verfahren, ohne Termine",
-        "Ergebnis: schriftliche Vereinbarung als Grundlage für den Scheidungsantrag",
-      ],
-    },
     {
       title: "Online-Verfahren",
       status: "399 € pro Partei",
@@ -195,12 +187,21 @@ export const trennungPageContent = {
       ],
     },
     {
-      title: "Hybrid und Vollservice",
-      status: "499 € bzw. 899 € pro Partei",
+      title: "Hybrid",
+      status: "499 € pro Partei",
       features: [
-        "Hybrid: Online-Verfahren plus zwei Sitzungen mit Mediator:in",
-        "Vollservice: feste Ansprechperson und fünf Mediationssitzungen",
-        "Für größeres Vermögen, eine Firma oder ein hohes Konfliktniveau",
+        "Online-Verfahren plus zwei Sitzungen mit Mediator:in",
+        "Für Paare, die einzelne Punkte lieber im Gespräch klären",
+        "Ergebnis: schriftliche Vereinbarung als Grundlage für den Scheidungsantrag",
+      ],
+    },
+    {
+      title: "Vollservice",
+      status: "899 € pro Partei",
+      features: [
+        "Feste Ansprechperson von Anfang bis Ende",
+        "Fünf Mediationssitzungen inklusive",
+        "Für größeres Vermögen, eine Firma, Kinder oder ein hohes Konfliktniveau",
       ],
     },
   ],
@@ -224,14 +225,14 @@ export const trennungPageContent = {
   didYouKnowFacts: trennungFacts,
 
   einordnungPreis:
-    "Bei Trennung und Scheidung ab 99 € pro Partei (einvernehmliche Scheidung).",
+    "Bei Trennung und Scheidung ab 399 € pro Partei.",
 
   faqTitle: "Häufige Fragen zur Trennungs- und Scheidungsmediation",
   faqs: [
     {
       question: "Was kostet eine Mediation bei Trennung und Scheidung?",
       answer:
-        "Bei medipact kostet die Trennungsmediation pauschal 99 € pro Partei bei einer einvernehmlichen Scheidung, 399 € pro Partei im reinen Online-Verfahren, 499 € in der Hybrid-Variante mit Video-Terminen und 899 € im Vollservice. Der Preis ist unabhängig davon, wie viele Themen Sie klären – es gibt keine Stundenabrechnung, die mit jeder Eskalation teurer wird. Details im Kostenüberblick.",
+        "Bei medipact kostet die Trennungsmediation pauschal 399 € pro Partei im reinen Online-Verfahren, 499 € in der Hybrid-Variante mit Video-Terminen und 899 € im Vollservice. Der Preis ist unabhängig davon, wie viele Themen Sie klären – es gibt keine Stundenabrechnung, die mit jeder Eskalation teurer wird. Details im Kostenüberblick.",
     },
     {
       question: "Wie läuft eine Scheidungsmediation ab?",
@@ -246,7 +247,7 @@ export const trennungPageContent = {
     {
       question: "Was kostet eine Scheidung mit Mediation insgesamt?",
       answer:
-        "Drei Posten: die Mediation zum Festpreis (bei medipact ab 99 € pro Partei), die Gerichtskosten und mindestens ein Anwalt für den Scheidungsantrag. Gericht und Anwalt richten sich nach dem Verfahrenswert, im Kern dem dreifachen monatlichen Nettoeinkommen beider Ehegatten. Was entfällt, sind der zweite Anwalt und die Folgesachen vor Gericht. Ihre Zahlen rechnet der Kostenrechner.",
+        "Drei Posten: die Mediation zum Festpreis (bei medipact ab 399 € pro Partei), die Gerichtskosten und mindestens ein Anwalt für den Scheidungsantrag. Gericht und Anwalt richten sich nach dem Verfahrenswert, im Kern dem dreifachen monatlichen Nettoeinkommen beider Ehegatten. Was entfällt, sind der zweite Anwalt und die Folgesachen vor Gericht. Ihre Zahlen rechnet der Kostenrechner.",
     },
     {
       question: "Wer zahlt die Scheidungsmediation?",

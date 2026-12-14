@@ -46,7 +46,8 @@ const collectionSchema = {
  * passende Konfliktseite und zwei Fallbeispiele. Die Übersicht soll von der
  * Frage zum eigenen Fall führen — wer liest, wie es bei anderen ausging,
  * startet eher selbst. Reihenfolge hier = Reihenfolge auf der Seite:
- * Lebenslagen zuerst, allgemeines Verfahrenswissen am Ende. Kategorien, die
+ * seit 14.12.2026 das allgemeine Mediationswissen zuerst (Julian), danach
+ * die Lebenslagen. Kategorien, die
  * hier fehlen, werden hinten angehängt und bekommen nur die Artikelliste.
  */
 const kategorieMeta: Record<
@@ -58,6 +59,13 @@ const kategorieMeta: Record<
     faelle: string[];
   }
 > = {
+  Mediation: {
+    id: "mediation",
+    intro:
+      "Was Mediation ist, wie sie abläuft, was sie kostet und wann ein Gericht doch die bessere Wahl ist. Dazu: wie man einen Konflikt festhält, bevor man irgendetwas entscheidet.",
+    konflikt: { label: "So funktioniert medipact", href: "/methode" },
+    faelle: [],
+  },
   "Trennung & Scheidung": {
     id: "trennung-scheidung",
     intro:
@@ -91,13 +99,6 @@ const kategorieMeta: Record<
       "Gesellschafter im Patt, Teams im Grabenkrieg, Projekte vor dem Scherbenhaufen. Hier geht es um Konflikte, bei denen jeder Monat Stillstand Geld und gute Leute kostet.",
     konflikt: { label: "Mediation für Unternehmen", href: "/konflikte/odr" },
     faelle: ["gesellschafter-streit", "b2b-projektstreit"],
-  },
-  Mediation: {
-    id: "mediation",
-    intro:
-      "Was Mediation ist, wie sie abläuft, was sie kostet und wann ein Gericht doch die bessere Wahl ist. Dazu: wie man einen Konflikt festhält, bevor man irgendetwas entscheidet.",
-    konflikt: { label: "So funktioniert medipact", href: "/methode" },
-    faelle: [],
   },
 };
 
@@ -191,8 +192,8 @@ export default function RatgeberUebersichtPage() {
               Ihr Konflikt hat eine Frage. Hier steht die Antwort.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-200">
-              {ratgeberArticles.length} Artikel zu Trennung, Erbe, Nachbarschaft
-              und Unternehmen. Klar, praxisnah, ohne Fachchinesisch, und mit
+              {ratgeberArticles.length} Artikel zu Mediation, Trennung, Erbe,
+              Nachbarschaft und Unternehmen. Klar, praxisnah, ohne Fachchinesisch, und mit
               Fallbeispielen, die zeigen, wie es bei anderen ausgegangen ist.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">

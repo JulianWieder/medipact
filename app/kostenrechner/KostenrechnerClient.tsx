@@ -563,7 +563,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
               <div className="flex justify-between">
                 <span className="text-neutral-700">
                   Mediation
-                  {istTrennung ? ", Paket „Einvernehmliche Scheidung“" : ""}
+                  {istTrennung ? ", Online-Verfahren" : ""}
                   {info.proPartei ? " (2 × " + euroGlatt(info.preis) + ")" : ""}
                 </span>
                 <span className="font-medium">{euro(mediation)}</span>

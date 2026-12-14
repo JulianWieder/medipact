@@ -253,12 +253,13 @@ def t_once_model_only_owner_pays():
 
 
 def t_einvernehmlich_package():
+    # Paket seit 14.12.2026 gestrichen: alte Fälle laufen als "online".
     db = SessionLocal()
     m, (a, b) = _case(db, package="einvernehmlich")
     pay(db, m, a)
     r = pay(db, m, b)
     assert r["is_paid"]
-    assert sorted(i.amount for i in invoices(db, m)) == [99.0, 99.0]
+    assert sorted(i.amount for i in invoices(db, m)) == [399.0, 399.0]
     db.close()
 
 

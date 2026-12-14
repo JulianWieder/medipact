@@ -680,10 +680,11 @@ export const KONFLIKTARTEN: readonly KonfliktartInfo[] = [
   {
     key: "trennung",
     label: "Trennung & Scheidung",
-    // Paket "Einvernehmliche Scheidung" (pricing.py, seit 31.10.2026): Der
-    // Rechner vergleicht genau diesen Weg – Mediation plus einvernehmliche
-    // Scheidung. Live-Wert siehe PAKET in lib/pricing-matrix.ts.
-    preis: 99,
+    // Online-Verfahren. Der Rechner vergleicht Mediation plus anschließende
+    // einvernehmliche Scheidung vor Gericht mit dem streitigen Weg. Das
+    // frühere Paket "Einvernehmliche Scheidung" (99 €) ist seit 14.12.2026
+    // gestrichen.
+    preis: 399,
     proPartei: true,
     gerichtssatz: SAETZE.gerichtEhesache,
     href: "/scheidungsmediation",

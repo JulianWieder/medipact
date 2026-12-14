@@ -151,15 +151,6 @@ export const trennungPageContent = {
     "A fixed price per party, no hourly billing – however many topics you settle. Not included are the costs of the divorce itself: court fees and at least one lawyer for the petition. Both depend on the value of the proceedings, essentially three times the monthly net income of both spouses, at least €3,000. What mediation saves is the dispute over the consequences: the second lawyer and the ancillary proceedings in court.",
   comparisonPlans: [
     {
-      title: "Uncontested divorce",
-      status: "€99 per party",
-      features: [
-        "For couples who agree on the separation and only need to settle its consequences",
-        "Guided online process, no appointments",
-        "Result: a written agreement as the basis for the divorce petition",
-      ],
-    },
-    {
       title: "Online process",
       status: "€399 per party",
       featured: true,
@@ -171,12 +162,21 @@ export const trennungPageContent = {
       ],
     },
     {
-      title: "Hybrid and full service",
-      status: "€499 or €899 per party",
+      title: "Hybrid",
+      status: "€499 per party",
       features: [
-        "Hybrid: online process plus two sessions with a mediator",
-        "Full service: a dedicated contact and five mediation sessions",
-        "For larger assets, a business or a high level of conflict",
+        "Online process plus two sessions with a mediator",
+        "For couples who prefer to settle some points in conversation",
+        "Result: a written agreement as the basis for the divorce petition",
+      ],
+    },
+    {
+      title: "Full service",
+      status: "€899 per party",
+      features: [
+        "A dedicated contact from start to finish",
+        "Five mediation sessions included",
+        "For larger assets, a business, children or a high level of conflict",
       ],
     },
   ],
@@ -204,7 +204,7 @@ export const trennungPageContent = {
     {
       question: "What does mediation for separation and divorce cost?",
       answer:
-        "At medipact, separation mediation costs a flat €99 per party for an uncontested divorce, €399 per party for the purely online process, €499 for the hybrid option with video sessions and €899 for the full service. The price does not depend on how many topics you settle – there is no hourly billing that gets more expensive with every escalation. Details in the price overview.",
+        "At medipact, separation mediation costs a flat €399 per party for the purely online process, €499 for the hybrid option with video sessions and €899 for the full service. The price does not depend on how many topics you settle – there is no hourly billing that gets more expensive with every escalation. Details in the price overview.",
     },
     {
       question: "Does mediation replace lawyers and the court?",

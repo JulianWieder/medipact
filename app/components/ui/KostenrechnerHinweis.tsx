@@ -84,8 +84,8 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
   // Bei Trennung ist die Zahl in der medipact-Spalte erklärungsbedürftig:
   // Der größere Teil davon sind Gericht und Pflichtanwalt, an denen wir
   // nichts ändern. Ohne diese Aufschlüsselung liest sich "3.401 €" wie ein
-  // schwaches Angebot – tatsächlich sind davon nur 198 € unser Preis
-  // (Paket "Einvernehmliche Scheidung", 2 × 99 €).
+  // schwaches Angebot – tatsächlich sind davon nur 798 € unser Preis
+  // (Online-Verfahren, 2 × 399 €).
   // Gespart wird nicht das Gericht, sondern der zweite Anwalt.
   const ersparnis = gericht.gesamt - gesamt;
 
