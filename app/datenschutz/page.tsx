@@ -28,7 +28,7 @@ export default function DatenschutzPage() {
     <main className="app-shell pt-[73px]">
       <div className="mx-auto max-w-3xl px-6 py-20 lg:px-8">
         <h1 className="heading-1 mb-2">Datenschutzerklärung</h1>
-        <p className="mb-12 text-sm text-neutral-500">Stand: Oktober 2026</p>
+        <p className="mb-12 text-sm text-neutral-500">Stand: Dezember 2026</p>
 
         <div className="space-y-10">
 
@@ -81,7 +81,11 @@ export default function DatenschutzPage() {
                 Inhalte, die im Rahmen eines Mediationsfalls eingegeben oder
                 ausgetauscht werden
               </li>
-              <li>Nutzungsdaten (z. B. Zugriffszeiten, IP-Adresse, Browsertyp)</li>
+              <li>
+                technische Zugriffsdaten in den Protokollen unseres Webservers
+                (IP-Adresse, Zeitpunkt, aufgerufene Adresse, Browsertyp – siehe
+                Abschnitt 7)
+              </li>
               <li>
                 Zahlungsdaten, sofern eine kostenpflichtige Leistung gebucht
                 wird
@@ -105,6 +109,13 @@ export default function DatenschutzPage() {
               werden, behandeln wir streng vertraulich. Eine Weitergabe an
               Dritte erfolgt nicht, es sei denn, es besteht eine gesetzliche
               Verpflichtung oder Sie haben ausdrücklich zugestimmt.
+            </p>
+            <p>
+              Technische Dienstleister, die wir als Auftragsverarbeiter
+              einsetzen (Abschnitte 7 bis 7c), sind keine Dritten in diesem
+              Sinn: Sie dürfen die Inhalte nur in unserem Auftrag und nach
+              unseren Weisungen verarbeiten. Welche das sind und welche
+              Inhalte sie erhalten, steht dort.
             </p>
           </Section>
 
@@ -168,12 +179,139 @@ export default function DatenschutzPage() {
             </p>
           </Section>
 
-          <Section title="7. Hosting und Auftragsverarbeitung">
+          {/* TODO vor Veröffentlichung: Hoster + Serverstandort namentlich
+              nennen und die tatsächliche Löschfrist der nginx-Logs (logrotate
+              auf dem VPS) eintragen. */}
+          <Section title="7. Hosting, Server-Protokolle und E-Mail-Versand">
             <p>
-              Wir setzen sorgfältig ausgewählte Dienstleister zum Hosting und
-              Betrieb der Plattform ein. Mit diesen Dienstleistern bestehen,
-              soweit erforderlich, Verträge zur Auftragsverarbeitung gemäß
-              Art. 28 DSGVO.
+              Website und Plattform laufen auf einem gemieteten Server eines
+              Hosting-Anbieters, mit dem ein Vertrag zur Auftragsverarbeitung
+              nach Art. 28 DSGVO besteht. Dort liegen auch Ihr Nutzerkonto,
+              die Inhalte Ihres Falls und hochgeladene Dateien wie eine
+              Video-Botschaft zur Einladung.
+            </p>
+            <p>
+              Bei jedem Aufruf speichert unser Webserver automatisch ein
+              Protokoll: IP-Adresse, Zeitpunkt, aufgerufene Adresse,
+              Statuscode, verweisende Seite und Browserkennung. Wir brauchen
+              diese Daten, um die Seite auszuliefern, Fehler zu finden und
+              Angriffe abzuwehren (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle
+              werden nicht mit anderen Daten zusammengeführt und nach kurzer
+              Zeit automatisch gelöscht.
+            </p>
+            <p>
+              E-Mails der Plattform (etwa Einladungen, Bestätigungen,
+              Erinnerungen) versenden wir über einen eigenen Mailserver; ein
+              externer Versanddienst ist nicht eingebunden.
+            </p>
+          </Section>
+
+          {/* Stand Code 12/2026: backend/app/services/llm.py (Anthropic oder
+              Gemini, umschaltbar per AI_PROVIDER), Transkription über OpenAI
+              in routers/invites.py. Offen, rechtlich prüfen lassen: ob für
+              Inhalte mit besonderen Kategorien (Art. 9 DSGVO) eine
+              ausdrückliche Einwilligung vor der KI-Funktion nötig ist, und
+              ob mit allen drei Anbietern ein AV-Vertrag abgeschlossen ist. */}
+          <Section title="7a. Textfunktionen mit Sprachmodellen">
+            <p>
+              Einige Funktionen der Plattform erstellen oder überarbeiten Texte
+              automatisch mit einem Sprachmodell – zum Beispiel der Vorschlag
+              für Ihren Einladungstext, Fall-Titel, Zusammenfassungen von
+              Ergebnissen, Reflexionsfragen und Auswertungen im Logbuch. Dafür
+              wird der Text, den die jeweilige Funktion bearbeiten soll, an
+              den Anbieter des Modells übermittelt. Das können Inhalte Ihres
+              Konflikts sein. Zahlungsdaten und Zugangsdaten werden dabei nicht
+              übermittelt.
+            </p>
+            <p>Eingesetzt werden, je nach Funktion:</p>
+            <ul className="ml-5 list-disc space-y-1">
+              <li>
+                Anthropic (Anthropic PBC, San Francisco, USA, bzw. Anthropic
+                Ireland Limited, Dublin) für die Textfunktionen,
+              </li>
+              <li>
+                ersatzweise Google Gemini (Google Ireland Limited, Dublin), falls
+                wir den Anbieter umstellen,
+              </li>
+              <li>
+                OpenAI (OpenAI Ireland Ltd., Dublin, bzw. OpenAI, L.L.C., USA)
+                für die Verschriftlichung einer Video- oder Audio-Botschaft zur
+                Einladung.
+              </li>
+            </ul>
+            <p>
+              Die Anbieter verarbeiten die Daten als Auftragsverarbeiter, nutzen
+              sie nach ihren Vertragsbedingungen nicht zum Training ihrer
+              Modelle und löschen sie nach kurzer Zeit. Eine Übermittlung in
+              die USA ist möglich; sie erfolgt auf Grundlage des EU-US Data
+              Privacy Framework bzw. der Standardvertragsklauseln der
+              EU-Kommission. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO,
+              weil Sie die Funktion im Rahmen der Plattform nutzen. Die
+              erzeugten Texte sind Vorschläge; Sie können sie vor dem
+              Verwenden ändern.
+            </p>
+          </Section>
+
+          {/* TODO: Garantie für die Übermittlung an 8x8 (DPF-Zertifizierung
+              oder SCC) prüfen und hier eintragen – oder Jitsi selbst hosten,
+              dann entfällt der Absatz zu meet.jit.si. */}
+          <Section title="7b. Videositzungen">
+            <p>
+              <strong className="text-neutral-800">Jitsi Meet.</strong> Für
+              Videogespräche im Einleitungsbereich binden wir Jitsi Meet über
+              den öffentlichen Dienst meet.jit.si ein, betrieben von 8x8, Inc.
+              (Campbell, USA). Erst wenn Sie das Gespräch starten, lädt Ihr
+              Browser die Software von meet.jit.si; dabei werden Ihre
+              IP-Adresse, der von uns zufällig erzeugte Raumname, Ihr
+              Anzeigename sowie Bild und Ton des Gesprächs über Server von 8x8
+              übertragen. Eine Übermittlung in die USA ist dabei möglich. Die
+              Gespräche werden von uns nicht aufgezeichnet.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Google Meet.</strong> Für
+              Termine erzeugen wir Besprechungslinks über ein zentrales
+              Google-Workspace-Konto von medipact (Google Ireland Limited,
+              Dublin). Dabei werden Termin, Titel und die Teilnehmenden an
+              Google übermittelt. Wenn Sie über den Link teilnehmen,
+              verarbeitet Google zusätzlich Ihre Verbindungs-, Bild- und
+              Tondaten. Nehmen Sie eine Video- oder Audio-Botschaft zur
+              Einladung über Google Meet auf, wird die Aufnahme samt
+              automatischem Transkript in Google Drive gespeichert und der
+              eingeladenen Person gezeigt.
+            </p>
+            <p>
+              Rechtsgrundlage ist jeweils Art. 6 Abs. 1 lit. b DSGVO
+              (Durchführung der Mediation). Für Google gelten das EU-US Data
+              Privacy Framework und die Standardvertragsklauseln (siehe
+              Abschnitt 10).
+            </p>
+          </Section>
+
+          <Section title="7c. Zahlungen über PayPal">
+            <p>
+              Kostenpflichtige Leistungen bezahlen Sie über PayPal (PayPal
+              (Europe) S.à r.l. et Cie, S.C.A., 22–24 Boulevard Royal, L-2449
+              Luxemburg). Erst auf der Bezahlseite lädt Ihr Browser die
+              Bezahlknöpfe von paypal.com; dabei erhält PayPal Ihre IP-Adresse
+              und Gerätedaten. Wir übermitteln Betrag, Währung und eine
+              Bestellnummer; Ihre Zahlungsdaten geben Sie direkt bei PayPal ein
+              und sehen wir nicht. Von PayPal erhalten wir die Bestätigung der
+              Zahlung und eine Transaktionsnummer.
+            </p>
+            <p>
+              Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, für die
+              Aufbewahrung der Buchungsbelege Art. 6 Abs. 1 lit. c DSGVO.
+              PayPal ist für die eigene Verarbeitung selbst verantwortlich;
+              Details unter{" "}
+              <a
+                href="https://www.paypal.com/de/legalhub/privacy-full"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent-700 hover:underline"
+              >
+                paypal.com/de/legalhub/privacy-full
+              </a>
+              .
             </p>
           </Section>
 
@@ -254,9 +392,11 @@ export default function DatenschutzPage() {
               Seiten unserer Website aufgerufen werden. Gespeichert werden
               dabei nur die aufgerufene Seite (ohne Parameter), der Zeitpunkt,
               die zuvor besuchte Seite bzw. die Domain der verweisenden
-              Website und ob es sich um ein Mobilgerät handelt. Wir speichern
-              keine IP-Adresse und keine Kennung, setzen keine Cookies und
-              lesen nichts von Ihrem Gerät aus. Ein Bezug zu Ihrer Person ist
+              Website und ob es sich um ein Mobilgerät handelt. Letzteres
+              leiten wir aus der Browserkennung ab, die Ihr Browser ohnehin
+              mitschickt; die Kennung selbst wird nicht gespeichert. Wir
+              speichern keine IP-Adresse und keine Kennung, setzen keine
+              Cookies und greifen nicht auf Ihr Gerät zu. Ein Bezug zu Ihrer Person ist
               damit nicht möglich. Die Daten werden nicht weitergegeben und
               nach gut einem Jahr gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1
               lit. f DSGVO (berechtigtes Interesse daran, unser Angebot
