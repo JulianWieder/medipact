@@ -112,7 +112,7 @@ export default function DatenschutzPage() {
             </p>
             <p>
               Technische Dienstleister, die wir als Auftragsverarbeiter
-              einsetzen (Abschnitte 7 bis 7c), sind keine Dritten in diesem
+              einsetzen (Abschnitte 7 bis 7d), sind keine Dritten in diesem
               Sinn: Sie dürfen die Inhalte nur in unserem Auftrag und nach
               unseren Weisungen verarbeiten. Welche das sind und welche
               Inhalte sie erhalten, steht dort.
@@ -206,9 +206,13 @@ export default function DatenschutzPage() {
             </p>
           </Section>
 
-          {/* Stand Code 12/2026: backend/app/services/llm.py (Anthropic oder
-              Gemini, umschaltbar per AI_PROVIDER), Transkription über OpenAI
-              in routers/invites.py. Offen, rechtlich prüfen lassen: ob für
+          {/* Stand Code 12/2026, maßgeblich ist das Live-Backend (kerno, Repo
+              mandexis): backend/app/services/llm.py (Anthropic oder Gemini,
+              umschaltbar per AI_PROVIDER), Platzhalter in services/pseudonym.py
+              (Live-Sitzung, Fallaufnahme, Entwürfe – nicht bei Einladung und
+              Reflexion), Transkription über OpenAI in routers/invites.py.
+              Entwurf dazu: mandexis docs/rechtstexte-entwurf.md, Abschnitt 2.
+              Offen, rechtlich prüfen lassen: ob für
               Inhalte mit besonderen Kategorien (Art. 9 DSGVO) eine
               ausdrückliche Einwilligung vor der KI-Funktion nötig ist, und
               ob mit allen drei Anbietern ein AV-Vertrag abgeschlossen ist. */}
@@ -217,11 +221,19 @@ export default function DatenschutzPage() {
               Einige Funktionen der Plattform erstellen oder überarbeiten Texte
               automatisch mit einem Sprachmodell – zum Beispiel der Vorschlag
               für Ihren Einladungstext, Fall-Titel, Zusammenfassungen von
-              Ergebnissen, Reflexionsfragen und Auswertungen im Logbuch. Dafür
-              wird der Text, den die jeweilige Funktion bearbeiten soll, an
-              den Anbieter des Modells übermittelt. Das können Inhalte Ihres
-              Konflikts sein. Zahlungsdaten und Zugangsdaten werden dabei nicht
-              übermittelt.
+              Ergebnissen, Reflexionsfragen, Auswertungen im Logbuch, die
+              Fallaufnahme im Gespräch und die Moderation der Live-Sitzung
+              durch einen KI-Mediator. Dafür wird der Text, den die jeweilige
+              Funktion bearbeiten soll, an den Anbieter des Modells
+              übermittelt. Das können Inhalte Ihres Konflikts sein.
+              Zahlungsdaten und Zugangsdaten werden dabei nicht übermittelt.
+            </p>
+            <p>
+              Bei der Live-Sitzung, der Fallaufnahme und bei Entwürfen ersetzen
+              wir die Namen der Beteiligten vor der Übermittlung durch
+              Platzhalter (etwa „Partei A“). Bei kurzen Formulierungshilfen
+              wie dem Einladungstext geschieht das nicht; dort geht der Text so
+              an den Anbieter, wie Sie ihn eingeben.
             </p>
             <p>Eingesetzt werden, je nach Funktion:</p>
             <ul className="ml-5 list-disc space-y-1">
@@ -274,10 +286,14 @@ export default function DatenschutzPage() {
               Dublin). Dabei werden Termin, Titel und die Teilnehmenden an
               Google übermittelt. Wenn Sie über den Link teilnehmen,
               verarbeitet Google zusätzlich Ihre Verbindungs-, Bild- und
-              Tondaten. Nehmen Sie eine Video- oder Audio-Botschaft zur
-              Einladung über Google Meet auf, wird die Aufnahme samt
-              automatischem Transkript in Google Drive gespeichert und der
-              eingeladenen Person gezeigt.
+              Tondaten.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Video-Botschaft zur Einladung.</strong>{" "}
+              Eine Video- oder Audio-Botschaft nehmen Sie in Ihrem Browser auf;
+              sie wird auf unserem Server gespeichert, der eingeladenen Person
+              gezeigt und für eine Textfassung an OpenAI übermittelt
+              (Abschnitt 7a).
             </p>
             <p>
               Rechtsgrundlage ist jeweils Art. 6 Abs. 1 lit. b DSGVO
@@ -312,6 +328,27 @@ export default function DatenschutzPage() {
                 paypal.com/de/legalhub/privacy-full
               </a>
               .
+            </p>
+            <p>
+              <strong className="text-neutral-800">Bestell-Zustimmung.</strong> Vor
+              jeder Zahlung speichern wir, dass und wann Sie den AGB, der
+              Widerrufsbelehrung und dem Beginn vor Ablauf der Widerrufsfrist
+              zugestimmt haben, als Nachweis (Art. 6 Abs. 1 lit. c und f DSGVO).
+            </p>
+          </Section>
+
+          <Section title="7d. Anmeldung mit Google">
+            <p>
+              Sie können sich mit Ihrem Google-Konto anmelden, wenn Sie bei uns
+              bereits einen Zugang haben. Auf der Anmeldeseite lädt Ihr Browser
+              dafür den Anmeldeknopf von Google; dabei erhält Google Ihre
+              IP-Adresse und Gerätedaten. Melden Sie sich so an, erhalten wir von
+              Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
+              Irland, Ihre E-Mail-Adresse, die Bestätigung, dass sie
+              verifiziert ist, und eine Kennung Ihres Google-Kontos. Ein neues
+              Konto legen wir dadurch nicht an. Rechtsgrundlage ist Art. 6
+              Abs. 1 lit. b DSGVO; zur Übermittlung in die USA siehe
+              Abschnitt 10.
             </p>
           </Section>
 
