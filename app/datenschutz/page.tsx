@@ -340,9 +340,11 @@ export default function DatenschutzPage() {
           <Section title="7d. Anmeldung mit Google">
             <p>
               Sie können sich mit Ihrem Google-Konto anmelden, wenn Sie bei uns
-              bereits einen Zugang haben. Auf der Anmeldeseite lädt Ihr Browser
-              dafür den Anmeldeknopf von Google; dabei erhält Google Ihre
-              IP-Adresse und Gerätedaten. Melden Sie sich so an, erhalten wir von
+              bereits einen Zugang haben. Beim Öffnen der Anmeldeseite wird
+              nichts von Google geladen. Erst wenn Sie auf „Mit Google
+              anmelden“ klicken, lädt Ihr Browser den Anmeldedienst von Google;
+              dabei erhält Google Ihre IP-Adresse und Gerätedaten. Melden Sie
+              sich anschließend an, erhalten wir von
               Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
               Irland, Ihre E-Mail-Adresse, die Bestätigung, dass sie
               verifiziert ist, und eine Kennung Ihres Google-Kontos. Ein neues
