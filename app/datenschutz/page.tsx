@@ -8,13 +8,16 @@ export const metadata: Metadata = {
 
 function Section({
   title,
+  id,
   children,
 }: {
   title: string;
+  /** Anker, z. B. "logbuch" für medipact.de/datenschutz#logbuch. */
+  id?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section>
+    <section id={id} className={id ? "scroll-mt-28" : undefined}>
       <h2 className="mb-3 text-sm font-bold uppercase tracking-widest text-neutral-400">
         {title}
       </h2>
@@ -502,6 +505,101 @@ export default function DatenschutzPage() {
               sofern dies aufgrund geänderter Rechtslage oder
               Weiterentwicklung der Plattform erforderlich wird. Die jeweils
               aktuelle Fassung finden Sie stets unter medipact.de/datenschutz.
+            </p>
+          </Section>
+
+          {/* Stand Code 12/2026, Repo projekte/konflikt-logbuch (backend/app):
+              eigene DB logbuch-db, KI in ai.py (pricing.AI_ENABLED = False),
+              Apple/Google in social.py, WhatsApp-Import in whatsapp.py,
+              Kontolöschung in routers/account.py, Hinweis in routers/hint.py.
+              Offen, rechtlich prüfen lassen: Art. 9 DSGVO für Stimmung/Gefühle
+              (ausdrückliche Einwilligung im Produkt?), und Kontolöschung löscht
+              derzeit auch Zahlungen – Aufbewahrung nach § 147 AO klären.
+              Vor dem Einschalten der KI (AI_ENABLED): Einwilligung gibt es nur
+              in der App (mobile/src/aiConsent.ts), im Web fehlt sie noch. */}
+          <Section title="14. Konflikt-Logbuch (logbuch.medipact.de und App)" id="logbuch">
+            <p>
+              Das Konflikt-Logbuch ist ein eigenständiges Angebot von medipact
+              unter logbuch.medipact.de und als App „medipact Logbuch“.
+              Verantwortlich ist derselbe Verantwortliche wie für diese Website
+              (Abschnitt 1). Das Logbuch läuft auf unserem Server mit eigener
+              Datenbank, getrennt von der Mediationsplattform; Daten werden
+              zwischen beiden nicht automatisch ausgetauscht.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Konto.</strong> Wir speichern
+              Ihre E-Mail-Adresse, Ihr Passwort (nur als Hash) und für die
+              Bestätigung Ihrer Adresse einen kurzzeitig gültigen Code. Melden
+              Sie sich mit Apple oder Google an, erhalten wir vom jeweiligen
+              Anbieter (Apple Distribution International Ltd., Cork, Irland,
+              bzw. Google Ireland Limited, Dublin) Ihre Anbieter-Kennung, Ihre
+              E-Mail-Adresse und die Bestätigung, dass sie verifiziert ist. Bei
+              Apple speichern wir zusätzlich ein Token, mit dem wir die
+              Verknüpfung beim Löschen Ihres Kontos bei Apple widerrufen. Im
+              Browser endet die Sitzung nach 30 Minuten ohne Aktivität, in der
+              App bleiben Sie bis zu 30 Tage angemeldet.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Einträge und Anhänge.</strong>{" "}
+              Gespeichert wird, was Sie selbst eintragen: Titel, Text, Datum,
+              Bereich, Schlagworte, im privaten Logbuch auch Stimmung, Gefühle
+              und Journal-Einträge, sowie Fotos, Dateien und Sprachnachrichten
+              (je bis 25 MB). Sprachnachrichten legen wir zusätzlich in einem
+              abspielbaren Format ab; das Original bleibt unverändert. Stimmung
+              und Gefühle können Angaben zu Ihrer Gesundheit sein; wir
+              verarbeiten sie nur, weil und soweit Sie sie selbst eintragen
+              (Art. 9 Abs. 2 lit. a DSGVO).
+            </p>
+            <p>
+              <strong className="text-neutral-800">WhatsApp-Chatverlauf.</strong>{" "}
+              Sie können einen exportierten WhatsApp-Chat importieren. Wir
+              übernehmen nur den Text (keine Bilder oder Sprachnachrichten aus
+              dem Export) und ordnen ihn nach Tagen. Ein solcher Chat enthält
+              auch Namen und Nachrichten Ihrer Gesprächspartner. Wir speichern
+              sie ausschließlich in Ihrem Logbuch, nutzen sie nicht für eigene
+              Zwecke und geben sie nicht weiter. Rechtsgrundlage ist unser und
+              Ihr berechtigtes Interesse an der Dokumentation des Konflikts
+              (Art. 6 Abs. 1 lit. f DSGVO). Bitte importieren Sie nur
+              Unterhaltungen, die Sie für die Dokumentation brauchen.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Was wir nicht tun.</strong>{" "}
+              Das Logbuch enthält keine Reichweitenmessung, keine Werbe- oder
+              Analysedienste und setzt keine Cookies außer dem für die Anmeldung
+              nötigen. Erinnerungen der App plant Ihr Gerät selbst; dafür wird
+              nichts an uns oder einen Push-Dienst übertragen. Den gelegentlichen
+              Hinweis auf eine Mediation berechnen wir nur aus Anzahl und
+              Zeitpunkt Ihrer Einträge, nicht aus deren Inhalt. Der Export für
+              die Weitergabe enthält nie sensible Einträge, Journal, Stimmung,
+              Gefühle oder KI-Hinweise.
+            </p>
+            <p>
+              <strong className="text-neutral-800">KI-Hinweise (derzeit nicht aktiv).</strong>{" "}
+              Das Logbuch kann zu einem Eintrag eine kurze Einordnung durch ein
+              Sprachmodell erstellen. Diese Funktion ist derzeit abgeschaltet.
+              Wird sie eingeschaltet, gilt: Vor der ersten Nutzung holen wir Ihre
+              Einwilligung ein (Art. 6 Abs. 1 lit. a, Art. 9 Abs. 2 lit. a
+              DSGVO). Übermittelt werden an Anthropic (siehe Abschnitt 7a) der
+              jeweilige Eintrag, Ihre Kurzbeschreibung des Konflikts und als
+              Zusammenhang bis zu zehn frühere Einträge, jeweils gekürzt; als
+              sensibel markierte Einträge und das Journal gehen grundsätzlich
+              nicht an die KI. Wir passen diesen Abschnitt an, bevor die
+              Funktion startet.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Premium und E-Mails.</strong>{" "}
+              Die einmalige Premium-Freischaltung bezahlen Sie über PayPal
+              (Abschnitt 7c). E-Mails (Bestätigung, Passwort) versenden wir über
+              unseren eigenen Mailserver.
+            </p>
+            <p>
+              <strong className="text-neutral-800">Rechtsgrundlage und Löschung.</strong>{" "}
+              Soweit nicht anders angegeben, verarbeiten wir Ihre Daten, um das
+              Logbuch bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Einzelne
+              Einträge und Anhänge können Sie jederzeit löschen. Löschen Sie Ihr
+              Konto, entfernen wir Logbuch, Einträge, Anhänge samt Dateien und
+              Analysen und widerrufen eine Apple-Anmeldung. Ihre Rechte aus
+              Abschnitt 9 gelten auch hier.
             </p>
           </Section>
 
