@@ -33,7 +33,7 @@ export default function AgbPage() {
     <main className="app-shell pt-[73px]">
       <div className="mx-auto max-w-3xl px-6 py-20 lg:px-8">
         <h1 className="heading-1 mb-2">Allgemeine Geschäftsbedingungen</h1>
-        <p className="mb-2 text-sm text-neutral-500">Stand: Juni 2025</p>
+        <p className="mb-2 text-sm text-neutral-500">Stand: Dezember 2026</p>
         <p className="mb-12 text-sm text-neutral-500">
           medipact · Julian Wieder · Ernst-Ludwig-Allee 14 · 63303 Dreieich
         </p>
@@ -106,6 +106,42 @@ export default function AgbPage() {
               Änderungen des Leistungsumfangs oder der Preise werden dem Nutzer
               rechtzeitig mitgeteilt. Für laufende Fälle gelten die zum
               Buchungszeitpunkt gültigen Konditionen.
+            </p>
+          </Section>
+
+          {/* 17.12.2026: Vermittlungsgebühr. Technik: mandexis
+              backend/app/services/vermittlungsgebuehr.py (FRIST_TAGE = 21).
+              Frist und Auslöser hier und dort gemeinsam ändern. Vor
+              Veröffentlichung rechtlich prüfen lassen (Widerruf, 4a.5). */}
+          <Section num="4a" title="Vermittlung einer Fachperson und Vermittlungsgebühr">
+            <p>
+              <strong>4a.1</strong> Über die Plattform können Sie eine Anfrage stellen, damit wir Ihnen eine
+              passende Mediatorin oder einen passenden Mediator vermitteln. Ist dafür eine Vermittlungsgebühr
+              vorgesehen, zeigen wir ihren Betrag vor dem Absenden der Anfrage an. Der angezeigte Betrag ist der
+              Endpreis.
+            </p>
+            <p>
+              <strong>4a.2</strong> Die Vermittlungsgebühr umfasst die Prüfung Ihrer Anfrage, die Suche nach
+              einer passenden Fachperson und den Vorschlag. Die Mediation oder Beratung selbst ist nicht
+              enthalten; darüber schließen Sie gegebenenfalls einen eigenen Vertrag mit der Fachperson.
+            </p>
+            <p>
+              <strong>4a.3</strong> Beim Absenden der Anfrage wird der Betrag über PayPal nur reserviert, nicht
+              abgebucht. Eingezogen wird er erst, wenn wir Ihnen einen Vorschlag machen – das heißt, sobald wir
+              Ihnen eine oder mehrere Fachpersonen vorschlagen, eine Fachperson ein Angebot auf Ihre Anfrage
+              abgibt oder Ihnen eine Fachperson zugeordnet wird. Nach dem Einzug erhalten Sie eine Rechnung.
+            </p>
+            <p>
+              <strong>4a.4</strong> Können wir Ihnen innerhalb von 21 Tagen nach dem Absenden keinen Vorschlag
+              machen, geben wir die Reservierung frei; es wird nichts abgebucht, und wir informieren Sie per
+              E-Mail. Dasselbe gilt, wenn Sie Ihre Anfrage vor dem ersten Vorschlag beenden.
+            </p>
+            <p>
+              <strong>4a.5</strong> Mit dem Vorschlag ist die Vermittlungsleistung erbracht. Die Gebühr bleibt
+              auch dann geschuldet, wenn Sie sich gegen die vorgeschlagene Fachperson entscheiden oder kein
+              Vertrag mit ihr zustande kommt. Ihr Widerrufsrecht (Abschnitt 5) erlischt, wenn die Leistung
+              vollständig erbracht ist und Sie vor der Bestellung ausdrücklich zugestimmt haben, dass wir vor
+              Ablauf der Widerrufsfrist beginnen.
             </p>
           </Section>
 
