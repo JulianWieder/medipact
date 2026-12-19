@@ -42,6 +42,8 @@ import { article as ichWillMichTrennen } from "./ich-will-mich-trennen";
 import { article as trennungVonEinemNarzissten } from "./trennung-von-einem-narzissten";
 import { article as onlineDisputeResolution } from "./online-dispute-resolution";
 import { article as wirtschaftsmediation } from "./wirtschaftsmediation";
+// 19.12.2026 – Fallgeschichte Auftrag/Anzahlung (Verein vs. Schneiderin).
+import { article as auftragSchiefgelaufenAnzahlung } from "./auftrag-schiefgelaufen-anzahlung";
 import { article as kuendigungOhneGericht } from "./kuendigung-ohne-gericht";
 import { article as erbstreitLoesenOhneGericht } from "./erbstreit-loesen-ohne-gericht";
 import { article as pflichtteilEinfordern } from "./pflichtteil-einfordern";
@@ -114,6 +116,7 @@ export const ratgeberArticles: RatgeberArticle[] = [
   wegStreitMediation,
   onlineDisputeResolution,
   wirtschaftsmediation,
+  auftragSchiefgelaufenAnzahlung,
   kuendigungOhneGericht,
 ];
 
