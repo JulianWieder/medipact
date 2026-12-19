@@ -124,7 +124,7 @@ export const trennungPageContent = {
     links: [
       { label: "Ratgeber: Die 5 Phasen der Mediation", href: "/ratgeber/5-phasen-der-mediation" },
       { label: "Ratgeber: Scheidung mit Mediator – Kosten", href: "/ratgeber/scheidung-mediator-kosten" },
-      { label: "Ratgeber: Einvernehmliche Scheidung", href: "/ratgeber/einvernehmliche-scheidung" },
+      { label: "Ratgeber: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
       { label: "Ratgeber: Scheidungsfolgenvereinbarung", href: "/ratgeber/scheidungsfolgenvereinbarung" },
       { label: "Ratgeber: Trennungsjahr nachweisen", href: "/ratgeber/trennungsjahr-nachweisen" },
       { label: "Ratgeber: Trennung von einem Narzissten", href: "/ratgeber/trennung-von-einem-narzissten" },

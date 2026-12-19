@@ -41,6 +41,12 @@
 // "2 Eigentümer, einer will nicht verkaufen" in H1 und metaTitle. Mediation
 // erst am Ende als Ausweg, nicht als Einstieg.
 //
+// 19.12.2026 – GSC 18.09.–17.12.: 2.566 Impr, Pos 40, 3 Klicks (Stand
+// 14.12. ist darin erst drei Tage enthalten). Inhalt deckt alle Queries
+// ab, deshalb nur: Links auf 301-Ziele (erbengemeinschaft-blockade,
+// haus-bei-scheidung) durch Live-Seiten ersetzt, "Hausanteil" in die
+// Haushälfte-H2, Direktantwort unter "Zuschlag verhindern".
+//
 // Rechtliches (§ 180 ZVG Einstellung, 5/10- und 7/10-Grenze, § 1365 BGB,
 // § 745/§ 1361b BGB Nutzungsentschädigung, GrESt-Befreiungen, § 23 EStG)
 // bewusst allgemein und mit "in der Regel" formuliert. Vor Veröffentlichung
@@ -57,7 +63,7 @@ export const article: RatgeberArticle = {
   description:
     "2 Eigentümer, einer will nicht verkaufen? Auszahlung, Haushälfte, Teilungsversteigerung: Ablauf, Kosten, Fristen und wie man den Zuschlag verhindert.",
   eyebrow: "Ratgeber · Trennung & Erbe",
-  updated: "2026-12-14",
+  updated: "2026-12-19",
   published: "2026-10-16",
   readingMinutes: 20,
   intro:
@@ -170,7 +176,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wie man mit einem Miterben umgeht, der jede Entscheidung blockiert, beschreibt [Erbengemeinschaft: Einer blockiert](/ratgeber/erbengemeinschaft-blockade). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht).",
+      text: "Was hinter der Blockade unter Geschwistern meist steckt, beschreibt [Geschwister streiten ums Erbe](/ratgeber/geschwister-streiten-ums-erbe). Welche außergerichtlichen Wege es für den ganzen Nachlass gibt, steht im Ratgeber [Erbstreit ohne Gericht lösen](/ratgeber/erbstreit-loesen-ohne-gericht).",
     },
     { type: "heading", text: "Scheidung und Trennung: Haus verkaufen, wenn einer nicht will" },
     {
@@ -187,7 +193,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Welche Möglichkeiten es grundsätzlich gibt, zeigt [Muss ich bei Trennung das Haus verkaufen?](/ratgeber/haus-bei-scheidung); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung), die oft in einer [Scheidungsmediation](/scheidungsmediation) entsteht.",
+      text: "Weil das Haus mit Zugewinn und Unterhalt zusammenhängt, lässt es sich nach einer Trennung selten isoliert lösen. Was jedem dabei zusteht, zeigt [Was steht mir bei der Scheidung zu?](/ratgeber/was-steht-mir-bei-der-scheidung-zu); verbindlich geregelt wird es meist in der [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung), die oft in einer [Scheidungsmediation](/scheidungsmediation) entsteht.",
     },
     { type: "heading", text: "Zwei Eigentümer, einer will nicht verkaufen: Miteigentum allgemein" },
     {
@@ -202,7 +208,7 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Für die Praxis heißt das: Bei zwei Eigentümern, von denen einer nicht verkaufen will, stehen dieselben Wege offen wie oben – Auszahlung, gemeinsamer Verkauf, Aufschub mit Regeln, Verkauf des eigenen Anteils oder Teilungsversteigerung.",
     },
-    { type: "heading", text: "Haushälfte verkaufen: Geht das ohne Zustimmung?", id: "haushaelfte" },
+    { type: "heading", text: "Haushälfte oder Hausanteil verkaufen: Geht das ohne Zustimmung?", id: "haushaelfte" },
     {
       type: "paragraph",
       text: "Ja. Den eigenen Miteigentumsanteil – etwa eine Haushälfte – darf jeder Miteigentümer ohne Zustimmung der anderen verkaufen; nötig ist nur ein notarieller Kaufvertrag. Ein Vorkaufsrecht der übrigen Miteigentümer besteht bei der Bruchteilsgemeinschaft nur, wenn es vereinbart und im Grundbuch eingetragen ist. Anders bei Erben: Wer seinen Erbteil verkauft, muss den Miterben den Vorkauf ermöglichen.",
@@ -490,9 +496,9 @@ export const article: RatgeberArticle = {
     },
   ],
   related: [
-    { label: "Muss ich bei Trennung das Haus verkaufen?", href: "/ratgeber/haus-bei-scheidung" },
     { label: "Scheidungsmediation: Ablauf und Kosten", href: "/scheidungsmediation" },
-    { label: "Erbengemeinschaft: Einer blockiert – was jetzt?", href: "/ratgeber/erbengemeinschaft-blockade" },
+    { label: "Erbstreit: Mediation für Erbengemeinschaften", href: "/konflikte/erbschaft" },
+    { label: "Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
     { label: "Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
     { label: "Scheidungsfolgenvereinbarung (Scheidungsvertrag)", href: "/ratgeber/scheidungsfolgenvereinbarung" },
     { label: "Geschwister streiten ums Erbe – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },

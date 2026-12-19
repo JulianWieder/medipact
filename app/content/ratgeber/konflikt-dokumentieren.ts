@@ -119,7 +119,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Hilfreich ist, wenn eine zweite Person einzelne Vorfälle bestätigen kann – etwa Ihr Partner oder ein anderer Nachbar, der ebenfalls betroffen ist. Notieren Sie das direkt im Eintrag. Wie Sie danach weiter vorgehen, vom ersten Gespräch bis zur Hausverwaltung, lesen Sie in [Nachbar zu laut – was tun?](/ratgeber/nachbar-laerm-was-tun).",
+      text: "Hilfreich ist, wenn eine zweite Person einzelne Vorfälle bestätigen kann – etwa Ihr Partner oder ein anderer Nachbar, der ebenfalls betroffen ist. Notieren Sie das direkt im Eintrag. Wie eine Klärung mit dem Nachbarn danach ablaufen kann, zeigt [Nachbarschaftsstreit lösen mit Mediation](/konflikte/nachbarschaft).",
     },
     {
       type: "paragraph",
@@ -173,7 +173,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Trennung und Scheidung: Absprachen zu Kindern, Übergaben, Umgangstermine, Zahlungen und Auszugsdaten. Das Trennungsdatum selbst kann später wichtig werden – wie Sie es festhalten, steht in [Trennungsjahr nachweisen](/ratgeber/trennungsjahr-nachweisen). Ziehen Sie die Kinder nie als Zeugen heran und befragen Sie sie nicht nach dem anderen Elternteil. Mehr zu Absprachen rund um die Kinder: [Sorgerecht und Umgangsrecht](/ratgeber/sorgerecht-und-umgangsrecht).",
-        "Erbschaft: Wer hat welche Nachlassgegenstände, wer hat was bezahlt (Grundsteuer, Reparaturen, Versicherungen), welche Vorschläge lagen wann auf dem Tisch und wie wurde darauf reagiert? Gerade in Erbengemeinschaften zeigt erst die Chronologie, wo eine Blockade wirklich sitzt – siehe [Erbengemeinschaft blockiert](/ratgeber/erbengemeinschaft-blockade).",
+        "Erbschaft: Wer hat welche Nachlassgegenstände, wer hat was bezahlt (Grundsteuer, Reparaturen, Versicherungen), welche Vorschläge lagen wann auf dem Tisch und wie wurde darauf reagiert? Gerade in Erbengemeinschaften zeigt erst die Chronologie, wo eine Blockade wirklich sitzt – siehe [Geschwister streiten ums Erbe](/ratgeber/geschwister-streiten-ums-erbe).",
         "Nachbarschaft: Lärmprotokoll, Fotos vom Zustand an der Grundstücksgrenze, Schreiben an Vermieter oder Hausverwaltung. Notieren Sie auch, was Sie selbst angeboten haben – wie schnell Zugeständnisse ins Leere laufen können, zeigt der [Streit um den Kamin](/ratgeber/kamin-nachbar-rauch).",
         "Arbeitsplatz und Geschäft: Mails, Arbeitsanweisungen, Gesprächsnotizen, Lieferungen, Zahlungen und Fristen. Prüfen Sie, ob Sie dienstliche Unterlagen privat speichern dürfen. Bei Konflikten mit Vorgesetzten oder Kolleg:innen hilft die ausführliche Anleitung [Mobbing-Tagebuch führen](/ratgeber/mobbing-tagebuch-fuehren).",
       ],
@@ -185,7 +185,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Die Trennung schützt beides: Die Dokumentation bleibt glaubwürdig, das Journal bleibt ehrlich. Und oft steht im Journal das, was in einer Mediation am Ende wirklich weiterhilft – worum es Ihnen eigentlich geht. Mehr dazu in [Konflikt-Journal: Warum Aufschreiben hilft](/ratgeber/konflikt-journal).",
+      text: "Die Trennung schützt beides: Die Dokumentation bleibt glaubwürdig, das Journal bleibt ehrlich. Und oft steht im Journal das, was in einer Mediation am Ende wirklich weiterhilft – worum es Ihnen eigentlich geht. Beides, Chronologie und privates Journal, führen Sie getrennt im kostenlosen [Konflikt-Logbuch](/konflikt-logbuch).",
     },
     { type: "heading", text: "Die häufigsten Fehler beim Dokumentieren" },
     {
@@ -290,9 +290,8 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Zum kostenlosen Konflikt-Logbuch", href: "/konflikt-logbuch" },
-    { label: "Konflikt-Journal: Warum Aufschreiben hilft", href: "/ratgeber/konflikt-journal" },
     { label: "Mobbing-Tagebuch führen (mit Vorlage)", href: "/ratgeber/mobbing-tagebuch-fuehren" },
-    { label: "Nachbar zu laut – was tun?", href: "/ratgeber/nachbar-laerm-was-tun" },
+    { label: "Nachbarschaftsstreit: Mediation im Überblick", href: "/konflikte/nachbarschaft" },
     { label: "Schwelender Konflikt: beobachten statt abwarten", href: "/ratgeber/schwelender-konflikt" },
     { label: "Gericht oder Mediation – was passt wann?", href: "/ratgeber/gericht-oder-mediation" },
     { label: "Was ist Mediation? Einfach erklärt", href: "/ratgeber/was-ist-mediation" },

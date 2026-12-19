@@ -32,6 +32,12 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Das gilt nicht erst vor Gericht. Auch Betriebsrat, Personalabteilung, Beschwerdestelle oder Ihre Ärztin können nur mit dem arbeiten, was Sie konkret schildern. „Die mobben mich seit Monaten“ ist schwer greifbar. „Am 12. März hat mich mein Teamleiter vor sechs Kollegen als unfähig bezeichnet – zum dritten Mal in vier Wochen“ ist es nicht.",
     },
+    {
+      // 19.12.2026: Logbuch-Verweis auch oben, nicht erst am Ende (Logbuch-
+      // Cluster: /konflikt-logbuch Pos 4,7, CTR 11 %).
+      type: "callout",
+      text: "Tipp: Sie können Ihr Mobbing-Tagebuch auch direkt im kostenlosen [Konflikt-Logbuch](/konflikt-logbuch) führen – privat, automatisch chronologisch sortiert, mit E-Mails, Nachrichten und Notizen an einem Ort.",
+    },
     { type: "heading", text: "Was in ein Mobbing-Tagebuch gehört" },
     {
       type: "list",

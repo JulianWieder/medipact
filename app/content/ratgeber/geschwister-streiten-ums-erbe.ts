@@ -43,7 +43,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Die Pflege: Eines der Kinder hat sich jahrelang gekümmert und erwartet dafür einen Ausgleich. Die anderen sehen jemanden, der ohnehin schon näher dran war.",
-        "Das Haus: Einer will es behalten, einer will Geld. Beide haben recht – und ohne Einigung geht keines von beidem.",
+        "Das Haus: Einer will es behalten, einer will Geld. Beide haben recht – und ohne Einigung geht keines von beidem. Welche Wege es gibt, zeigt [Erbengemeinschaft: Haus verkaufen, wenn einer nicht will](/ratgeber/haus-verkaufen-einer-will-nicht).",
         "Die Vorempfänge: Wer damals das Studium finanziert bekam oder Geld für den Hausbau, soll sich das anrechnen lassen. Zahlen dazu gibt es fast nie.",
         "Das Testament: Eine ungleiche Verteilung wird als Urteil über den eigenen Wert gelesen, nicht als Verfügung über Vermögen.",
         "Die Auskunft: Einer hatte Zugang zu Konten und Unterlagen, die anderen nicht. Daraus entsteht Misstrauen, das sich kaum wieder auflöst.",
