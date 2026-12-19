@@ -23,15 +23,25 @@ export const article: RatgeberArticle = {
   // Suchintentionen (Bedeutung, Anzeichen/Beispiele, was tun); der
   // Beispiel-Abschnitt ist dafür neu dazugekommen.
   // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
-  metaTitle: "Schwelender Konflikt: 7 Warnsignale und was hilft",
+  // 19.12.2026: GSC 18.09.–17.12.: Pos 4,9 / 652 Impr / 1,2 % CTR – schlechter als
+  // mit Definitions-Snippet (1,6–1,75 %). "7 Warnsignale" und "drei Schritte,
+  // nachweislich" hielt der Artikel nicht ein (er nennt 5 Signale, keine 3
+  // Schritte). Zurück zur Suchintention "bedeutung" (Top-Query 171 Impr), dazu
+  // ein Definitionsabsatz (~45 Wörter) als erster Block für das Featured Snippet.
+  metaTitle: "Schwelender Konflikt: Bedeutung, Anzeichen & was tun",
   description:
-    "Woran Sie einen schwelenden Konflikt erkennen, bevor er eskaliert – und welche drei Schritte ihn nachweislich entschärfen.",
+    "Was bedeutet schwelender Konflikt? Definition, Beispiele aus Familie, Job und Nachbarschaft, 5 Warnsignale – und wie Sie gegensteuern, bevor es eskaliert.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-08",
+  updated: "2026-12-19",
   readingMinutes: 8,
   intro:
     "Ein schwelender Konflikt ist ein Streit, der noch nicht offen ausgebrochen ist, aber unter der Oberfläche weiterwirkt. Die meisten Konflikte beginnen nicht mit einem Knall, sondern mit einem Knirschen: eine Bemerkung, die hängen bleibt, eine E-Mail im falschen Ton, ein Nachbar, der plötzlich nicht mehr grüßt. Monatelang ist unklar, ob sich das auswächst oder hochschaukelt. Genau in dieser Schwebephase machen viele den gleichen Fehler – sie tun nichts, bis es zu spät ist. Die Alternative heißt: strukturiert beobachten. So behalten Sie den Überblick, ohne den Konflikt größer zu machen, als er ist.",
   blocks: [
+    { type: "heading", text: "Was ist ein schwelender Konflikt? Bedeutung", id: "bedeutung" },
+    {
+      type: "paragraph",
+      text: "Ein schwelender Konflikt ist ein ungelöster Streit, der nicht offen ausgetragen wird, aber unter der Oberfläche weiterwirkt. Typisch sind ein kühler Ton, Spitzen, vermiedener Kontakt und wiederkehrende kleine Vorfälle. Schwelende Konflikte können monatelang andauern und jederzeit eskalieren – oder sich auflösen, wenn sie früh angesprochen werden.",
+    },
     { type: "heading", text: "Warum „einfach abwarten“ meistens schiefgeht" },
     {
       type: "paragraph",

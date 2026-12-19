@@ -19,9 +19,11 @@ export const article: RatgeberArticle = {
   category: "Familie & Erbe",
   title: "Geschwister streiten ums Erbe – was tun?",
   // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
-  metaTitle: "Geschwister streiten ums Erbe: so kommen Sie weiter",
+  // 19.12.2026: Pos 9,7 (GSC 18.09.–17.12.). Description begann ohne Keyword;
+  // jetzt Suchphrase vorn, die "fünf Muster" des Artikels konkret benannt.
+  metaTitle: "Geschwister streiten ums Erbe: 5 Muster und der Ausweg",
   description:
-    "Wenn Geschwister sich nicht einigen: typische Eskalationsmuster, was sie auslöst und wie Sie aus der Blockade herauskommen.",
+    "Geschwister streiten ums Erbe? Erkennen Sie die 5 typischen Muster (Pflege, Haus, Testament) und lösen Sie die Blockade ohne Gericht.",
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-07-31",
   published: "2026-07-31",

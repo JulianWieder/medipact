@@ -245,8 +245,14 @@ export const article: RatgeberArticle = {
     },
     {
       type: "heading",
-      text: "Teilungsversteigerung verhindern oder den Zuschlag stoppen",
+      // 19.12.2026: Query "zuschlag verhindern" Pos 7,1 / 62 Impr / 0 Klicks –
+      // Phrase jetzt vorn in der H2, direkte Antwort als erster Absatz.
+      text: "Zuschlag bei der Teilungsversteigerung verhindern oder das Verfahren stoppen",
       id: "zuschlag-verhindern",
+    },
+    {
+      type: "paragraph",
+      text: "Den Zuschlag verhindern Sie am sichersten mit einer Einigung: Der Antragsteller kann seinen Antrag bis zum Zuschlag zurücknehmen oder die Einstellung bewilligen. Daneben gibt es die einstweilige Einstellung auf Antrag (Frist: zwei Wochen), den Schutz gemeinsamer Kinder und im ersten Termin die Versagung bei zu niedrigem Gebot.",
     },
     {
       type: "paragraph",

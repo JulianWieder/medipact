@@ -34,9 +34,13 @@ export const article: RatgeberArticle = {
   // nicht der medipact-Preis – sie veraltet nicht mit pricing.py. Bei Änderung
   // dort hier mitziehen.
   // 14.11.2026: Title + Description aus dem SEO-Audit (GSC 14.08.–11.11.2026) wortgleich uebernommen.
-  metaTitle: "Mediator bei Scheidung: Kosten im Überblick 2026",
+  // 19.12.2026: GSC 18.09.–17.12.: Pos 5,2 / 156 Impr / 2,6 % CTR. Konkrete
+  // Spanne zurück in Title und Description ("2026" veraltet in zwei Wochen).
+  // 150–250 €/Std. = Marktspanne wie oben; "ab 399 € je Partei" = pricing.py
+  // (trennung online) – bei Preisänderung hier mitziehen, wie im Fließtext.
+  metaTitle: "Scheidung mit Mediator: Kosten 150–250 €/Std. oder Festpreis",
   description:
-    "Stundensätze, Gesamtkosten und wer was zahlt – mit Vergleich zum Anwaltsverfahren und wann Beratungshilfe greift.",
+    "Scheidung mit Mediator: meist 150–250 € pro Stunde, geteilt durch beide. Vergleich zu Anwalt & Gericht – oder Festpreis ab 399 € je Partei.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-11-29",
   readingMinutes: 10,
