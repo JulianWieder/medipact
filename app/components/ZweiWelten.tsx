@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { Reveal } from "@/app/components/ui/motion";
 
 // Zwei-Welten-Split (Palantir-Stil Government/Commercial):
 // Privat vs. Unternehmen als zwei klar getrennte Pfade früh auf der Seite.
@@ -17,8 +18,8 @@ function WeltCard({ welt, dark }: { welt: Welt; dark?: boolean }) {
       href={welt.ctaHref}
       className={
         dark
-          ? "group flex flex-col justify-between rounded-3xl border border-neutral-800 bg-neutral-950 p-8 transition hover:border-accent-500/50 sm:p-10"
-          : "group flex flex-col justify-between rounded-3xl border border-neutral-200 bg-white p-8 shadow-sm transition hover:border-accent-300 hover:shadow-lg sm:p-10"
+          ? "group flex h-full flex-col justify-between rounded-3xl border border-neutral-800 bg-neutral-950 p-8 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-accent-900/20 motion-reduce:hover:translate-y-0 hover:border-accent-500/50 sm:p-10"
+          : "group flex h-full flex-col justify-between rounded-3xl border border-neutral-200 bg-white p-8 shadow-sm transition duration-300 hover:-translate-y-1 motion-reduce:hover:translate-y-0 hover:border-accent-300 hover:shadow-lg sm:p-10"
       }
     >
       <div>
@@ -73,8 +74,12 @@ export default async function ZweiWelten() {
           <p className="mt-4 text-lg leading-8 text-neutral-700">{t("intro")}</p>
         </div>
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          <WeltCard welt={privat} />
-          <WeltCard welt={business} dark />
+          <Reveal>
+            <WeltCard welt={privat} />
+          </Reveal>
+          <Reveal delay={0.05}>
+            <WeltCard welt={business} dark />
+          </Reveal>
         </div>
       </div>
     </section>

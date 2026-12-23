@@ -58,8 +58,16 @@ instead of hand-rolling the same markup per call-site:
   by `ThemenTabs`; use it wherever feature/trust lists render as cards.
 - **`NumberedSteps.tsx`** — numbered step row (01/02/03, accent circle,
   connector line on desktop). `tone="dark"` for `section-strong`. Used in the
-  homepage process section (steps come from `home.processSteps` in
+  homepage "Einstieg" section (steps come from `home.einstieg.steps` in
   `messages/*.json`); reuse for "So funktioniert es" sections elsewhere.
+
+- **`StepExplorer.tsx`** — klickbare Variante von `NumberedSteps`
+  (Schrittleiste mit Fortschrittslinie, darunter der gewählte Schritt).
+  Genutzt im Ablauf der Startseite. Alle Texte bleiben im HTML (SEO), kein
+  automatisches Weiterschalten.
+- **`.btn` / `.btn-primary` / `.btn-secondary` / `.btn-ghost`**
+  (`globals.css`, `@layer components`) — Klassen-Gegenstück zu `Button.tsx`;
+  Optik an beiden Stellen gleich halten.
 
 - **`SectionNav.tsx`** — sticky Unternavigation für lange Seiten (Anker-
   Chips unter dem Header, aktiver Abschnitt markiert, auf dem Handy

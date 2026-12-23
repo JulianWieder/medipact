@@ -1,5 +1,6 @@
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { Button } from "@/app/components/ui/Button";
+import { Reveal } from "@/app/components/ui/motion";
 import type { StarterpaketInhalt } from "@/app/content/starterpaket";
 import { STARTERPAKET_URL } from "@/lib/mediatorVermittlung";
 
@@ -86,8 +87,9 @@ export function StarterpaketSection({
 
         <div className="mt-10 grid gap-4 md:grid-cols-3">
           {inhalt.zweck.map((z, i) => (
-            <div
+            <Reveal
               key={z.title}
+              delay={i * 0.05}
               className="rounded-3xl border border-accent-200 bg-white p-7 shadow-sm"
             >
               <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-700">
@@ -99,7 +101,7 @@ export function StarterpaketSection({
               <p className="mt-3 text-base leading-7 text-neutral-700">
                 {z.text}
               </p>
-            </div>
+            </Reveal>
           ))}
         </div>
 

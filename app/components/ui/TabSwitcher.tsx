@@ -1,7 +1,7 @@
 "use client";
 
-import type { ReactNode } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { useId, type KeyboardEvent, type ReactNode } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
 /**
  * Standard pattern: tab switcher with crossfade content (ai.gov-style
@@ -18,6 +18,30 @@ import { AnimatePresence, motion } from "framer-motion";
  */
 export type Tab = { key: string; label: string };
 
+/**
+ * Pfeiltasten, Pos1 und Ende für eine `role="tablist"`: wählt den Tab und
+ * setzt den Fokus darauf. Der aktive Tab braucht tabIndex 0, die übrigen -1.
+ */
+export function handleTabKeys(
+  event: KeyboardEvent<HTMLElement>,
+  activeIndex: number,
+  count: number,
+  onChange: (index: number) => void,
+) {
+  const next = {
+    ArrowRight: (activeIndex + 1) % count,
+    ArrowLeft: (activeIndex - 1 + count) % count,
+    Home: 0,
+    End: count - 1,
+  }[event.key];
+  if (next === undefined) return;
+  event.preventDefault();
+  onChange(next);
+  event.currentTarget
+    .querySelectorAll<HTMLElement>('[role="tab"]')
+    [next]?.focus();
+}
+
 export function TabSwitcher({
   tabs,
   activeIndex,
@@ -29,10 +53,13 @@ export function TabSwitcher({
   onChange: (index: number) => void;
   ariaLabel: string;
 }) {
+  const markerId = useId();
+  const reduce = useReducedMotion();
   return (
     <div
       role="tablist"
       aria-label={ariaLabel}
+      onKeyDown={(e) => handleTabKeys(e, activeIndex, tabs.length, onChange)}
       className="mb-10 flex flex-wrap gap-2 sm:gap-3"
     >
       {tabs.map((t, i) => {
@@ -40,16 +67,31 @@ export function TabSwitcher({
         return (
           <button
             key={t.key}
+            type="button"
             role="tab"
+            tabIndex={isActive ? 0 : -1}
             aria-selected={isActive}
             onClick={() => onChange(i)}
-            className={`rounded-xl border px-5 py-3 text-sm font-semibold uppercase tracking-wide transition ${
+            className={`relative rounded-xl border px-5 py-3 text-sm font-semibold uppercase tracking-wide transition ${
               isActive
-                ? "border-accent-500 bg-accent-50 text-accent-700"
-                : "border-neutral-200 bg-white text-neutral-400 hover:border-neutral-300 hover:text-neutral-700"
+                ? "border-transparent text-accent-700"
+                : "border-neutral-200 bg-white text-neutral-600 hover:border-accent-300 hover:text-accent-700"
             }`}
           >
-            {t.label}
+            {/* Markierung gleitet vom alten zum neuen Tab (layoutId). */}
+            {isActive && (
+              <motion.span
+                layoutId={markerId}
+                aria-hidden="true"
+                className="absolute -inset-px rounded-xl border border-accent-500 bg-accent-50"
+                transition={
+                  reduce
+                    ? { duration: 0 }
+                    : { type: "spring", stiffness: 420, damping: 36 }
+                }
+              />
+            )}
+            <span className="relative">{t.label}</span>
           </button>
         );
       })}

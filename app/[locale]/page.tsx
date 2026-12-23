@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/app/components/JsonLd";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { NumberedSteps, type NumberedStep } from "@/app/components/ui/NumberedSteps";
+import { StepExplorer } from "@/app/components/ui/StepExplorer";
 import { HeroScrollPin } from "@/app/components/HeroScrollPin";
 import { ThemenTabs } from "@/app/components/ThemenTabs";
 import { EmpfehlungenGrid } from "@/app/components/EmpfehlungenGrid";
@@ -422,7 +423,13 @@ export default async function MedipactLanding({
                 {t("processText")}
               </p>
             </div>
-            <NumberedSteps steps={processSteps} className="mt-12" />
+            <StepExplorer
+              steps={processSteps}
+              ariaLabel={t("processTitle")}
+              prevLabel={t("processPrev")}
+              nextLabel={t("processNext")}
+              className="mt-12"
+            />
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center sm:gap-x-10">
               <ArrowLink href="/methode" className="text-base">
                 {t("processLink")}

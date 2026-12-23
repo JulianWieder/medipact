@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ReactNode } from "react";
 
 export function FadeIn({
@@ -35,7 +35,10 @@ export function FadeIn({
 // nach dem dritten Mal als Verzögerung wahrgenommen, nicht als Politur.
 //
 // Zusätzlich zu FadeIn: `prefers-reduced-motion` schaltet die Bewegung ab
-// (Inhalt erscheint sofort, ohne Versatz), und `viewport.margin` löst
+// (Inhalt erscheint sofort, ohne Versatz). Das macht die Regel
+// `[data-reveal]` in globals.css, nicht useReducedMotion: Der Server kennt
+// die Einstellung nicht, sein opacity:0 bliebe nach der Hydration stehen
+// und der Inhalt unsichtbar. Und `viewport.margin` löst
 // leicht vor dem Sichtbarwerden aus, damit beim Scrollen nichts
 // "nachklappt".
 export function Reveal({
@@ -47,12 +50,9 @@ export function Reveal({
   delay?: number;
   className?: string;
 }) {
-  const reduce = useReducedMotion();
-
-  if (reduce) return <div className={className}>{children}</div>;
-
   return (
     <motion.div
+      data-reveal=""
       className={className}
       initial={{ opacity: 0, y: 8 }}
       whileInView={{ opacity: 1, y: 0 }}

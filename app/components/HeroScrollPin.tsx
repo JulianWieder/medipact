@@ -12,12 +12,19 @@ import {
 } from "@/app/components/ui/ScrollPinSection";
 import { HeroBackdrop } from "@/app/components/ui/HeroBackdrop";
 import { HeroTagline } from "@/app/components/ui/HeroTagline";
+import { LocaleLink } from "@/app/components/ui/LocaleLink";
 import { TiltLastWord } from "@/app/components/ui/TiltWord";
 
 export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
   const ref = useRef<HTMLDivElement>(null);
   const scrollYProgress = useScrollPin(ref);
   const t = useTranslations("home.hero");
+  // Die vier Konfliktarten samt Zielseiten kommen aus home.kampagnen, damit
+  // Bezeichnungen und Links nur an einer Stelle stehen.
+  const konflikte = useTranslations("home.kampagnen").raw("cards") as {
+    tag: string;
+    href: string;
+  }[];
   const badges = [
     { label: t("badgeVertraulich") },
     { label: t("badgeBezahlbar") },
@@ -45,6 +52,10 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
         imageAlt={t("imageAlt")}
         scale={imageScale}
       />
+
+      {/* Zusätzliche Abdunklung nur hier: der Text liegt auf der Startseite
+          über einem Gesicht (Desktop) bzw. über hellem Fenster (Handy). */}
+      <div className="pointer-events-none absolute inset-0 z-10 bg-neutral-950/45 lg:bg-transparent lg:bg-gradient-to-r lg:from-neutral-950/75 lg:via-neutral-950/45 lg:via-40% lg:to-transparent lg:to-65%" />
 
       {/* Laufschrift wie auf allen Unterseiten (ImagePinHero rendert sie dort
           zentral). Hier haendisch, weil dieser Hero eigene Scroll-Transforms
@@ -76,18 +87,16 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
           <div className="max-w-2xl lg:col-span-8">
             <motion.div style={pinned ? { opacity: textOpacity, y: textY } : undefined}>
               {/* Puristischer Micro-Badge - Akzentfarbe leicht verstärkt für Lesbarkeit */}
-              <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-accent-400">
-                <span className="text-neutral-500">//</span> {t("badge")}
+              <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-accent-300">
+                <span className="text-neutral-400">//</span> {t("badge")}
               </div>
 
               {/* Klare Typografie */}
               <h1 className="mt-4 text-4xl font-black leading-[1.1] tracking-tight text-white sm:text-6xl">
                 {t("titleLine1")}{" "}
-                <span className="bg-gradient-to-r from-accent-200 via-accent-300 to-accent-400 bg-clip-text text-transparent">
-                  <TiltLastWord className="bg-gradient-to-r from-accent-200 via-accent-300 to-accent-400 bg-clip-text text-transparent">
-                    {t("titleLine2")}
-                  </TiltLastWord>
-                </span>
+                <TiltLastWord className="bg-gradient-to-r from-accent-200 via-accent-300 to-accent-400 bg-clip-text text-transparent">
+                  {t("titleLine2")}
+                </TiltLastWord>
               </h1>
 
               {/* Keyword-Subline: trägt "Online-Mediation" für SEO direkt unter der H1 */}
@@ -99,6 +108,29 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
               <p className="mt-5 text-base leading-8 text-neutral-200 sm:text-lg max-w-xl">
                 {t("intro")}
               </p>
+
+              {/* Direkter Einstieg über das eigene Thema */}
+              <nav aria-label={t("konfliktLabel")} className="mt-6">
+                <p className="text-sm font-semibold text-neutral-100">{t("konfliktLabel")}</p>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {konflikte.map(({ tag, href }) => (
+                    <li key={href}>
+                      <LocaleLink
+                        href={href}
+                        className="group/thema inline-flex min-h-11 items-center gap-1.5 rounded-full border border-white/25 bg-neutral-950/40 px-4 text-sm font-semibold text-white transition hover:border-accent-300 hover:bg-accent-300 hover:text-neutral-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-300"
+                      >
+                        {tag}
+                        <span
+                          aria-hidden="true"
+                          className="transition-transform group-hover/thema:translate-x-0.5"
+                        >
+                          →
+                        </span>
+                      </LocaleLink>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             </motion.div>
 
             <motion.div style={pinned ? { opacity: ctaOpacity } : undefined}>
@@ -106,14 +138,14 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
                 <a
                   href={REGISTRIEREN_URL}
-                  className="inline-flex items-center justify-center rounded-lg bg-accent-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-800 active:scale-[0.98] sm:px-8 sm:py-3.5"
+                  className="inline-flex items-center justify-center rounded-full bg-accent-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-800 active:scale-[0.98] sm:px-8 sm:py-3.5"
                 >
                   {t("ctaPrimary")}
                 </a>
                 {/* Sekundärer Button: Sichtbarkeit durch stärkere Border und Opacity erhöht */}
                 <a
                   href="/methode"
-                  className="inline-flex items-center justify-center rounded-lg border border-white/20 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20 hover:border-white/30 active:scale-[0.98] sm:px-8 sm:py-3.5"
+                  className="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20 hover:border-white/30 active:scale-[0.98] sm:px-8 sm:py-3.5"
                 >
                   {t("ctaSecondary")}
                 </a>

@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { Reveal } from "@/app/components/ui/motion";
 import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 
 // Outcome-Wand (Palantir-Stil): Beweis durch viele Stimmen mit Ergebnis,
@@ -36,11 +37,11 @@ export default async function OutcomeWand() {
         </div>
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {cards.map(({ slug, label, quote }) => (
+          {cards.map(({ slug, label, quote }, i) => (
+            <Reveal key={slug + quote.author} delay={(i % 3) * 0.05}>
             <a
-              key={slug + quote.author}
               href={`/cases/${slug}`}
-              className="group flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition hover:border-accent-500/40 hover:bg-white/[0.07]"
+              className="group flex h-full flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition duration-300 hover:-translate-y-1 motion-reduce:hover:translate-y-0 hover:border-accent-500/40 hover:bg-white/[0.07]"
             >
               <div>
                 <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-accent-300">
@@ -54,11 +55,12 @@ export default async function OutcomeWand() {
                 <span className="font-semibold text-neutral-400">
                   {quote.author}
                 </span>
-                <span className="text-accent-400 opacity-0 transition group-hover:opacity-100">
+                <span className="text-accent-300 transition duration-300 group-hover:translate-x-1">
                   {t("toCase")} →
                 </span>
               </footer>
             </a>
+            </Reveal>
           ))}
         </div>
 

@@ -111,12 +111,13 @@
       "description": "Lösen Sie Ihren Konflikt online: strukturiertes Mediationsverfahren in sechs Schritten, begleitet von zertifizierten Mediatorinnen und Mediatoren. Fall kostenlos anlegen."
     },
     "hero": {
-      "badge": "Geführte Online-Mediation – Verfahren, Fallanalyse, zertifizierte Mediatoren",
+      "badge": "Online-Mediation zum Festpreis",
       "tagline": "Sie entscheiden. Nicht das Gericht. Nicht die Eskalation.",
       "titleLine1": "Jeder Konflikt",
       "titleLine2": "hat einen Ausgang.",
       "subline": "Geführte Online-Mediation: strukturiertes Verfahren, erste Fallanalyse, zertifizierte Mediatoren.",
-      "intro": "Lösen Sie Ihren Konflikt strukturiert im digitalen Workspace: medipact verbindet eine strukturierte Fallanalyse mit der Begleitung durch erfahrene, zertifizierte Mediatorinnen und Mediatoren – sechs klare Schritte, direkt online, am Ende eine Vereinbarung, die beide Seiten tragen und die rechtsverbindlich dokumentiert wird. Bei Trennung, Nachbarschaft, Erbe und im Unternehmen.",
+      "intro": "In sechs klaren Schritten zu einer Vereinbarung, die beide Seiten tragen – begleitet von erfahrenen Mediator:innen.",
+      "konfliktLabel": "Worum geht es bei Ihnen?",
       "ctaPrimary": "Fall kostenlos anlegen",
       "ctaSecondary": "So funktioniert es",
       "ctaStarter": "Noch unsicher? Erst Mediator:innen kennenlernen – Starterpaket",
@@ -354,6 +355,8 @@
       "availability": "Jetzt verfügbar – im Browser und als App. QR-Code mit dem Handy scannen:"
     },
     "processEyebrow": "So funktioniert es",
+    "processPrev": "Zurück",
+    "processNext": "Nächster Schritt",
     "processTitle": "In 6 klaren Schritten zur möglichen Einigung.",
     "processText": "Geführt statt allein gelassen, nach dem Harvard-Prinzip – fair für alle Seiten.",
     "einstieg": {
@@ -532,6 +535,9 @@
         "hint": "Falls ja: Mediation ersetzt keinen Schutz – sprechen Sie zuerst mit einer Fachstelle oder Anwalt."
       }
     ],
+    "progress": "Frage {current} von {total}",
+    "back": "Zurück",
+    "restart": "Neu starten",
     "yes": "Ja",
     "maybe": "Unsicher",
     "no": "Nein",

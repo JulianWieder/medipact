@@ -111,12 +111,13 @@
       "description": "Resolve your conflict online: a structured six-step mediation process, supported by certified mediators. Open your case for free."
     },
     "hero": {
-      "badge": "Guided online mediation – process, case analysis, certified mediators",
+      "badge": "Online mediation at a fixed price",
       "tagline": "You decide. Not the court. Not the escalation.",
       "titleLine1": "Every conflict",
       "titleLine2": "has a way out.",
       "subline": "Guided online mediation: a structured process, an initial case analysis, certified mediators.",
-      "intro": "Resolve your conflict step by step in a digital workspace: medipact combines a structured case analysis with support from experienced, certified mediators – six clear steps, entirely online, ending in an agreement that both sides can stand behind and that is documented in a legally binding form. For separation, neighbour disputes, inheritance and conflicts at work.",
+      "intro": "Six clear steps towards an agreement that both sides can stand behind – entirely online, supported by experienced mediators.",
+      "konfliktLabel": "What is your conflict about?",
       "ctaPrimary": "Open your case for free",
       "ctaSecondary": "How it works",
       "ctaStarter": "Not sure yet? Meet mediators first – starter package",
@@ -461,6 +462,8 @@
       "availability": "Available now – in the browser and as an app. Scan the QR code with your phone:"
     },
     "processEyebrow": "How it works",
+    "processPrev": "Back",
+    "processNext": "Next step",
     "processTitle": "6 clear steps towards a possible agreement.",
     "processText": "Guided rather than left on your own, based on the Harvard principle – fair to all sides.",
     "einstieg": {
@@ -763,6 +766,9 @@
         "hint": "If so: mediation is no substitute for protection – please talk to a counselling service or a lawyer first."
       }
     ],
+    "progress": "Question {current} of {total}",
+    "back": "Back",
+    "restart": "Start again",
     "yes": "Yes",
     "maybe": "Not sure",
     "no": "No",

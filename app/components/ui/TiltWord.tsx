@@ -21,7 +21,11 @@
  * Stacking-Context, der Hintergrund der Eltern-Span wird dort nicht mehr
  * durchgeclippt und das Wort verschwindet. Deshalb bekommt die gekippte
  * Span ihren eigenen Gradienten mit: dieselben Klassen per `className`
- * durchreichen (siehe /preise, /karriere, /kontakt, /konflikt-logbuch).
+ * durchreichen. `TiltLastWord` gibt sie an beide Teile weiter, eine eigene
+ * Gradient-Span darum ist unnötig.
+ *
+ * `will-change: transform` am gekippten Wort: Chrome zeichnete es in schmalen
+ * Fenstern bei einfacher Pixeldichte sonst nur teilweise oder gar nicht.
  */
 
 const DEFAULT_DEG = -3.5;
@@ -38,7 +42,7 @@ export function Tilt({
   return (
     <span
       className={`inline-block ${className}`}
-      style={{ transform: `rotate(${deg}deg)`, transformOrigin: "50% 60%" }}
+      style={{ transform: `rotate(${deg}deg)`, transformOrigin: "50% 60%", willChange: "transform" }}
     >
       {children}
     </span>
@@ -65,7 +69,7 @@ export function TiltLastWord({
 
   return (
     <>
-      {head ? `${head} ` : null}
+      {head ? <span className={className}>{head} </span> : null}
       <Tilt deg={deg} className={className}>
         {last}
       </Tilt>
