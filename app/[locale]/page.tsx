@@ -11,7 +11,7 @@ import { ErsteHilfeBox } from "@/app/components/ErsteHilfeBox";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
 import QuickCheck from "@/app/components/QuickCheck";
 import LogbuchSection from "@/app/components/LogbuchSection";
-import KampagnenKarussell from "@/app/components/KampagnenKarussell";
+import { ThemenBuehne } from "@/app/components/ThemenBuehne";
 import ZweiWelten from "@/app/components/ZweiWelten";
 import OutcomeWand from "@/app/components/OutcomeWand";
 import { StarterpaketSection } from "@/app/components/StarterpaketSection";
@@ -315,6 +315,12 @@ export default async function MedipactLanding({
           </div>
         </section>
 
+        {/* Direkt unter dem Hero (23.12.2026): Zettel beider Seiten ordnen
+            sich beim Scrollen zu Themen. Ersetzt das KampagnenKarussell. */}
+        <div className="mt-14 sm:mt-20">
+          <ThemenBuehne />
+        </div>
+
         {/* Einstieg in drei Schritten: Fall anlegen → Starterpaket (optional) →
             Weg wählen. Die Fallanalyse ist seit 01.11.2026 kein eigener Schritt
             mehr, sondern steht als Bestandteil in der Starterpaket-Preiskarte.
@@ -352,8 +358,6 @@ export default async function MedipactLanding({
         {/* Suche nach Schwerpunkt + PLZ/Ort → /suche (Ergebnisse statt
             direkt Registrierung). Nur Deutsch, wie Verzeichnis und /suche. */}
         {locale === routing.defaultLocale && <MediatorSuche />}
-
-        <KampagnenKarussell />
 
         <ErsteHilfeBox />
 

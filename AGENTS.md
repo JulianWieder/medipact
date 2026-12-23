@@ -82,6 +82,18 @@ instead of hand-rolling the same markup per call-site:
   `/mediator-finden` (dort sitzt unten die Merkliste) und nie im
   eingeloggten Bereich.
 
+- **`ThemenBuehne.tsx`** (+ `.module.css`, Startseite direkt unter dem Hero) —
+  Gegenstück zur `StartBuehne` von mandexis: Zettel beider Seiten fliegen
+  herein und ordnen sich beim Scrollen zu gemeinsamen Themen. Baut auf
+  `ScrollPinFrame`/`useScrollPin`; das TSX setzt nur `--e` (0 lose,
+  1 geordnet), alles andere rechnet das CSS. Texte unter `home.kampagnen`
+  (auch Quelle der Hero-Chips): erfundene Sätze, keine Zitate, unter
+  `geordnet` nur Themen, keine Lösungen oder Rechtsauskünfte.
+- **`ScrollPinFrame` schneidet nichts ab**: klebt unter dem Header (73px),
+  `min-h` statt `h`. Nicht auf feste Höhe zurückstellen, sonst verschwinden
+  Hero-Buttons auf Laptops. Für niedrige Fenster Abstände mit `pinknapp:`
+  (<900px) und `pineng:` (<820px) verkleinern.
+
 When adding a similar effect to another page, build a small page-specific
 component on top of these primitives (don't fork their internals) so
 the underlying animation behavior stays consistent across the site.
@@ -148,9 +160,9 @@ There are FOUR conflict types (matching the backend `mediation_type`s):
 trennung, nachbarschaft, erbschaft, geschaeft ("Wirtschaft"; the URL
 `/konflikte/geschaeft` is a 308 redirect to `/konflikte/odr`, which carries
 the content — link `/konflikte/odr` directly, never the redirect; where the
-`anlass` for registration is derived from the href (`KampagnenKarussell`),
+`anlass` for registration is derived from the href (`ThemenBuehne`),
 the card carries a separate `anlass: "geschaeft"` field in `messages/*.json`). When a
-page lists conflict types (Hero, KampagnenKarussell, ThemenTabs, Header dropdown,
+page lists conflict types (Hero, ThemenBuehne, ThemenTabs, Header dropdown,
 `/konflikte` overview, sitemap, metadata descriptions), include all four —
 geschaeft was added last and is easy to forget.
 

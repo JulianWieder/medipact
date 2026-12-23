@@ -128,39 +128,125 @@
       "imageAlt": "Mediationssitzung: zwei Konfliktparteien im Gespräch mit einer Mediatorin"
     },
     "kampagnen": {
-      "eyebrow": "Aktuell bei medipact",
       "title": "Ein Weg für jeden Konflikt.",
       "startCta": "Mediation starten",
-      "learnCta": "Mehr erfahren",
+      "waehlen": "Konfliktart wählen",
+      "seiteA": "Sie",
+      "seiteB": "Die andere Seite",
+      "beispiel": "Erfundenes Beispiel. Was am Ende gilt, vereinbaren Sie gemeinsam.",
       "cards": [
         {
           "tag": "Trennung",
+          "satz": "Wir können nicht mehr reden",
           "title": "Fair auseinandergehen, ohne Rosenkrieg.",
           "text": "Scheidung oder Trennung: Sorgerecht, Wohnung, Finanzen – geregelt in Wochen statt Jahren vor Gericht.",
           "href": "/scheidungsmediation",
-          "cta": "Zur Scheidungsmediation"
+          "cta": "Zur Scheidungsmediation",
+          "zeilen": [
+            {
+              "thema": "Kinder",
+              "a": "Die Kinder brauchen ihr Zuhause",
+              "b": "Ich will sie nicht nur am Wochenende sehen",
+              "geordnet": "Betreuung, Ferien, Übergaben"
+            },
+            {
+              "thema": "Wohnung",
+              "a": "Allein kann ich die Miete nicht zahlen",
+              "b": "Ich bin doch schon ausgezogen",
+              "geordnet": "Wer bleibt, wer zahlt, bis wann"
+            },
+            {
+              "thema": "Geld",
+              "a": "Das Konto läuft auf uns beide",
+              "b": "Ich habe jahrelang mehr eingezahlt",
+              "geordnet": "Konten, Unterhalt, Schulden"
+            }
+          ]
         },
         {
           "tag": "Nachbarschaft",
+          "satz": "Nebenan ist es schon wieder laut",
           "title": "Wieder grüßen können.",
           "text": "Lärm, Zaun, Parken – Lösungen, mit denen man Tür an Tür weiterleben kann. Ab 49 € pro Partei.",
           "href": "/konflikte/nachbarschaft",
-          "cta": "Mehr erfahren"
+          "cta": "Mehr zu Nachbarschaftsstreit",
+          "zeilen": [
+            {
+              "thema": "Lärm",
+              "a": "Jeden Abend Musik bis elf",
+              "b": "Man darf doch noch leben",
+              "geordnet": "Zeiten, Lautstärke, Absprachen"
+            },
+            {
+              "thema": "Zaun",
+              "a": "Der steht auf meiner Seite",
+              "b": "Der stand schon immer da",
+              "geordnet": "Verlauf, Zustand, Kosten"
+            },
+            {
+              "thema": "Parken",
+              "a": "Meine Einfahrt ist dauernd zu",
+              "b": "Es sind doch nur fünf Minuten",
+              "geordnet": "Wer steht wo und wann"
+            }
+          ]
         },
         {
           "tag": "Erbe",
+          "satz": "Seit der Beerdigung schweigen wir",
           "title": "Das Erbe regeln, die Familie behalten.",
           "text": "Erbstreitigkeiten lösen, bevor sie Geschwister zu Gegnern machen.",
           "href": "/konflikte/erbschaft",
-          "cta": "Mehr erfahren"
+          "cta": "Mehr zu Erbstreit",
+          "zeilen": [
+            {
+              "thema": "Haus",
+              "a": "Ich will es behalten",
+              "b": "Ich brauche meinen Anteil",
+              "geordnet": "Behalten, verkaufen oder auszahlen"
+            },
+            {
+              "thema": "Pflege",
+              "a": "Ich war jeden Tag bei Mama",
+              "b": "Davon hat mir niemand erzählt",
+              "geordnet": "Wer was geleistet hat und was das zählt"
+            },
+            {
+              "thema": "Andenken",
+              "a": "Der Ring war mir versprochen",
+              "b": "Das höre ich zum ersten Mal",
+              "geordnet": "Liste, Wünsche, Reihenfolge"
+            }
+          ]
         },
         {
           "tag": "Wirtschaft",
+          "satz": "Mein Mitgründer blockiert alles",
           "title": "Konflikte lösen, bevor sie das Geschäft kosten.",
           "text": "Gesellschafterstreit, Teamkonflikte, B2B – Wirtschaftsmediation für Unternehmen.",
           "href": "/konflikte/odr",
           "anlass": "geschaeft",
-          "cta": "Mehr erfahren"
+          "cta": "Mehr zu Wirtschaftsmediation",
+          "zeilen": [
+            {
+              "thema": "Entscheidungen",
+              "a": "Ich erfahre alles zuletzt",
+              "b": "Einer muss ja entscheiden",
+              "geordnet": "Wer entscheidet was, bis wann"
+            },
+            {
+              "thema": "Geld",
+              "a": "Wir müssen jetzt investieren",
+              "b": "Erst will ich die Zahlen sehen",
+              "geordnet": "Zahlen, Budget, Entnahmen"
+            },
+            {
+              "thema": "Zukunft",
+              "a": "So mache ich nicht weiter",
+              "b": "Dann zahl mich aus",
+              "geordnet": "Bleiben, umbauen oder aussteigen"
+            }
+          ]
         }
       ]
     },

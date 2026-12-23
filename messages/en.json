@@ -128,39 +128,125 @@
       "imageAlt": "Mediation session: two parties in conversation with a mediator"
     },
     "kampagnen": {
-      "eyebrow": "Now at medipact",
       "title": "A way forward for every conflict.",
       "startCta": "Start mediation",
-      "learnCta": "Learn more",
+      "waehlen": "Choose a type of conflict",
+      "seiteA": "You",
+      "seiteB": "The other side",
+      "beispiel": "Invented example. What applies in the end is agreed by both of you.",
       "cards": [
         {
           "tag": "Separation",
+          "satz": "We can't talk any more",
           "title": "Part ways fairly, without a war.",
           "text": "Custody, the home, finances – settled in weeks instead of years in court.",
           "href": "/scheidungsmediation",
-          "cta": "Learn more"
+          "cta": "About divorce mediation",
+          "zeilen": [
+            {
+              "thema": "Children",
+              "a": "The kids need their home",
+              "b": "I want to see them on more than weekends",
+              "geordnet": "Care, holidays, handovers"
+            },
+            {
+              "thema": "Home",
+              "a": "I can't pay the rent alone",
+              "b": "But I've already moved out",
+              "geordnet": "Who stays, who pays, until when"
+            },
+            {
+              "thema": "Money",
+              "a": "The account is in both our names",
+              "b": "I paid in more for years",
+              "geordnet": "Accounts, support, debts"
+            }
+          ]
         },
         {
           "tag": "Neighbours",
+          "satz": "It's loud next door again",
           "title": "Back on speaking terms.",
           "text": "Noise, fences, parking – solutions you can live with next door. From €49 per party.",
           "href": "/konflikte/nachbarschaft",
-          "cta": "Learn more"
+          "cta": "About neighbour disputes",
+          "zeilen": [
+            {
+              "thema": "Noise",
+              "a": "Music until eleven every night",
+              "b": "People are allowed to live",
+              "geordnet": "Times, volume, agreements"
+            },
+            {
+              "thema": "Fence",
+              "a": "It's on my side",
+              "b": "It has always been there",
+              "geordnet": "Boundary, condition, costs"
+            },
+            {
+              "thema": "Parking",
+              "a": "My driveway is always blocked",
+              "b": "It's only five minutes",
+              "geordnet": "Who parks where and when"
+            }
+          ]
         },
         {
           "tag": "Inheritance",
+          "satz": "We haven't spoken since the funeral",
           "title": "Settle the estate, keep the family.",
           "text": "Resolve inheritance disputes before they turn siblings into opponents.",
           "href": "/konflikte/erbschaft",
-          "cta": "Learn more"
+          "cta": "About inheritance disputes",
+          "zeilen": [
+            {
+              "thema": "House",
+              "a": "I want to keep it",
+              "b": "I need my share",
+              "geordnet": "Keep, sell or pay out"
+            },
+            {
+              "thema": "Care",
+              "a": "I was with Mum every day",
+              "b": "Nobody ever told me that",
+              "geordnet": "Who did what and what it counts for"
+            },
+            {
+              "thema": "Keepsakes",
+              "a": "The ring was promised to me",
+              "b": "That's the first I've heard of it",
+              "geordnet": "List, wishes, order"
+            }
+          ]
         },
         {
           "tag": "Business",
+          "satz": "My co-founder blocks everything",
           "title": "Resolve conflicts before they cost you business.",
           "text": "Shareholder disputes, team conflicts, B2B – commercial mediation for companies.",
           "href": "/konflikte/odr",
           "anlass": "geschaeft",
-          "cta": "Learn more"
+          "cta": "About business mediation",
+          "zeilen": [
+            {
+              "thema": "Decisions",
+              "a": "I'm always the last to know",
+              "b": "Someone has to decide",
+              "geordnet": "Who decides what, by when"
+            },
+            {
+              "thema": "Money",
+              "a": "We need to invest now",
+              "b": "Show me the numbers first",
+              "geordnet": "Figures, budget, withdrawals"
+            },
+            {
+              "thema": "Future",
+              "a": "I can't go on like this",
+              "b": "Then buy me out",
+              "geordnet": "Stay, restructure or exit"
+            }
+          ]
         }
       ]
     },

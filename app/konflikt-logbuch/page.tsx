@@ -148,19 +148,19 @@ export default function KonfliktLogbuchPage() {
           image={logbuchPhoto}
           imageAlt="Zwei Menschen im ruhigen Gespräch über einen dokumentierten Konflikt"
         >
-          <div className="mx-auto w-full max-w-7xl px-6 py-16 sm:py-20 lg:px-8">
+          <div className="mx-auto w-full max-w-7xl px-6 py-16 sm:py-20 lg:px-8 pinknapp:py-0">
             <div className="max-w-2xl">
               <Breadcrumbs items={[{ label: "Konflikt-Logbuch" }]} variant="dark" />
-              <div className="mt-6 inline-flex items-center rounded-full border border-accent-400/40 bg-accent-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-accent-300">
+              <div className="mt-6 inline-flex items-center rounded-full border pinknapp:mt-0 border-accent-400/40 bg-accent-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-accent-300">
                 Dauerhaft kostenlos
               </div>
-              <h1 className="mt-5 text-5xl font-black tracking-tight text-white lg:text-6xl">
+              <h1 className="mt-5 text-5xl font-black tracking-tight text-white lg:text-6xl pinknapp:mt-3 pinknapp:text-4xl">
                 Ihr Streit-Tagebuch.
                 <span className="block bg-gradient-to-r from-accent-200 via-accent-300 to-accent-400 bg-clip-text text-transparent pb-2">
                   Das Konflikt-Logbuch.
                 </span>
               </h1>
-              <p className="mt-6 max-w-xl text-lg leading-8 text-neutral-200">
+              <p className="mt-6 max-w-xl text-lg leading-8 text-neutral-200 pinknapp:mt-3 pinknapp:max-w-2xl pinknapp:text-base pinknapp:leading-7">
                 Erinnern Sie sich noch, was Ihnen beim letzten Streit wirklich geholfen
                 hat? Vielen geht es so: Die Idee war da, dann war sie weg. Genau dafür
                 gibt es das medipact Logbuch. Sie halten Konflikte und Ihre Gedanken
@@ -168,7 +168,7 @@ export default function KonfliktLogbuchPage() {
                 zurück zu dem, was funktioniert hat. Ein Buch, das Ihnen hilft, sich
                 selbst besser zu verstehen und Gutes nicht zu verlieren.
               </p>
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-8 flex flex-wrap gap-4 pinknapp:mt-5">
                 <a
                   href={LOGBUCH_WEB_URL}
                   className="inline-flex items-center justify-center rounded-xl bg-accent-600 px-8 py-3.5 text-sm font-bold text-white transition hover:bg-accent-500"

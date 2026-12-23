@@ -2,6 +2,7 @@
 
 import {
   forwardRef,
+  type ComponentPropsWithoutRef,
   useEffect,
   useState,
   type CSSProperties,
@@ -84,24 +85,27 @@ export const ScrollPinFrame = forwardRef<
   HTMLDivElement,
   {
     heightVh?: number;
-    id?: string;
-    className?: string;
     children: ReactNode;
-  }
->(function ScrollPinFrame({ heightVh = 150, id, className = "", children }, ref) {
+  } & Omit<ComponentPropsWithoutRef<"section">, "style">
+>(function ScrollPinFrame({ heightVh = 150, className = "", children, ...rest }, ref) {
   return (
     <section
       ref={ref}
-      id={id}
+      {...rest}
       // KEIN overflow-hidden hier: das macht die Section zum "Scroll-Container"
       // und bricht position:sticky des inneren Frames → der Hero pinnt nicht
       // und die Rest-Höhe (heightVh − 100vh) liegt als leerer Streifen unter
       // dem Frame (sichtbar, sobald die Section eine bg-Farbe hat). Das
       // innere sticky-div clippt selbst (overflow-hidden), z.B. den Zoom.
-      className={`relative isolate pin:h-[var(--pin-h)] ${className}`}
+      className={`relative isolate pin:min-h-[var(--pin-h)] ${className}`}
       style={{ "--pin-h": `${heightVh}vh` } as CSSProperties}
     >
-      <div className="relative flex min-h-[100dvh] w-full flex-col overflow-hidden pin:sticky pin:top-0 pin:h-screen pin:h-[100dvh] pin:min-h-0">
+      {/* Gepinnt klebt der Frame UNTER dem Header (73px) und ist so hoch wie
+          der Platz unter Promo-Leiste + Header (zusammen 7rem). Vorher war er
+          100dvh hoch und begann erst unter dem Header: die Buttons am unteren
+          Rand waren halb oder ganz verdeckt. min-h statt h: passt der Inhalt
+          nicht, wächst der Frame, statt ihn abzuschneiden. */}
+      <div className="relative flex min-h-[100dvh] w-full flex-col overflow-hidden pin:sticky pin:top-[73px] pin:min-h-[calc(100dvh-7rem)]">
         {children}
       </div>
     </section>

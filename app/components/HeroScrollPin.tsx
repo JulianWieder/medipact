@@ -92,7 +92,7 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
               </div>
 
               {/* Klare Typografie */}
-              <h1 className="mt-4 text-4xl font-black leading-[1.1] tracking-tight text-white sm:text-6xl">
+              <h1 className="mt-4 text-4xl font-black leading-[1.1] tracking-tight text-white sm:text-6xl pineng:mt-3 pineng:text-5xl">
                 {t("titleLine1")}{" "}
                 <TiltLastWord className="bg-gradient-to-r from-accent-200 via-accent-300 to-accent-400 bg-clip-text text-transparent">
                   {t("titleLine2")}
@@ -100,17 +100,17 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
               </h1>
 
               {/* Keyword-Subline: trägt "Online-Mediation" für SEO direkt unter der H1 */}
-              <p className="mt-4 text-lg font-semibold leading-snug text-neutral-100 sm:text-2xl max-w-xl">
+              <p className="mt-4 text-lg font-semibold leading-snug text-neutral-100 sm:text-2xl max-w-xl pineng:mt-3 pineng:text-xl">
                 {t("subline")}
               </p>
 
               {/* Kontrast erhöht: text-neutral-400 -> text-neutral-200 */}
-              <p className="mt-5 text-base leading-8 text-neutral-200 sm:text-lg max-w-xl">
+              <p className="mt-5 text-base leading-8 text-neutral-200 sm:text-lg max-w-xl pineng:mt-3 pineng:text-base pineng:leading-7">
                 {t("intro")}
               </p>
 
               {/* Direkter Einstieg über das eigene Thema */}
-              <nav aria-label={t("konfliktLabel")} className="mt-6">
+              <nav aria-label={t("konfliktLabel")} className="mt-6 pineng:mt-4">
                 <p className="text-sm font-semibold text-neutral-100">{t("konfliktLabel")}</p>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {konflikte.map(({ tag, href }) => (
@@ -135,7 +135,7 @@ export function HeroScrollPin({ heroPhoto }: { heroPhoto: StaticImageData }) {
 
             <motion.div style={pinned ? { opacity: ctaOpacity } : undefined}>
               {/* Buttons mit geschärften Kontrasten */}
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4 pineng:mt-5">
                 <a
                   href={REGISTRIEREN_URL}
                   className="inline-flex items-center justify-center rounded-full bg-accent-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-800 active:scale-[0.98] sm:px-8 sm:py-3.5"

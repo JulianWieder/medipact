@@ -329,7 +329,9 @@ export default function Header() {
             </Link>
 
             {/* NAV */}
-            <nav className="hidden items-center gap-5 lg:gap-8 md:flex">
+            {/* Erst ab 1120px: darunter passte die Leiste nicht, „Mediation
+                starten" ragte rechts aus dem Bild. */}
+            <nav className="hidden items-center gap-4 min-[1120px]:flex xl:gap-8">
               {navItems.map((item) =>
                 item.groups ? (
                   <div key={item.href} className="group relative">
@@ -389,9 +391,9 @@ export default function Header() {
             </nav>
 
             {/* CTA */}
-            <div className="hidden items-center md:flex">
+            <div className="hidden items-center min-[1120px]:flex">
               {/* Sprachumschalter erscheint ohnehin nur auf 2 Seiten und macht die
-              Leiste unter xl zu voll — dort nur im Handy-Menü (<md) sichtbar. */}
+              Leiste unter xl zu voll — dort nur im Handy-Menü (<1120px) sichtbar. */}
               <div className="hidden xl:ml-6 xl:block">
                 <LanguageSwitcher />
               </div>
@@ -415,7 +417,7 @@ export default function Header() {
             {/* MOBILE TOGGLE */}
             <button
               type="button"
-              className="inline-flex rounded-md p-2 text-neutral-800 md:hidden"
+              className="inline-flex rounded-md p-2 text-neutral-800 min-[1120px]:hidden"
               aria-label={open ? t("menuClose") : t("menuOpen")}
               aria-expanded={open}
               aria-controls="mobile-menu"
@@ -453,7 +455,7 @@ export default function Header() {
           {open && (
             <nav
               id="mobile-menu"
-              className="max-h-[calc(100dvh-60px)] overflow-y-auto border-t border-neutral-200/80 bg-white px-6 py-4 md:hidden"
+              className="max-h-[calc(100dvh-60px)] overflow-y-auto border-t border-neutral-200/80 bg-white px-6 py-4 min-[1120px]:hidden"
             >
               <ul className="flex flex-col gap-1">
                 {navItems.map((item) => (

@@ -252,7 +252,7 @@ export function MarketingPageTemplate({
                 <div className="eyebrow text-accent-300">{eyebrow}</div>
 
                 {titleHighlightInH1 ? (
-                  <h1 className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl">
+                  <h1 className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl pinknapp:mt-4 pinknapp:text-4xl">
                     {title}
                     {titleHighlight && (
                       <span className="mt-2 block bg-gradient-to-r from-accent-300 via-accent-200 to-white bg-clip-text text-transparent pb-2 leading-[1.15]">
@@ -261,21 +261,21 @@ export function MarketingPageTemplate({
                     )}
                   </h1>
                 ) : (
-                  <div className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl">
+                  <div className="mt-8 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl pinknapp:mt-4">
                     <h1>{title}</h1>
                     {titleHighlight && (
-                      <p className="mt-2 block bg-gradient-to-r from-accent-300 via-accent-200 to-white bg-clip-text text-transparent pb-2 leading-[1.15]">
+                      <p className="mt-3 block bg-gradient-to-r from-accent-300 via-accent-200 to-white bg-clip-text pb-2 text-2xl leading-[1.2] text-transparent sm:text-3xl">
                         {titleHighlight}
                       </p>
                     )}
                   </div>
                 )}
 
-                <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-200">
+                <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-200 pinknapp:mt-4 pinknapp:text-base pinknapp:leading-7">
                   {intro}
                 </p>
 
-                <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+                <div className="mt-10 flex flex-col gap-4 sm:flex-row pinknapp:mt-6">
                   <Button href={primaryCta.href} size="lg">
                     {primaryCta.label}
                   </Button>

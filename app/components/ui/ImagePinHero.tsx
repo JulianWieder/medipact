@@ -68,12 +68,12 @@ export function ImagePinHero({
       <HeroBackdrop image={image} imageAlt={imageAlt} scale={imageScale} />
 
       {tagline !== false && (
-        <div className="pointer-events-none relative z-20 hidden shrink-0 pt-10 sm:block">
+        <div className="pointer-events-none relative z-20 hidden shrink-0 pt-10 sm:block pinknapp:pt-4">
           <HeroTagline text={typeof tagline === "string" ? tagline : t("tagline")} />
         </div>
       )}
 
-      <div className={`relative z-20 flex flex-1 items-center py-12 sm:py-8 ${contentClassName}`}>
+      <div className={`relative z-20 flex flex-1 items-center py-12 sm:py-8 pinknapp:py-4 ${contentClassName}`}>
         {children}
       </div>
     </ScrollPinFrame>

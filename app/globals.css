@@ -12,13 +12,13 @@
    wie PIN_MEDIA_QUERY in app/components/ui/ScrollPinSection.tsx. */
 @custom-variant pin (@media (min-width: 640px) and (min-height: 720px));
 
-/* Gepinnt, aber knapp: der Frame ist genau eine Bildschirmhöhe hoch. Hier
+/* Knappe Höhe (Laptops), gepinnt oder nicht: Heros rücken zusammen. Hier
    blendet der Startseiten-Hero (HeroScrollPin) Nebensachen aus, damit die
    Buttons nicht unter der Kennzahlen-Karte landen. Eigene Varianten, weil
    Tailwind `pin:[@media(...)]` nicht erzeugt; ohne Bindestrich, weil
    `pin-…` als Wert der Variante `pin` gelesen wird. */
-@custom-variant pinknapp (@media (min-width: 640px) and (min-height: 720px) and (max-height: 899px));
-@custom-variant pineng (@media (min-width: 640px) and (min-height: 720px) and (max-height: 819px));
+@custom-variant pinknapp (@media (min-width: 640px) and (max-height: 899px));
+@custom-variant pineng (@media (min-width: 640px) and (max-height: 819px));
 
 /* ------------------------------------------------------------
    Theme tokens
@@ -394,6 +394,10 @@
   line-height: 1.15;
   letter-spacing: -0.02em;
   color: #0f172a;
+  /* Lange Wörter ("Nachbarschaftsmediation") liefen am Handy über den Rand */
+  hyphens: auto;
+  hyphenate-limit-chars: 18 5 5;
+  overflow-wrap: break-word;
 }
 @media (min-width: 640px) {
   .heading-2 {
