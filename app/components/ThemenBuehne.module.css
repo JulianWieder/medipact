@@ -1,9 +1,7 @@
-/* Themenbühne: lose Zettel beider Seiten ordnen sich beim Scrollen zu
-   gemeinsamen Themen. ThemenBuehne.tsx setzt nur --e (0 = lose,
-   1 = geordnet), Lage und Verbindungslinien rechnet das CSS. */
-.akt {
-  --e: 0;
-}
+/* Themenbühne: Grundzustand ist die geordnete Akte. Die lose Lage und den Weg
+   dazwischen setzt ThemenBuehne.tsx beim Scrollen direkt an den Teilen
+   (data-teil), nur transform und opacity. Hier keine Scroll-Variable an der
+   Sektion einführen: das ruckelt. */
 /* Alle vier Beispiele liegen in derselben Rasterzelle: Beim Wechsel springt
    nichts, und alle Texte bleiben im HTML. */
 .stapel {
@@ -20,16 +18,11 @@
   container-type: inline-size;
   position: relative;
 }
-.ordnung {
-  opacity: clamp(0, (var(--e) - 0.45) / 0.55, 1);
-}
-
 /* Klammer vom Thema hinunter zu beiden Zetteln, wächst aus der Mitte */
 .arm {
   height: 1.1rem;
   margin-top: 0.7rem;
   border-top: 2px solid var(--color-accent-500);
-  transform: scaleX(clamp(0, (var(--e) - 0.5) / 0.5, 1));
 }
 .armLinks {
   margin-left: 1.25rem;
@@ -45,7 +38,6 @@
 }
 
 .zettel {
-  --r: calc(1 - var(--e));
   position: relative;
   z-index: 1;
   padding: 0.5rem 0.8rem;
@@ -54,30 +46,29 @@
   line-height: 1.25rem;
   font-weight: 500;
   color: var(--color-neutral-900);
-  background: color-mix(in srgb, var(--lose) calc(var(--r) * 100%), var(--fest));
-  box-shadow: 0 10px 22px -8px rgb(2 6 23 / calc(var(--r) * 0.55));
-  transform: translate(calc(var(--x) * var(--r)), calc(var(--y) * var(--r)))
-    rotate(calc(var(--d) * var(--r)));
+  background: var(--farbe);
+  box-shadow: 0 6px 14px -8px rgb(2 6 23 / 0.45);
+}
+.lage[data-aktiv="true"] .zettel {
+  will-change: transform;
 }
 .a {
-  --lose: #ffffff;
-  --fest: var(--color-neutral-100);
+  --farbe: var(--color-neutral-100);
   --flug: -16rem;
   justify-self: start;
 }
 .b {
-  --lose: var(--color-accent-200);
-  --fest: var(--color-accent-100);
+  --farbe: var(--color-accent-200);
   --flug: 16rem;
   justify-self: end;
 }
-/* Lose Lage: nach innen verschoben, damit nichts über den Rand läuft */
-.zeile:nth-of-type(1) .a { --x: 14cqw; --y: -1.75rem; --d: -6deg; --wann: 0s; }
-.zeile:nth-of-type(1) .b { --x: -3cqw; --y: 1.75rem; --d: 5deg; --wann: 0.12s; }
-.zeile:nth-of-type(2) .a { --x: 2cqw; --y: 1rem; --d: 5deg; --wann: 0.24s; }
-.zeile:nth-of-type(2) .b { --x: -16cqw; --y: 2.25rem; --d: -7deg; --wann: 0.36s; }
-.zeile:nth-of-type(3) .a { --x: 18cqw; --y: 2.25rem; --d: 7deg; --wann: 0.48s; }
-.zeile:nth-of-type(3) .b { --x: -2cqw; --y: -0.75rem; --d: -4deg; --wann: 0.6s; }
+/* Reihenfolge des Einflugs */
+.zeile:nth-of-type(1) .a { --wann: 0s; }
+.zeile:nth-of-type(1) .b { --wann: 0.12s; }
+.zeile:nth-of-type(2) .a { --wann: 0.24s; }
+.zeile:nth-of-type(2) .b { --wann: 0.36s; }
+.zeile:nth-of-type(3) .a { --wann: 0.48s; }
+.zeile:nth-of-type(3) .b { --wann: 0.6s; }
 
 /* Einflug: läuft, sobald die Bühne im Bild ist, und bei jedem Themenwechsel */
 .lage[data-aktiv="true"] .zettel {
@@ -99,7 +90,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .akt {
-    --e: 1 !important;
     min-height: 0 !important;
   }
   .lage .zettel,

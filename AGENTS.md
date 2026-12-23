@@ -85,8 +85,10 @@ instead of hand-rolling the same markup per call-site:
 - **`ThemenBuehne.tsx`** (+ `.module.css`, Startseite direkt unter dem Hero) —
   Gegenstück zur `StartBuehne` von mandexis: Zettel beider Seiten fliegen
   herein und ordnen sich beim Scrollen zu gemeinsamen Themen. Baut auf
-  `ScrollPinFrame`/`useScrollPin`; das TSX setzt nur `--e` (0 lose,
-  1 geordnet), alles andere rechnet das CSS. Texte unter `home.kampagnen`
+  `ScrollPinFrame`/`useScrollPin`; bewegt werden
+  nur die Teile des gewählten Themas (`data-teil`), direkt per
+  transform/opacity. Keine Scroll-Variable an die Sektion hängen, das
+  ruckelt. Texte unter `home.kampagnen`
   (auch Quelle der Hero-Chips): erfundene Sätze, keine Zitate, unter
   `geordnet` nur Themen, keine Lösungen oder Rechtsauskünfte.
 - **`ScrollPinFrame` schneidet nichts ab**: klebt unter dem Header (73px),
