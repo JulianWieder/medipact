@@ -146,7 +146,7 @@ trennung, nachbarschaft, erbschaft, geschaeft ("Wirtschaft"; the URL
 the content — link `/konflikte/odr` directly, never the redirect; where the
 `anlass` for registration is derived from the href (`KampagnenKarussell`),
 the card carries a separate `anlass: "geschaeft"` field in `messages/*.json`). When a
-page lists conflict types (ThemenTabs, EmpfehlungenGrid, Header dropdown,
+page lists conflict types (Hero, KampagnenKarussell, ThemenTabs, Header dropdown,
 `/konflikte` overview, sitemap, metadata descriptions), include all four —
 geschaeft was added last and is easy to forget.
 

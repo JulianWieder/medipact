@@ -21,9 +21,8 @@ const tones = {
 
 /**
  * Standardisierter Text-Link mit animiertem Pfeil (→ schiebt sich beim Hover
- * nach rechts). Ersetzt die bisher an mehreren Stellen (EmpfehlungenGrid,
- * Homepage-Sektionen, Templates) einzeln nachgebauten "Label →"-Links, damit
- * Typo, Farbe und Hover-Verhalten überall identisch sind.
+ * nach rechts). Ersetzt die bisher an mehreren Stellen (Homepage-Sektionen,
+ * Templates) einzeln nachgebauten "Label →"-Links, damit Typo, Farbe und Hover-Verhalten überall identisch sind.
  *
  * Locale-aware wie Button.tsx: migrierte Pfade laufen über next-intl's Link,
  * alles andere über next/link (siehe i18n/routing.ts, isMigratedLocalePath).

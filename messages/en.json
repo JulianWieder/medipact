@@ -409,30 +409,6 @@
     ],
     "casesTeaser": "Separation, neighbours or inheritance – see",
     "casesTeaserLink": "how real cases were resolved with medipact →",
-    "empfehlungen": {
-      "eyebrow": "Our recommendations",
-      "title": "Which conflict do you need clarity on?",
-      "ctaPrimary": "Learn more",
-      "ctaSecondary": "Start for free",
-      "cards": {
-        "trennung": {
-          "title": "Separation & divorce",
-          "text": "Custody, support and dividing a shared life – settled fairly, without both sides having to go to court."
-        },
-        "nachbarschaft": {
-          "title": "Neighbour disputes",
-          "text": "Noise, boundaries or parking spaces: medipact moderates the conversation before annoyance turns into a years-long feud."
-        },
-        "erbschaft": {
-          "title": "Inheritance & family",
-          "text": "Inheritance disputes often weigh on families longer than the estate itself is worth. medipact helps find a solution everyone can live with."
-        },
-        "geschaeft": {
-          "title": "Business & ODR",
-          "text": "Conflicts within teams, among shareholders, with partners or customers? Online dispute resolution (ODR) settles business disputes digitally, confidentially and with far less strain than any court case."
-        }
-      }
-    },
     "logbuch": {
       "badge": "New & free forever",
       "titleLine1": "Not ready for mediation yet?",

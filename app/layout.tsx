@@ -106,7 +106,7 @@ export const metadata: Metadata = {
   // Objektform statt "index, follow": Ohne `max-image-preview: large` darf
   // Google in den Suchergebnissen nur ein winziges Thumbnail zeigen — und
   // waehlt dann bevorzugt kleine, quadratisch beschneidbare Inhaltsbilder
-  // (bei uns die Kachelfotos aus ThemenTabs/EmpfehlungenGrid) statt des
+  // (bei uns die Kachelfotos aus ThemenTabs) statt des
   // grossen Hero-Fotos. `max-snippet: -1` und `max-video-preview: -1` heben
   // die entsprechenden Laengenlimits auf; beides ist fuer eine oeffentliche
   // Marketing-Seite gewollt.

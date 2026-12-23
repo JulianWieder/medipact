@@ -302,30 +302,6 @@
     ],
     "casesTeaser": "Trennung, Nachbarschaft oder Erbe – sehen Sie sich an,",
     "casesTeaserLink": "wie konkrete Fälle mit Medipact gelöst wurden →",
-    "empfehlungen": {
-      "eyebrow": "Unsere Empfehlungen",
-      "title": "Für welchen Konflikt brauchen Sie Klarheit?",
-      "ctaPrimary": "Mehr erfahren",
-      "ctaSecondary": "Kostenlos starten",
-      "cards": {
-        "trennung": {
-          "title": "Trennung & Scheidung",
-          "text": "Sorgerecht, Unterhalt und die Aufteilung des gemeinsamen Lebens – fair geregelt, ohne dass beide Seiten vor Gericht ziehen müssen."
-        },
-        "nachbarschaft": {
-          "title": "Nachbarschaftsstreit",
-          "text": "Lärm, Grenzen oder Stellplätze: medipact moderiert die Klärung, bevor aus Ärger eine jahrelange Fehde wird."
-        },
-        "erbschaft": {
-          "title": "Erbe & Familie",
-          "text": "Erbstreitigkeiten belasten Familien oft länger als das Erbe selbst wert ist. Medipact hilft, eine Lösung zu finden, mit der alle weiterleben können."
-        },
-        "geschaeft": {
-          "title": "Unternehmen & ODR",
-          "text": "Konflikte im Team, unter Gesellschaftern, mit Partnern oder Kunden? Online Dispute Resolution (ODR) klärt geschäftliche Dispute digital, vertraulich und nervenschonender als jedes Gerichtsverfahren."
-        }
-      }
-    },
     "logbuch": {
       "badge": "Neu & dauerhaft kostenlos",
       "titleLine1": "Noch nicht bereit für eine Mediation?",

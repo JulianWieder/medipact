@@ -6,7 +6,6 @@ import { NumberedSteps, type NumberedStep } from "@/app/components/ui/NumberedSt
 import { StepExplorer } from "@/app/components/ui/StepExplorer";
 import { HeroScrollPin } from "@/app/components/HeroScrollPin";
 import { ThemenTabs } from "@/app/components/ThemenTabs";
-import { EmpfehlungenGrid } from "@/app/components/EmpfehlungenGrid";
 import { DidYouKnowSection, type DidYouKnowFact } from "@/app/components/ui/DidYouKnowSection";
 import { ErsteHilfeBox } from "@/app/components/ErsteHilfeBox";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
@@ -402,8 +401,6 @@ export default async function MedipactLanding({
         <ZweiWelten />
 
         <ThemenTabs />
-
-        <EmpfehlungenGrid />
 
         <QuickCheck />
 
