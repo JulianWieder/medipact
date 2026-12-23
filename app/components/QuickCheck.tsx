@@ -66,8 +66,10 @@ export default function QuickCheck() {
     const yes = normalized.filter((a) => a === "yes").length;
     const no = normalized.filter((a) => a === "no").length;
 
-    if (no >= 1) return "not_suitable";
-    if (yes >= 4) return "suitable";
+    // Erst ab zwei Nein: ein einzelnes heißt nur "noch unklar", sonst
+    // schickt der Check Mediationsfälle zu früh zum Anwalt.
+    if (no >= 2) return "not_suitable";
+    if (no === 0 && yes >= 4) return "suitable";
     return "unclear";
   }
 
