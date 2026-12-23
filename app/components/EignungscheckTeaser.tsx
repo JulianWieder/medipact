@@ -5,12 +5,11 @@ import {
 } from "@/app/content/eignungscheck";
 
 /**
- * Werbe-Band für den kostenlosen Kurz-Check (/eignungscheck). Startseite,
- * /konflikte, /preise, /konflikte/nachbarschaft und /verbraucher.
+ * Werbe-Band für den kostenlosen Kurz-Check (/eignungscheck): /preise,
+ * /konflikte/nachbarschaft, /verbraucher u. a. Auf der Startseite und
+ * /konflikte verweist stattdessen der QuickCheck dorthin.
  *
- * Texte: app/content/eignungscheck.ts (Deutsch), auf der Startseite für
- * andere Sprachen aus messages/*.json unter home.eignungscheck. Die
- * Ampel-Punkte sind Deko und nehmen das Ergebnis des Checks vorweg.
+ * Texte: app/content/eignungscheck.ts . Die Ampel-Punkte sind Deko und nehmen das Ergebnis des Checks vorweg.
  *
  * `href`/`nebenlink`: /preise bewirbt stattdessen den Paar-Check
  * (paarcheckTeaserDe) und nennt den kostenlosen Kurz-Check nur klein.

@@ -14,11 +14,6 @@ import LogbuchSection from "@/app/components/LogbuchSection";
 import KampagnenKarussell from "@/app/components/KampagnenKarussell";
 import ZweiWelten from "@/app/components/ZweiWelten";
 import OutcomeWand from "@/app/components/OutcomeWand";
-import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
-import {
-  eignungscheckTeaserDe,
-  type EignungscheckTeaserInhalt,
-} from "@/app/content/eignungscheck";
 import { StarterpaketSection } from "@/app/components/StarterpaketSection";
 import { starterpaketInhaltDe, type StarterpaketInhalt } from "@/app/content/starterpaket";
 import { FootnoteList, FootnoteRef, type FootnoteItem } from "@/app/components/ui/Footnote";
@@ -287,12 +282,6 @@ export default async function MedipactLanding({
     locale === routing.defaultLocale
       ? starterpaketInhaltDe
       : (t.raw("starter") as StarterpaketInhalt);
-  // Eignungscheck-Teaser: Deutsch aus app/content/eignungscheck.ts, andere
-  // Sprachen aus home.eignungscheck (wie beim Starterpaket).
-  const eignungscheck =
-    locale === routing.defaultLocale
-      ? eignungscheckTeaserDe
-      : (t.raw("eignungscheck") as EignungscheckTeaserInhalt);
   const didYouKnowFacts = t.has("didYouKnowFacts")
     ? (t.raw("didYouKnowFacts") as DidYouKnowFact[])
     : undefined;
@@ -355,8 +344,10 @@ export default async function MedipactLanding({
             festlegen (lib/mediatorVermittlung.ts). Hero verlinkt hierher. */}
         <StarterpaketSection inhalt={starterpaket} />
 
-        {/* Kostenloser Kurz-Check (03.11.2026), Einstieg in den Paar-Check. */}
-        <EignungscheckTeaser inhalt={eignungscheck} />
+        {/* Einziger Check der Startseite (23.12.2026): der Schnell-Check zum
+            sofort Ausfüllen, darunter der Weg zum ausführlichen
+            Eignungscheck. Vorher standen beide getrennt auf der Seite. */}
+        <QuickCheck />
 
         {/* Suche nach Schwerpunkt + PLZ/Ort → /suche (Ergebnisse statt
             direkt Registrierung). Nur Deutsch, wie Verzeichnis und /suche. */}
@@ -401,8 +392,6 @@ export default async function MedipactLanding({
         <ZweiWelten />
 
         <ThemenTabs />
-
-        <QuickCheck />
 
         <LogbuchSection />
 

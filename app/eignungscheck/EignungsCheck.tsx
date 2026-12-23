@@ -1,5 +1,7 @@
 "use client";
 
+import { ArrowLink } from "@/app/components/ui/ArrowLink";
+import { MANDEXIS_ANWALT_URL } from "@/lib/mandexis";
 import { useState } from "react";
 import Link from "next/link";
 import { CrossfadePanel } from "@/app/components/ui/TabSwitcher";
@@ -179,6 +181,12 @@ function Ergebnis({ antworten, onNeu }: { antworten: CheckAntwort[]; onNeu: () =
                 <li key={r.titel} className="rounded-2xl border border-neutral-200 p-5">
                   <div className="font-semibold text-neutral-900">{r.titel}</div>
                   <p className="mt-2 text-sm leading-6 text-neutral-600">{r.text}</p>
+                  {/* Nie bei Gewalt/Angst (ausschluss): dort kein eigenes Angebot. */}
+                  {!ausschluss && r.anwalt && (
+                    <ArrowLink href={MANDEXIS_ANWALT_URL} className="mt-3 text-sm">
+                      Anwalt finden bei mandexis
+                    </ArrowLink>
+                  )}
                 </li>
               ))}
             </ul>

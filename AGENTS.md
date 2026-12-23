@@ -125,8 +125,12 @@ Zwei Regeln beim Einsatz:
 Kostenloser Kurz-Check nach Glasl, Einstieg in den Paar-Check (kerno, Typ
 `eignungscheck`). Fragen, Ampel-Logik, Preise und Teaser-Texte stehen
 zentral in `app/content/eignungscheck.ts`; beworben wird er über
-`EignungscheckTeaser` (Startseite, /konflikte, /preise, nachbarschaft,
-verbraucher). Antworten bleiben im Browser — kein fetch, kein Storage,
+`EignungscheckTeaser` (/preise, nachbarschaft, verbraucher). Auf der
+Startseite und /konflikte steht stattdessen nur der `QuickCheck` mit Verweis
+auf /eignungscheck; auch dort bei Drohungen/Angst (auch „Unsicher“) kein
+Angebot, nur Hilfetelefone. Bei harten Konflikten OHNE Drohungen/Angst
+verlinken beide Checks die Anwaltsvermittlung von mandexis
+(`lib/mandexis.ts`). Antworten bleiben im Browser — kein fetch, kein Storage,
 kein Tracking mit Inhalt; das steht so auf der Seite und in der FAQ. Bei
 Gewalt/Angst nie ein Angebot (nur Hilfetelefone + Alternativen). Bei Rot
 ohne Gewalt/Angst (Stufe 7–8): Alternativen plus Paar-Check als

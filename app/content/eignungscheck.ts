@@ -190,10 +190,12 @@ export const paarcheckBeiRot = {
     "Auch der Paar-Check ist keine Garantie: Er sagt nicht sicher voraus, dass eine Mediation gelingt – und auch nicht, dass sie scheitert. Er ist eine bessere Grundlage für die Entscheidung, nicht die Entscheidung selbst.",
 };
 
-/** Empfehlung bei Rot – bewusst ohne Verkaufs-CTA. */
-export const rotEmpfehlungen = [
+/** Empfehlung bei Rot – ohne Verkaufs-CTA, nur Textlink zur Anwaltssuche. */
+export const rotEmpfehlungen: { titel: string; text: string; anwalt?: boolean }[] = [
   {
     titel: "Anwaltliche Beratung",
+    /** Link zu mandexis, nur ohne Gewalt/Angst (EignungsCheck.tsx). */
+    anwalt: true,
     text: "Klärt Ihre Rechte und was Sie jetzt sichern sollten. Bei geringem Einkommen über Beratungshilfe beim Amtsgericht.",
   },
   {
@@ -323,7 +325,7 @@ export const eignungscheckFaqs = [
   },
 ];
 
-/** Teaser-Texte (Startseite, /konflikte, /preise, Konflikt-Seiten). */
+/** Teaser-Texte (/preise, Konflikt-Seiten). */
 export type EignungscheckTeaserInhalt = {
   eyebrow: string;
   title: string;

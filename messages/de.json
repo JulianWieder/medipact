@@ -488,6 +488,32 @@
     "privacyLink": "Datenschutzerklärung."
   },
   "quickCheck": {
+    "lawyer": {
+      "text": "Wenn die Fronten verhärtet sind, hilft oft zuerst anwaltlicher Rat. Bei mandexis, unserem Schwesterangebot, schildern Sie Ihr Anliegen anonym und vergleichen Angebote von Kanzleien.",
+      "cta": "Anwalt finden bei mandexis"
+    },
+    "danger": {
+      "title": "Zuerst geht es um Ihre Sicherheit",
+      "text": "Bei Drohungen oder Angst ist Mediation nicht der richtige Weg. Diese Stellen helfen sofort und vertraulich:",
+      "phones": {
+        "110": {
+          "label": "Notruf",
+          "text": "bei akuter Gefahr"
+        },
+        "116016": {
+          "label": "Hilfetelefon Gewalt gegen Frauen",
+          "text": "rund um die Uhr, kostenlos, anonym"
+        },
+        "08001239900": {
+          "label": "Hilfetelefon Gewalt an Männern",
+          "text": "kostenlos, anonym"
+        }
+      }
+    },
+    "more": {
+      "text": "Sie wollen es genauer wissen? Der ausführliche Check zeigt mit 8 Fragen, wie weit Ihr Konflikt eskaliert ist und welcher Weg jetzt passt. Kostenlos und ohne Anmeldung.",
+      "cta": "Zum ausführlichen Eignungscheck"
+    },
     "eyebrow": "Schnell-Check",
     "title": "Ist Mediation für Ihre Situation geeignet?",
     "questions": [

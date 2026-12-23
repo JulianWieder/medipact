@@ -4,6 +4,9 @@ import { useState } from "react";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
+import { ArrowLink } from "@/app/components/ui/ArrowLink";
+import { MANDEXIS_ANWALT_URL } from "@/lib/mandexis";
+import { hilfetelefone } from "@/app/content/eignungscheck";
 
 type Answer = "yes" | "maybe" | "no";
 
@@ -22,8 +25,17 @@ type Question = {
 //   6. Red-Flag-Frage, direkt gestellt statt verharmlost.
 //
 // Bei Red-Flag-Fragen ist "Ja" das negative Signal – wird intern umgedreht.
-const INVERTED_QUESTIONS = new Set([5]);
+const GEFAHR_FRAGE = 5;
+const INVERTED_QUESTIONS = new Set([GEFAHR_FRAGE]);
 
+/**
+ * Schnell-Check auf der Startseite und /konflikte, darunter der Verweis auf
+ * den ausführlichen Check (/eignungscheck). Auf diesen Seiten keinen
+ * EignungscheckTeaser daneben setzen.
+ *
+ * Bei Drohungen/Angst gilt dieselbe Regel wie im Eignungscheck: kein
+ * Angebot, nur Hilfetelefone. Auch "Unsicher" zählt hier als Warnzeichen.
+ */
 export default function QuickCheck() {
   const t = useTranslations("quickCheck");
   const questions = t.raw("questions") as Question[];
@@ -63,6 +75,7 @@ export default function QuickCheck() {
   const currentQuestion = questions[step];
 
   const done = step >= questions.length;
+  const gefahr = done && answers[GEFAHR_FRAGE] !== "no";
   const options: { value: Answer; label: string }[] = [
     { value: "yes", label: t("yes") },
     { value: "maybe", label: t("maybe") },
@@ -101,7 +114,34 @@ export default function QuickCheck() {
               aria-live="polite"
               className="flex flex-1 flex-col items-center justify-center"
             >
-              {done ? (
+              {gefahr ? (
+                <motion.div key="gefahr" {...enter} className="w-full">
+                  <p className="text-xl font-semibold leading-8 text-neutral-900 sm:text-2xl">
+                    {t("danger.title")}
+                  </p>
+                  <p className="mx-auto mt-3 max-w-xl leading-7 text-neutral-700">
+                    {t("danger.text")}
+                  </p>
+                  <ul className="mt-6 grid gap-3 text-left sm:grid-cols-3">
+                    {hilfetelefone.map(({ tel, nummer }) => (
+                      <li key={tel} className="rounded-2xl bg-red-50 p-4">
+                        <div className="text-sm font-semibold text-neutral-700">
+                          {t(`danger.phones.${tel}.label`)}
+                        </div>
+                        <a
+                          href={`tel:${tel}`}
+                          className="mt-1 block whitespace-nowrap text-xl font-black text-red-800 hover:underline"
+                        >
+                          {nummer}
+                        </a>
+                        <div className="mt-1 text-sm text-neutral-600">
+                          {t(`danger.phones.${tel}.text`)}
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </motion.div>
+              ) : done ? (
                 <motion.p
                   key="result"
                   {...enter}
@@ -124,11 +164,23 @@ export default function QuickCheck() {
               )}
             </div>
 
-            {done ? (
+            {gefahr ? null : done ? (
               <div className="mt-8">
-                <Link href="/kontakt" className={`btn ${outcome.button}`}>
-                  {t(`${outcome.key}.cta`)}
-                </Link>
+                {result === "not_suitable" && (
+                  <p className="mx-auto mb-6 max-w-xl leading-7 text-neutral-700">
+                    {t("lawyer.text")}
+                  </p>
+                )}
+                <div className="flex flex-wrap justify-center gap-3">
+                  {result === "not_suitable" && (
+                    <a href={MANDEXIS_ANWALT_URL} className="btn btn-primary">
+                      {t("lawyer.cta")}
+                    </a>
+                  )}
+                  <Link href="/kontakt" className={`btn ${outcome.button}`}>
+                    {t(`${outcome.key}.cta`)}
+                  </Link>
+                </div>
               </div>
             ) : (
               <div className="mt-8 grid grid-cols-3 gap-2 sm:gap-4">
@@ -162,6 +214,15 @@ export default function QuickCheck() {
             </div>
           </div>
         </div>
+
+        {!gefahr && (
+          <div className="mt-8">
+            <p className="mx-auto max-w-xl leading-7 text-neutral-700">{t("more.text")}</p>
+            <ArrowLink href="/eignungscheck" className="mt-3">
+              {t("more.cta")}
+            </ArrowLink>
+          </div>
+        )}
       </div>
     </section>
   );

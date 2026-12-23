@@ -480,13 +480,6 @@
     "processLink": "How medipact works",
     "processLinkEinigung": "Why this works at a fixed price",
     "processLinkPersoenlich": "Prefer a mediator? Start digitally, continue in person",
-    "eignungscheck": {
-      "eyebrow": "Free quick check",
-      "title": "Is mediation right for your conflict?",
-      "text": "8 questions based on Glasl's conflict escalation model. You get a traffic light showing how far your conflict has escalated and which path fits now. The check is in German.",
-      "cta": "Start the check",
-      "hinweis": "No sign-up · answers stay in your browser"
-    },
     "starter": {
       "eyebrow": "Digital starter package · €189 per case",
       "title": "First understand how mediation works.",
@@ -719,6 +712,32 @@
     "privacyLink": "privacy policy."
   },
   "quickCheck": {
+    "lawyer": {
+      "text": "When positions have hardened, legal advice is often the better first step. At mandexis, our sister service, you describe your case anonymously and compare offers from law firms (in German).",
+      "cta": "Find a lawyer at mandexis"
+    },
+    "danger": {
+      "title": "Your safety comes first",
+      "text": "Where there are threats or fear, mediation is not the right path. These services in Germany help immediately and confidentially:",
+      "phones": {
+        "110": {
+          "label": "Police emergency",
+          "text": "if you are in immediate danger"
+        },
+        "116016": {
+          "label": "Violence against women helpline",
+          "text": "around the clock, free, anonymous"
+        },
+        "08001239900": {
+          "label": "Violence against men helpline",
+          "text": "free, anonymous"
+        }
+      }
+    },
+    "more": {
+      "text": "Want to know more? The full check uses 8 questions to show how far your conflict has escalated and which path fits now. Free, no sign-up, in German.",
+      "cta": "Go to the full check"
+    },
     "eyebrow": "Quick check",
     "title": "Is mediation right for your situation?",
     "questions": [
