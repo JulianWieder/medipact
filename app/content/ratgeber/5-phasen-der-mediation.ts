@@ -24,7 +24,7 @@ export const article: RatgeberArticle = {
   description:
     "Wie läuft eine Mediation ab? Die 5 Phasen nach Besemer von der Einleitung bis zur Vereinbarung – Ziel und Leitfrage je Phase, plus das 7-Phasen-Modell.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-29",
+  updated: "2026-12-25",
   intro:
     "Die 5 Phasen der Mediation sind der Standard-Ablauf jedes Mediationsverfahrens: Einleitung, Themensammlung, Interessenklärung, Lösungssuche und Abschlussvereinbarung. Zählt man Vorbereitung und Umsetzung dazu, ergibt sich das ausführlichere 7-Phasen-Modell – gemeint ist derselbe Prozess. Dieser Ablauf gibt dem Gespräch Struktur und sorgt dafür, dass am Ende eine tragfähige Lösung steht statt eines neuen Streits.",
   blocks: [
@@ -240,7 +240,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Das Prinzip belohnt die Einigung: Wählen beide Seiten drei der fünf vorgeschlagenen Lösungen aus und einigen sich darauf, erhalten sie 15 % des Preises als Cashback zurück – ein klarer Anreiz für genau das, worauf es ankommt: gemeinsam eine Lösung zu finden.",
+      text: "Für Leserinnen und Leser dieses Artikels: Mit dem Code RATGEBER15 erhalten Sie 15 % Rabatt auf Ihren Anteil. Geben Sie ihn beim Freischalten Ihres Falls im Feld „Rabattcode“ ein. Zusatzleistungen sind ausgenommen, ohne Code gilt der reguläre Preis.",
     },
   ],
   faq: [
