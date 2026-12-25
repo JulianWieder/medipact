@@ -240,7 +240,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Für Leserinnen und Leser dieses Artikels: Mit dem Code RATGEBER15 erhalten Sie 15 % Rabatt auf Ihren Anteil. Geben Sie ihn beim Freischalten Ihres Falls im Feld „Rabattcode“ ein. Zusatzleistungen sind ausgenommen, ohne Code gilt der reguläre Preis.",
+      text: "Für Leserinnen und Leser dieses Artikels: Haben Sie in Ihrer Mediation bei medipact einer Lösung zugestimmt und sich mit der anderen Seite geeinigt, erstatten wir Ihnen mit dem Code RATGEBER15 15 % Ihres Anteils. Der Code gilt erst nach der Einigung, nicht beim Bezahlen: Schreiben Sie uns dann über die [Kontaktseite](/kontakt) und nennen Sie den Code. Zusatzleistungen sind ausgenommen, ohne Einigung gibt es keine Erstattung.",
     },
   ],
   faq: [
