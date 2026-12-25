@@ -13,7 +13,7 @@ export const article: RatgeberArticle = {
   description:
     "Der Streit eskaliert gerade? 3 Regeln für jetzt: nichts Unumkehrbares tun, sofort dokumentieren, nicht verbreitern – plus Checkliste für 48 Stunden.",
   eyebrow: "Ratgeber · Mediation",
-  updated: "2026-11-29",
+  updated: "2026-12-25",
   intro:
     "Eine wütende E-Mail, ein eskaliertes Gespräch im Treppenhaus, eine Drohung mit dem Anwalt: In der akuten Konfliktlage entscheidet sich oft, ob ein Streit lösbar bleibt oder dauerhaft vergiftet wird. Die gute Nachricht: Die ersten 48 Stunden folgen einfachen Regeln. Dieser Ratgeber zeigt, was jetzt hilft – und welche verständlichen Impulse Sie teuer zu stehen kommen können.",
   kurz:
@@ -81,11 +81,11 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Wann Sie Hilfe von außen holen sollten" },
     {
       type: "paragraph",
-      text: "Nicht jeder akute Streit braucht Dritte. Aber es gibt klare Signale: Sie reden nur noch schriftlich miteinander, jedes Gespräch eskaliert nach Minuten, es stehen Drohungen im Raum, oder der Konflikt kostet Sie Schlaf und Gesundheit. Dann ist eine Mediation meist der schnellste und günstigste Weg – gerade weil sie früh ansetzt, bevor Positionen zementiert sind. Ihre Dokumentation aus den ersten Tagen gibt dem Verfahren einen sauberen Start.",
+      text: "Nicht jeder akute Streit braucht Dritte. Aber es gibt klare Signale: Sie reden nur noch schriftlich miteinander, jedes Gespräch eskaliert nach Minuten, oder der Konflikt kostet Sie Schlaf und Gesundheit. Dann ist eine Mediation meist der schnellste und günstigste Weg – gerade weil sie früh ansetzt, bevor Positionen zementiert sind. Ihre Dokumentation aus den ersten Tagen gibt dem Verfahren einen sauberen Start.",
     },
     {
       type: "paragraph",
-      text: "Bei Gewalt oder Bedrohung gilt das alles nicht: Dann geht Ihre Sicherheit vor – holen Sie sofort Hilfe (im Notfall die Polizei).",
+      text: "Bei Gewalt, Drohungen oder Angst gilt das alles nicht, auch eine Mediation ist dann nicht der richtige Weg. Ihre Sicherheit geht vor: Holen Sie sofort Hilfe, im Notfall bei der Polizei unter 110.",
     },
     {
       type: "cta",
@@ -107,7 +107,7 @@ export const article: RatgeberArticle = {
     {
       question: "Wann brauche ich bei einem akuten Konflikt Hilfe von außen?",
       answer:
-        "Wenn Gespräche regelmäßig eskalieren, nur noch schriftlich kommuniziert wird, Drohungen im Raum stehen oder der Streit Ihre Gesundheit angreift. Dann ist eine früh angesetzte Mediation meist der schnellste Weg zurück zu einer Lösung.",
+        "Wenn Gespräche regelmäßig eskalieren, nur noch schriftlich kommuniziert wird oder der Streit Ihre Gesundheit angreift. Dann ist eine früh angesetzte Mediation meist der schnellste Weg zurück zu einer Lösung. Werden Sie bedroht oder haben Sie Angst, ist Mediation nicht der richtige Weg: Holen Sie zuerst Hilfe, im Notfall unter 110.",
     },
     {
       question: "Warum ist Dokumentation im akuten Konflikt so wichtig?",
