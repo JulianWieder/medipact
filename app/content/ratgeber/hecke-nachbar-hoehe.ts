@@ -141,7 +141,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Kostenrisiko vergleichen: Gericht oder Einigung?",
+      text: "Kosten vergleichen: Gericht oder Einigung",
       href: "/kostenrechner?art=nachbarschaft",
     },
     {

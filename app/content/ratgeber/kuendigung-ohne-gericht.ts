@@ -70,7 +70,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Arbeits- und Trennungskonflikte mit medipact klären",
+      text: "Konflikt am Arbeitsplatz klären",
       href: "/konflikte/odr",
     },
   ],

@@ -253,7 +253,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Elternvereinbarung ohne neues Verfahren – Online-Mediation ab 399 € pro Partei",
+      text: "Elternvereinbarung klären – ab 399 € pro Partei",
       href: "/scheidungsmediation",
     },
   ],

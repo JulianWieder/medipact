@@ -70,7 +70,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Trennung fair regeln - so hilft medipact bei Trennung und Scheidung",
+      text: "Trennung fair regeln",
       href: "/scheidungsmediation",
     },
   ],

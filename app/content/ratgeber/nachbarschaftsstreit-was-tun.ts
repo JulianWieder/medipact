@@ -129,7 +129,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Vorfälle kostenlos festhalten – im Konflikt-Logbuch",
+      text: "Vorfälle kostenlos festhalten",
       href: "/konflikt-logbuch",
     },
     {
@@ -193,7 +193,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Nachbarschaftsmediation: geführtes Verfahren für 49 € pro Partei",
+      text: "Nachbarschaftsstreit klären – 49 € pro Partei",
       href: "/konflikte/nachbarschaft",
     },
   ],

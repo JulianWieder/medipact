@@ -135,7 +135,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Pflichtteil klären, ohne zu klagen – Online-Mediation für 399 € pro Fall",
+      text: "Pflichtteil ohne Klage klären – 399 € pro Fall",
       href: "/konflikte/erbschaft",
     },
   ],

@@ -134,7 +134,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Scheidung gemeinsam regeln - so begleitet medipact euch dabei",
+      text: "Scheidung gemeinsam regeln",
       href: "/scheidungsmediation",
     },
   ],

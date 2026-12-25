@@ -232,7 +232,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Erbstreit strukturiert klären – Online-Mediation für 399 € pro Fall",
+      text: "Erbstreit klären – 399 € pro Fall",
       href: "/konflikte/erbschaft",
     },
   ],

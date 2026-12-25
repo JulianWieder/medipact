@@ -361,7 +361,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Den Verlauf festhalten: Zahlungen, Absprachen, Ablehnungen – im kostenlosen Konflikt-Logbuch",
+      text: "Kostenlos im Konflikt-Logbuch festhalten",
       href: "/konflikt-logbuch",
     },
     { type: "heading", text: "Der Ausweg vor der Versteigerung: Einigung mit Mediation" },
@@ -375,22 +375,22 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Versteigerung oder Einigung? Kosten im Kostenrechner vergleichen",
+      text: "Versteigerung oder Einigung: Kosten vergleichen",
       href: "/kostenrechner",
     },
     {
       type: "cta",
-      text: "Mediator:in finden und im Kennenlerngespräch prüfen, ob es passt",
+      text: "Passende Mediator:in finden",
       href: "/mediator-finden",
     },
     {
       type: "cta",
-      text: "Verfahren starten: Haus, Unterhalt und Vermögen bei Trennung gemeinsam regeln",
+      text: "Haus und Trennung gemeinsam regeln",
       href: "/scheidungsmediation",
     },
     {
       type: "cta",
-      text: "Verfahren starten: das Elternhaus in der Erbengemeinschaft gemeinsam regeln",
+      text: "Elternhaus im Erbe gemeinsam regeln",
       href: "/konflikte/erbschaft",
     },
   ],

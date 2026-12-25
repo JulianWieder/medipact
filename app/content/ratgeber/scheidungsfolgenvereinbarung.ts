@@ -231,7 +231,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Was kostet der Weg über das Gericht? Jetzt vergleichen",
+      text: "Kosten vor Gericht vergleichen",
       href: "/kostenrechner?art=trennung",
     },
     {

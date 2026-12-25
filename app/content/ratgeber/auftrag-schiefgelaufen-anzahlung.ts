@@ -175,7 +175,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Jeder Konflikt hat einen Ausgang. Mit medipact finden Sie ihn gemeinsam, bevor der Vorhang aufgeht.",
+      text: "Streit um den Auftrag gemeinsam klären",
       href: "/konflikte/odr",
     },
   ],

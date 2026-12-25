@@ -133,7 +133,7 @@ export const article: RatgeberArticle = {
       type: "paragraph",
       text: "Konflikte mit Kunden, Lieferanten oder Mitgesellschaftern folgen anderen Regeln als Konflikte im Team; dafür gibt es den Ratgeber zur [Wirtschaftsmediation](/ratgeber/wirtschaftsmediation).",
     },
-    { type: "cta", text: "Konflikte am Arbeitsplatz mit medipact klären", href: "/konflikte/arbeitsplatz" },
+    { type: "cta", text: "Konflikt am Arbeitsplatz klären", href: "/konflikte/arbeitsplatz" },
   ],
   faq: [
     {

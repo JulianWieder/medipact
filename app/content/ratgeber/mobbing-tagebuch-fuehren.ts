@@ -134,7 +134,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Mobbing-Tagebuch kostenlos im Konflikt-Logbuch führen",
+      text: "Mobbing-Tagebuch kostenlos führen",
       href: "/konflikt-logbuch",
     },
   ],

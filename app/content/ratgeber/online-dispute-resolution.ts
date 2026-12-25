@@ -89,7 +89,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Konflikt digital klären – ODR-Verfahren bei medipact ansehen",
+      text: "Online-Verfahren bei medipact ansehen",
       href: "/konflikte/odr",
     },
   ],

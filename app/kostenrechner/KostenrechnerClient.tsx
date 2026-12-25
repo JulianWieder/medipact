@@ -96,7 +96,7 @@ function Unterschied({
   const guenstiger = gericht > mediation;
   const groesster = Math.max(gericht, mediation, 1);
   return (
-    <div className="sticky bottom-3 z-20 mt-6 rounded-2xl bg-accent-800 px-5 py-4 text-white shadow-xl shadow-neutral-900/20 sm:px-8 sm:py-5">
+    <div className="sticky bottom-[calc(0.75rem+var(--cookie-hoehe,0px))] z-20 mt-6 rounded-2xl bg-accent-800 px-5 py-4 text-white shadow-xl shadow-neutral-900/20 sm:px-8 sm:py-5">
       <div className="grid items-center gap-x-10 gap-y-3 sm:grid-cols-[auto_1fr]">
         <div>
           <p className="text-sm font-semibold text-accent-100">
@@ -499,7 +499,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             </>
           ) : (
             <label className="mt-4 block">
-              <span className="text-sm font-medium text-neutral-900">
+              <span className="block text-sm font-medium text-neutral-900">
                 Streitwert in Euro
               </span>
               <input

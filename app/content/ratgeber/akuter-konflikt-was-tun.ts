@@ -89,7 +89,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Jetzt kostenlos dokumentieren: das Konflikt-Logbuch",
+      text: "Kostenlos im Konflikt-Logbuch festhalten",
       href: "/konflikt-logbuch",
     },
   ],

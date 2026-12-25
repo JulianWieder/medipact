@@ -55,7 +55,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Lärm kostenlos dokumentieren – im Konflikt-Logbuch",
+      text: "Lärm kostenlos dokumentieren",
       href: "/konflikt-logbuch",
     },
     {

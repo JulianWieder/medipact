@@ -184,7 +184,7 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
 
       <main className="app-shell pt-[73px]">
         {/* Hero */}
-        <section className="relative overflow-hidden section section-base">
+        <section className="relative overflow-hidden section section-base pb-8 lg:pb-10">
           <div className="absolute inset-0 pointer-events-none">
             <div className="absolute left-[-8rem] top-[-6rem] h-72 w-72 rounded-full bg-accent-100 blur-3xl opacity-60" />
             <div className="absolute right-[-6rem] top-20 h-80 w-80 rounded-full bg-cyan-100 blur-3xl opacity-50" />
@@ -216,7 +216,7 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
         </section>
 
         {/* Artikelinhalt */}
-        <section className="section section-base">
+        <section className="section section-base pt-4 lg:pt-6">
           <div className="container xl:grid xl:grid-cols-[13rem_minmax(0,45rem)_13rem] xl:justify-between">
             {zeigeInhalt && <InhaltAmRand eintraege={kapitel} />}
             <article className="mx-auto w-full max-w-[45rem] min-w-0 xl:col-start-2">

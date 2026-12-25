@@ -73,7 +73,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Kosten für deinen Fall berechnen: Gericht oder Mediation?",
+      text: "Kosten für deinen Fall berechnen",
       href: "/kostenrechner",
     },
     { type: "heading", text: "Was dir vorher niemand sagt: Recht haben ist nicht Recht bekommen" },
@@ -166,7 +166,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Konflikt online lösen – Pakete und Preise ansehen",
+      text: "Pakete und Preise ansehen",
       href: "/preise",
     },
   ],

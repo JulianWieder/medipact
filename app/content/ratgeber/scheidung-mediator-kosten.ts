@@ -285,7 +285,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Trennung strukturiert klären – Online-Mediation ab 399 € pro Partei",
+      text: "Trennung klären – ab 399 € pro Partei",
       href: "/scheidungsmediation",
     },
   ],

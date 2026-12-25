@@ -238,7 +238,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Kostenloses Konflikt-Logbuch anlegen und heute anfangen",
+      text: "Kostenloses Konflikt-Logbuch anlegen",
       href: "/konflikt-logbuch",
     },
   ],

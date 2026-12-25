@@ -138,7 +138,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "WEG-Konflikt klären, bevor angefochten wird – ab 49 € pro Partei",
+      text: "WEG-Konflikt klären – ab 49 € pro Partei",
       href: "/konflikte/nachbarschaft",
     },
   ],

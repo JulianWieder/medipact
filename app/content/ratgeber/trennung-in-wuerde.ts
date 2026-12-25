@@ -126,7 +126,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Trennung fair regeln - so begleitet medipact euch dabei",
+      text: "Trennung fair regeln",
       href: "/scheidungsmediation",
     },
   ],

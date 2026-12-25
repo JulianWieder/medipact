@@ -133,7 +133,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Umgang kostenlos protokollieren – im Konflikt-Logbuch",
+      text: "Umgang kostenlos protokollieren",
       href: "/konflikt-logbuch",
     },
     {
@@ -171,7 +171,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Betreuung und Umgang klären – Online-Mediation ab 399 € pro Partei",
+      text: "Umgang klären – ab 399 € pro Partei",
       href: "/scheidungsmediation",
     },
   ],

@@ -105,7 +105,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Kostenlos beobachten statt abwarten: Konflikt-Logbuch starten",
+      text: "Kostenloses Konflikt-Logbuch starten",
       href: "/konflikt-logbuch",
     },
   ],

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 // /cookies und /datenschutz liegen nicht unter app/[locale]/ – deshalb
 // next/link, nicht der sprachabhängige Link (sonst /en/cookies = 404).
@@ -92,6 +92,7 @@ export function resetCookieConsent() {
 
 export default function CookieConsent() {
   const [visible, setVisible] = useState(false);
+  const banner = useRef<HTMLDivElement>(null);
   const t = useTranslations("cookieConsent");
 
   useEffect(() => {
@@ -108,6 +109,21 @@ export default function CookieConsent() {
       window.removeEventListener("medipact-cookie-consent-reset", handleReset);
   }, []);
 
+  // Höhe des Banners für Elemente, die selbst unten kleben (Kostenrechner).
+  useEffect(() => {
+    const el = banner.current;
+    if (!visible || !el) return;
+    const wurzel = document.documentElement;
+    const beobachter = new ResizeObserver(() =>
+      wurzel.style.setProperty("--cookie-hoehe", `${el.offsetHeight}px`),
+    );
+    beobachter.observe(el);
+    return () => {
+      beobachter.disconnect();
+      wurzel.style.removeProperty("--cookie-hoehe");
+    };
+  }, [visible]);
+
   function setConsent(value: CookieConsentValue) {
     const record: StoredConsent = {
       value,
@@ -123,13 +139,14 @@ export default function CookieConsent() {
 
   return (
     <div
+      ref={banner}
       role="dialog"
       aria-live="polite"
       aria-label={t("ariaLabel")}
-      className="fixed inset-x-0 bottom-0 z-50 px-4 pb-4 sm:px-6 sm:pb-6"
+      className="fixed inset-x-0 bottom-0 z-50 px-3 pb-3 sm:px-6 sm:pb-6"
     >
-      <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl shadow-neutral-900/10 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm leading-relaxed text-neutral-600">
+      <div className="mx-auto flex max-w-3xl flex-col gap-3 rounded-2xl border border-neutral-200 bg-white p-4 sm:gap-6 sm:p-5 shadow-2xl shadow-neutral-900/10 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-xs leading-5 text-neutral-700 sm:text-sm sm:leading-6">
           {t.rich("text", {
             cookiePolicyLink: (chunks) => (
               <Link
@@ -141,18 +158,18 @@ export default function CookieConsent() {
             ),
           })}
         </p>
-        <div className="flex shrink-0 gap-3">
+        <div className="flex shrink-0 gap-2 sm:gap-3">
           <button
             type="button"
             onClick={() => setConsent("declined")}
-            className="inline-flex items-center justify-center rounded-xl border border-neutral-200 bg-white px-4 py-2.5 text-sm font-semibold text-neutral-700 transition hover:bg-neutral-50"
+            className="inline-flex flex-1 items-center justify-center whitespace-nowrap rounded-xl border border-neutral-200 bg-white px-4 py-2.5 text-sm font-semibold text-neutral-700 transition hover:bg-neutral-50"
           >
             {t("declineButton")}
           </button>
           <button
             type="button"
             onClick={() => setConsent("accepted")}
-            className="inline-flex items-center justify-center rounded-xl bg-accent-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-accent-500"
+            className="inline-flex flex-1 items-center justify-center whitespace-nowrap rounded-xl bg-accent-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-accent-500"
           >
             {t("acceptButton")}
           </button>

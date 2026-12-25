@@ -88,7 +88,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Kostenlos festhalten, was passiert – im Konflikt-Logbuch",
+      text: "Kostenlos festhalten, was passiert",
       href: "/konflikt-logbuch",
     },
     { type: "heading", text: "Warum Mediation mit medipact dem Narzissten seine stärksten Waffen nimmt" },
@@ -119,7 +119,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Verhandeln ohne Machtspiele - so schützt dich das strukturierte Verfahren von medipact",
+      text: "So läuft das Verfahren bei medipact",
       href: "/scheidungsmediation",
     },
   ],

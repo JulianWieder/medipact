@@ -94,7 +94,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Den ersten Schritt nicht allein gehen - so begleitet medipact deine Trennung",
+      text: "Trennung mit Begleitung regeln",
       href: "/scheidungsmediation",
     },
   ],

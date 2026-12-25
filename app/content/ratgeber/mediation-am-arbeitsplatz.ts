@@ -138,7 +138,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Konflikte am Arbeitsplatz mit medipact klären",
+      text: "Konflikt am Arbeitsplatz klären",
       href: "/konflikte/arbeitsplatz",
     },
   ],

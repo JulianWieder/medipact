@@ -183,7 +183,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Jeder Konflikt hat einen Ausgang – Nachbarschaftsmediation für 49 € pro Partei",
+      text: "Nachbarschaftsstreit klären – 49 € pro Partei",
       href: "/konflikte/nachbarschaft",
     },
   ],

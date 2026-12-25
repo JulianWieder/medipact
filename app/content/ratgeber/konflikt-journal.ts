@@ -98,7 +98,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Kostenloses Konflikt-Logbuch mit privatem Journal starten",
+      text: "Kostenloses Konflikt-Logbuch starten",
       href: "/konflikt-logbuch",
     },
   ],

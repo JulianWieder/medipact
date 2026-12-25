@@ -61,7 +61,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Prozesskosten und Mediation für Ihren Fall vergleichen",
+      text: "Kosten für Ihren Fall vergleichen",
       href: "/kostenrechner",
     },
     { type: "heading", text: "Was kostet ein Mediator pro Stunde?" },

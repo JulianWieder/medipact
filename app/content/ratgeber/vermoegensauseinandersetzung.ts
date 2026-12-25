@@ -107,7 +107,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "cta",
-      text: "Vermögen fair aufteilen - so begleitet euch medipact durch die Trennung",
+      text: "Vermögen fair aufteilen",
       href: "/scheidungsmediation",
     },
   ],
