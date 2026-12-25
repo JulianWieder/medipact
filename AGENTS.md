@@ -111,6 +111,9 @@ instead of hand-rolling the same markup per call-site:
 - **`themaWahl.ts`** — die in der `ThemenBuehne` gewählte Konfliktart;
   `ThemenTabs` und `OutcomeReihe` folgen ihr. Schlüssel ist der `href` der
   Themenseite. Nur im Speicher, kein Storage, kein Tracking: so lassen.
+- **Zwei Hälften, ein Bild** (`ThemenTabs`): Das Foto liegt schräg geteilt
+  auseinander und fügt sich beim Scrollen und bei jedem Themenwechsel
+  zusammen, die Karten fächern sich aus einem Stapel auf (`weg`/`wechsel`).
 - **Zettel greifen** (`ThemenBuehne`): Loslassen oder Antippen sortiert die
   Zeile ein (`hand`/`zug`). Reines Extra, nichts darf nur darüber erreichbar
   sein. `touch-action: pan-y` lassen, sonst hängt das Scrollen am Handy.
