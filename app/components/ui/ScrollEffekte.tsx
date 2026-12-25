@@ -1,7 +1,8 @@
 "use client";
 
 // Kleine Scroll-Effekte für bestehende Texte auf den Marketing-Seiten:
-// SatzLicht, VonBeidenSeiten, Hereinschieben und Schrittlinie.
+// SatzLicht, VonBeidenSeiten, Hereinschieben, Schrittlinie, Einsortieren und
+// Balken.
 //
 // Gemeinsame Regeln: Das Markup ist immer der fertige Zustand (ohne JS und bei
 // reduzierter Bewegung steht einfach alles da). Bewegt wird direkt am Element
@@ -16,7 +17,7 @@ const sanft = (x: number) => 1 - (1 - x) ** 3;
 
 /** Ruft `zeichne` mit dem Scrollstand 0 → 1 auf. `zeichne` außerhalb der
  *  Komponente definieren, damit die Referenz stabil bleibt. */
-function useScrollWeg(
+export function useScrollWeg(
   ref: RefObject<HTMLElement | null>,
   offset: UseScrollOptions["offset"],
   zeichne: (wurzel: HTMLElement, stand: number) => void,
@@ -132,5 +133,55 @@ export function Schrittlinie({
       </li>
       {children}
     </ol>
+  );
+}
+
+// Lose Lage je Eintrag: x in %, y in % der eigenen Höhe, Drehung in Grad.
+const UNSORTIERT = [[7, 175, -5], [-6, -70, 4], [5, -125, -4]] as const;
+
+function zeichneEinsortieren(wurzel: HTMLElement, stand: number) {
+  wurzel.querySelectorAll<HTMLElement>("li").forEach((el, i) => {
+    const [x, y, d] = UNSORTIERT[i % 3];
+    const r = 1 - sanft(begrenzt((stand - i * 0.15) / 0.5));
+    el.style.transform = `translate(${x * r}%, ${y * r}%) rotate(${d * r}deg)`;
+  });
+  const schluss = wurzel.querySelector<HTMLElement>("[data-schluss]");
+  if (schluss) schluss.style.opacity = String(begrenzt((stand - 0.8) / 0.2));
+}
+
+/** Eine kurze Liste liegt durcheinander und rutscht beim Scrollen in ihre
+ *  Reihenfolge; ein Element mit `data-schluss` erscheint zuletzt. */
+export function Einsortieren({ children, className }: { children: ReactNode; className?: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useScrollWeg(ref, ["start 0.8", "start 0.3"], zeichneEinsortieren);
+  return (
+    <div ref={ref} className={className}>
+      {children}
+    </div>
+  );
+}
+
+function zeichneBalken(wurzel: HTMLElement, stand: number) {
+  wurzel.style.transform = `scaleX(${sanft(stand)})`;
+}
+
+/** Vergleichsbalken, `anteil` 0 → 1 vom größten Wert. Wächst beim Scrollen
+ *  herein und folgt danach weich jeder neuen Zahl. Nur Dekoration: Der Betrag
+ *  steht immer als Text daneben. */
+export function Balken({ anteil, className }: { anteil: number; className: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useScrollWeg(ref, ["start 1", "start 0.88"], zeichneBalken);
+  return (
+    <div aria-hidden="true" className="mt-3 h-2.5 overflow-hidden rounded-full bg-neutral-900/10">
+      <div ref={ref} className="h-full origin-left">
+        <div
+          className={clsx(
+            "h-full origin-left rounded-full transition-transform duration-500 motion-reduce:transition-none",
+            className,
+          )}
+          style={{ transform: `scaleX(${begrenzt(anteil)})` }}
+        />
+      </div>
+    </div>
   );
 }

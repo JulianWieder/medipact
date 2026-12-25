@@ -13,12 +13,13 @@
 // Anführungszeichen lassen. Unter „geordnet" stehen nur Themen, keine
 // Lösungen oder Rechtsauskünfte (RDG).
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type PointerEvent } from "react";
 import clsx from "clsx";
 import { animate, useInView, useMotionValue, useMotionValueEvent, useScroll, useSpring } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { ScrollPinFrame, usePinActive, useScrollPin } from "@/app/components/ui/ScrollPinSection";
+import { themaWaehlen } from "@/app/components/themaWahl";
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import stil from "./ThemenBuehne.module.css";
 
@@ -51,22 +52,26 @@ const einrasten = (p: number) => 1 + 2.4 * (p - 1) ** 3 + 1.4 * (p - 1) ** 2;
 /** Setzt ein Teil auf den Stand e (0 lose, 1 geordnet). Erst kommt das Blatt,
  *  dann ein Thema nach dem anderen: Zettel rasten ein, das Thema springt auf,
  *  die Klammer verbindet beide Seiten, darunter steht, worum es geht.
+ *  `hand` ist der Stand der Zeilen, die jemand selbst einsortiert hat, `zug`
+ *  der Versatz eines gerade gezogenen Zettels in px.
  *  `anlauf` hält nur die Zeilen zurück (Themenwechsel), nicht das Blatt.
  *  Bewusst direkt am Element und nur transform/opacity: Als CSS-Variable an
  *  der Sektion musste der Browser je Bild die Stile aller vier Themen neu
  *  rechnen, das ruckelte (23.12.2026). */
-function bewegen(el: HTMLElement, e: number, anlauf: number) {
+type Zug = { el: HTMLElement; x: number; y: number };
+function bewegen(el: HTMLElement, e: number, anlauf: number, hand: number[], zug: Zug | null) {
   const { teil, seite, zeile } = el.dataset;
   if (zeile === undefined) {
-    el.style.opacity = String(teilweg(e, 0, 0.22));
+    el.style.opacity = String(Math.max(teilweg(e, 0, 0.22), Math.min(1, Math.max(...hand) * 4)));
     return;
   }
   const n = Number(zeile);
-  const z = teilweg(Math.min(e, anlauf), 0.1 + n * 0.25, 0.5 + n * 0.25);
+  const z = Math.max(hand[n] ?? 0, teilweg(Math.min(e, anlauf), 0.1 + n * 0.25, 0.5 + n * 0.25));
   if (teil === "zettel") {
     const [x, y, d] = LOSE[seite as "a" | "b"][n % 3];
     const r = 1 - einrasten(teilweg(z, 0, 0.7));
-    el.style.transform = `translate(${x * r}cqw, ${y * r}rem) rotate(${d * r}deg)`;
+    const [zx, zy] = zug?.el === el ? [zug.x, zug.y] : [0, 0];
+    el.style.transform = `translate(${zx}px, ${zy}px) translate(${x * r}cqw, ${y * r}rem) rotate(${d * r}deg)`;
   } else if (teil === "thema") {
     const p = teilweg(z, 0.45, 0.8);
     el.style.opacity = String(Math.min(1, p * 2));
@@ -108,17 +113,72 @@ export function ThemenBuehne() {
   // Themenwechsel: Zettel fliegen lose herein und sortieren sich dann von
   // selbst bis zum aktuellen Scrollstand. 1 = kein Anlauf, nur Scrollen.
   const anlauf = useMotionValue(1);
+
+  // Zettel selbst greifen: Loslassen (oder Antippen) sortiert die ganze Zeile
+  // ein. Reines Extra, alle Texte erreicht man auch nur mit Scrollen.
+  const hand = useRef([0, 0, 0]);
+  const zug = useRef<Zug | null>(null);
+  const griff = useRef<{ x: number; y: number } | null>(null);
+  const handLauf = useRef<{ stop: () => void } | null>(null);
   const waehlen = (n: number) => {
     setAktiv(n);
+    themaWaehlen(lagen[n].href);
+    handLauf.current?.stop();
+    hand.current = [0, 0, 0];
+    zug.current = null;
     anlauf.jump(0);
     animate(anlauf, 1, { delay: 0.6, duration: 1.6, ease: "linear" });
   };
 
   const zeichnen = useCallback(() => {
-    for (const el of teile.current) bewegen(el, e.get(), anlauf.get());
+    for (const el of teile.current) bewegen(el, e.get(), anlauf.get(), hand.current, zug.current);
   }, [e, anlauf]);
   const folgen = () => {
     if (teile.current.length) e.set(stand());
+  };
+  const greifen = (ev: PointerEvent<HTMLElement>) => {
+    const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-teil="zettel"]');
+    if (!el || ev.button !== 0 || !teile.current.includes(el)) return;
+    if (zug.current) zug.current.el.style.zIndex = "";
+    // Lief noch eine Zeile, ist sie jetzt sofort fertig.
+    handLauf.current?.stop();
+    hand.current = hand.current.map((h) => (h > 0 ? 1 : 0));
+    el.setPointerCapture(ev.pointerId);
+    el.style.zIndex = "5";
+    griff.current = { x: ev.clientX, y: ev.clientY };
+    zug.current = { el, x: 0, y: 0 };
+    zeichnen();
+  };
+  const ziehen = (ev: PointerEvent<HTMLElement>) => {
+    if (!griff.current || !zug.current) return;
+    zug.current.x = ev.clientX - griff.current.x;
+    zug.current.y = ev.clientY - griff.current.y;
+    zeichnen();
+  };
+  // pointercancel heißt auf dem Handy: Es wurde doch gescrollt. Dann springt
+  // der Zettel nur zurück.
+  const loslassen = (ev: PointerEvent<HTMLElement>) => {
+    const z = zug.current;
+    if (!griff.current || !z) return;
+    griff.current = null;
+    const { x, y } = z;
+    const zeile = Number(z.el.dataset.zeile);
+    const sortieren = ev.type === "pointerup";
+    handLauf.current = animate(0, 1, {
+      duration: sortieren ? 0.9 : 0.3,
+      ease: "linear",
+      onUpdate: (v) => {
+        const rest = (1 - Math.min(1, v * 1.6)) ** 3;
+        z.x = x * rest;
+        z.y = y * rest;
+        if (sortieren) hand.current[zeile] = Math.max(hand.current[zeile], v);
+        zeichnen();
+      },
+      onComplete: () => {
+        z.el.style.zIndex = "";
+        if (zug.current === z) zug.current = null;
+      },
+    });
   };
   useMotionValueEvent(pinWeg, "change", folgen);
   useMotionValueEvent(akteWeg, "change", folgen);
@@ -197,7 +257,14 @@ export function ThemenBuehne() {
           </div>
         </div>
 
-        <div ref={akte} className={stil.akte}>
+        <div
+          ref={akte}
+          className={stil.akte}
+          onPointerDown={greifen}
+          onPointerMove={ziehen}
+          onPointerUp={loslassen}
+          onPointerCancel={loslassen}
+        >
           <div data-teil="ordnung" className={clsx("absolute inset-0 rounded-2xl bg-white shadow-2xl")} />
           <div className={stil.stapel}>
             {lagen.map((l, n) => (

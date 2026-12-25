@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { Einsortieren } from "@/app/components/ui/ScrollEffekte";
 import Icon from "@/app/components/ui/Icon";
 import { LOGBUCH_WEB_URL } from "@/lib/logbuchApp";
 
@@ -49,13 +50,13 @@ export default function LogbuchSection() {
           </div>
 
           {/* Mini-Vorschau: so sieht die Chronologie aus */}
-          <div className="rounded-2xl border border-neutral-200 bg-white p-5 shadow-sm">
+          <Einsortieren className="rounded-2xl border border-neutral-200 bg-white p-5 shadow-sm">
             <p className="text-xs font-semibold uppercase tracking-wide text-neutral-400">
               {t("previewLabel")}
             </p>
             <ul className="mt-3 space-y-3">
               {previewEntries.map((e) => (
-                <li key={e.text} className="flex items-start gap-3 rounded-xl border border-neutral-100 bg-neutral-50/60 p-3">
+                <li key={e.text} className="flex items-start gap-3 rounded-xl border border-neutral-200 bg-neutral-50 p-3">
                   <span><Icon name={e.icon} size={18} /></span>
                   <span>
                     <span className="block text-xs font-bold text-neutral-800">{e.label}</span>
@@ -64,10 +65,10 @@ export default function LogbuchSection() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 text-center text-[11px] text-neutral-400">
+            <p data-schluss="" className="mt-4 text-center text-xs text-neutral-600">
               {t("previewFooter")}
             </p>
-          </div>
+          </Einsortieren>
 
           {/* Der Block "Web + App per QR-Code" stand bis 13.11.2026 hier. Er
               steht vollstaendig auf /konflikt-logbuch (Link oben); auf der

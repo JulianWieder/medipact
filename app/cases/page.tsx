@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
@@ -124,7 +125,9 @@ function CaseSection({
               className="card group transition hover:-translate-y-1 hover:shadow-md"
             >
               <h3 className="heading-3 group-hover:text-accent-700">
-                {item.title}
+                <ViewTransition name={`fall-${item.slug}`} share="fall" default="none">
+                  <span className="inline-block">{item.title}</span>
+                </ViewTransition>
               </h3>
               <p className="mt-1 text-sm font-medium text-accent-700">
                 {item.titleHighlight}

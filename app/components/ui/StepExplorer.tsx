@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import clsx from "clsx";
 import type { NumberedStep } from "@/app/components/ui/NumberedSteps";
+import { WegeLinien } from "@/app/components/ui/WegeLinien";
 import { handleTabKeys } from "@/app/components/ui/TabSwitcher";
 
 /**
@@ -20,12 +21,16 @@ export function StepExplorer({
   prevLabel,
   nextLabel,
   className,
+  seiten,
 }: {
   steps: NumberedStep[];
   ariaLabel: string;
   prevLabel: string;
   nextLabel: string;
   className?: string;
+  /** Namen beider Seiten: zeichnet darüber zwei Linien, die bis zum letzten
+   *  Schritt zusammenfinden (WegeLinien). */
+  seiten?: [string, string];
 }) {
   const id = useId();
   const [active, setActive] = useState(0);
@@ -35,6 +40,7 @@ export function StepExplorer({
 
   return (
     <div className={className}>
+      {seiten && <WegeLinien anzahl={steps.length} aktiv={active} seiten={seiten} />}
       <div className="relative">
         {/* Linie von Mitte des ersten bis Mitte des letzten Kreises */}
         <div

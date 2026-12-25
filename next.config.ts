@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
   // der uebrigen. Lokal unerheblich.
   experimental: {
     cpus: 1,
+    // Fallkarte auf /cases wächst in die Überschrift der Fallseite
+    // (<ViewTransition name="fall-…">). Browser ohne Unterstützung wechseln
+    // einfach normal.
+    viewTransition: true,
   },
   // Image optimization: Next.js liefert Bilder automatisch als AVIF/WebP
   // und in der zur Viewport-Größe passenden Auflösung aus (die `sizes`-Props

@@ -419,6 +419,7 @@ export default async function MedipactLanding({
               ariaLabel={t("processTitle")}
               prevLabel={t("processPrev")}
               nextLabel={t("processNext")}
+              seiten={[t("kampagnen.seiteA"), t("kampagnen.seiteB")]}
               className="mt-12"
             />
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center sm:gap-x-10">

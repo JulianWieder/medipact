@@ -104,6 +104,18 @@ instead of hand-rolling the same markup per call-site:
   (Ablauflinie wächst mit, Punkte schalten sich ein). Eingebaut in
   `CaseStudyTemplate`, `MarketingPageTemplate` und der Startseite. Das Markup
   ist immer der fertige Zustand, bewegt wird nur per transform/opacity.
+  Dazu `Einsortieren` (Logbuch-Vorschau) und `Balken` (Kostenvergleich in
+  `KostenrechnerHinweis` und im Rechner; der Betrag steht immer als Text dabei).
+- **`WegeLinien.tsx`** — zwei Linien (Sie / die andere Seite), die über den
+  Schritten des `StepExplorer` zusammenfinden; an per Prop `seiten`.
+- **`themaWahl.ts`** — die in der `ThemenBuehne` gewählte Konfliktart;
+  `ThemenTabs` und `OutcomeReihe` folgen ihr. Schlüssel ist der `href` der
+  Themenseite. Nur im Speicher, kein Storage, kein Tracking: so lassen.
+- **Zettel greifen** (`ThemenBuehne`): Loslassen oder Antippen sortiert die
+  Zeile ein (`hand`/`zug`). Reines Extra, nichts darf nur darüber erreichbar
+  sein. `touch-action: pan-y` lassen, sonst hängt das Scrollen am Handy.
+- **View Transition `fall-<slug>`** (`experimental.viewTransition`): Name auf
+  `/cases` wächst in die H1 der Fallseite. Jeder Name nur einmal je Seite.
 
 When adding a similar effect to another page, build a small page-specific
 component on top of these primitives (don't fork their internals) so

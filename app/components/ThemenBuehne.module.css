@@ -52,6 +52,17 @@
 .lage[data-aktiv="true"] .zettel {
   will-change: transform;
 }
+/* Zettel lassen sich greifen; senkrecht wischen scrollt weiter die Seite. */
+@media (prefers-reduced-motion: no-preference) {
+  .zettel {
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+  }
+  .zettel:active {
+    cursor: grabbing;
+  }
+}
 .a {
   --farbe: var(--color-neutral-100);
   --flug: -16rem;

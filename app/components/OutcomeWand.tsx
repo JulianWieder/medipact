@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { OutcomeReihe } from "@/app/components/OutcomeReihe";
 import { Reveal } from "@/app/components/ui/motion";
 import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 
@@ -11,6 +12,16 @@ import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 // Zitat kommt auf Deutsch aus caseStudies (eine Quelle); eine Sprache ohne
 // eigene Fallbeispiele (en) gibt quote/author im Wall-Eintrag mit.
 type WallEntry = { slug: string; label: string; quote?: string; author?: string };
+
+/** Themenseite zum Fall, derselbe Schlüssel wie in themaWahl.ts */
+const themaZu = (slug: string) =>
+  slug.startsWith("trennung")
+    ? "/scheidungsmediation"
+    : slug.startsWith("nachbarschaft")
+      ? "/konflikte/nachbarschaft"
+      : /erb|testament/.test(slug)
+        ? "/konflikte/erbschaft"
+        : "/konflikte/odr";
 
 export default async function OutcomeWand() {
   const t = await getTranslations("home.outcomes");
@@ -36,9 +47,13 @@ export default async function OutcomeWand() {
           <p className="mt-4 text-lg leading-8 text-neutral-300">{t("intro")}</p>
         </div>
 
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {cards.map(({ slug, label, quote }, i) => (
-            <Reveal key={slug + quote.author} delay={(i % 3) * 0.05}>
+        <OutcomeReihe
+          className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
+          karten={cards.map(({ slug, label, quote }, i) => ({
+            key: slug,
+            thema: themaZu(slug),
+            inhalt: (
+            <Reveal className="h-full" delay={(i % 3) * 0.05}>
             <a
               href={`/cases/${slug}`}
               className="group flex h-full flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition duration-300 hover:-translate-y-1 motion-reduce:hover:translate-y-0 hover:border-accent-500/40 hover:bg-white/[0.07]"
@@ -61,8 +76,9 @@ export default async function OutcomeWand() {
               </footer>
             </a>
             </Reveal>
-          ))}
-        </div>
+            ),
+          }))}
+        />
 
         <div className="mt-10 flex flex-col items-center gap-3 text-center">
           <a

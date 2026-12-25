@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { betragsStufe, trackEvent } from "@/lib/analytics";
 import Link from "next/link";
+import { Balken } from "@/app/components/ui/ScrollEffekte";
 import {
   BEZIEHUNGSPREIS,
   GUTACHTEN_STUNDEN_DEFAULT,
@@ -182,6 +183,8 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
   const mediationGesamt = mediation + (scheidungDanach?.gesamt ?? 0);
   const gescheitert = mediation + gericht.gesamt;
   const ersparnis = gericht.gesamt - mediationGesamt;
+  /** Gemeinsamer Maßstab der drei Vergleichsbalken */
+  const hoechster = Math.max(gericht.gesamt, mediationGesamt, gescheitert, 1);
 
   const zeit = useMemo(
     () => zeithonorar(wert, stundensatz, stunden),
@@ -484,6 +487,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
           <div className="mt-2 text-3xl font-black text-neutral-900">
             {euro(gericht.gesamt)}
           </div>
+          <Balken anteil={gericht.gesamt / hoechster} className="bg-neutral-700" />
           <p className="mt-1 text-xs text-neutral-500">
             {gerichtNotiz}
           </p>
@@ -547,6 +551,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
           <div className="mt-2 text-3xl font-black text-accent-700">
             {euro(mediationGesamt)}
           </div>
+          <Balken anteil={mediationGesamt / hoechster} className="bg-accent-600" />
           <p className="mt-1 text-xs text-neutral-600">
             {istTrennung
               ? "Mediation + einvernehmliche Scheidung"
@@ -629,6 +634,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
           <div className="mt-2 text-3xl font-black text-neutral-700">
             {euro(gescheitert)}
           </div>
+          <Balken anteil={gescheitert / hoechster} className="bg-neutral-400" />
           <p className="mt-1 text-xs text-neutral-500">
             Mediationskosten plus anschließendes Gerichtsverfahren
           </p>

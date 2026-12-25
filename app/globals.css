@@ -620,3 +620,16 @@
 body:has(#cta) .footer-cta {
   display: none;
 }
+
+/* ---------- Seitenwechsel /cases → Fallseite (ViewTransition "fall") ---------- */
+::view-transition-group(.fall) {
+  animation-duration: 450ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

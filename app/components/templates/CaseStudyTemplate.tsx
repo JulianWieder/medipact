@@ -10,7 +10,7 @@ import {
 import { Hereinschieben, Schrittlinie, VonBeidenSeiten } from "@/app/components/ui/ScrollEffekte";
 import { JsonLd } from "@/app/components/JsonLd";
 import Link from "next/link";
-import { ReactNode } from "react";
+import { ReactNode, ViewTransition } from "react";
 
 const BASE_URL = "https://medipact.de";
 
@@ -270,7 +270,9 @@ export function CaseStudyTemplate({
               <div className="eyebrow">{eyebrow}</div>
 
               <h1 className="heading-1 mt-8">
-                {title}
+                <ViewTransition name={`fall-${slug}`} share="fall" default="none">
+                  <span className="inline-block">{title}</span>
+                </ViewTransition>
                 {titleHighlight && (
                   <span className="mt-2 block bg-gradient-to-r from-neutral-800 via-accent-700 to-accent-600 bg-clip-text text-transparent pb-2 leading-[1.15]">
                     {titleHighlight}

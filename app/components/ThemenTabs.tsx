@@ -6,6 +6,7 @@ import { LocaleLink } from "@/app/components/ui/LocaleLink";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { TabSwitcher, CrossfadePanel } from "@/app/components/ui/TabSwitcher";
+import { useThemaWahl } from "@/app/components/themaWahl";
 import { FeatureCard } from "@/app/components/ui/FeatureCard";
 import { trennungPageContent } from "@/app/content/trennungPage";
 import { nachbarschaftPageContent } from "@/app/content/nachbarschaftPage";
@@ -89,6 +90,14 @@ export function ThemenTabs() {
   const t = useTranslations("home.themen");
   const tabMessages = t.raw("tabs") as ThemaMessages[];
   const [active, setActive] = useState(0);
+  // Folgt der Wahl aus der Themenbühne, eigene Klicks bleiben möglich.
+  const wahl = useThemaWahl();
+  const [gefolgt, setGefolgt] = useState(wahl);
+  if (wahl !== gefolgt) {
+    setGefolgt(wahl);
+    const n = themen.findIndex((thema) => thema.href === wahl);
+    if (n >= 0) setActive(n);
+  }
   const tabs = themen.map((thema) => {
     const m = tabMessages.find((tab) => tab.key === thema.key);
     return {

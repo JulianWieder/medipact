@@ -1,6 +1,7 @@
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { Balken } from "@/app/components/ui/ScrollEffekte";
 import {
   euro,
   euroGlatt,
@@ -116,6 +117,7 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
               </dt>
               <dd className="mt-1 text-2xl font-black text-neutral-900">
                 {euroGlatt(gericht.gesamt)}
+                <Balken anteil={gericht.gesamt / Math.max(gericht.gesamt, gesamt)} className="bg-neutral-700" />
               </dd>
               <dd className="mt-1 text-xs leading-5 text-neutral-500">
                 {t(courtNoteKey)}
@@ -128,6 +130,7 @@ export function KostenrechnerHinweis({ art }: { art: Konfliktart }) {
               </dt>
               <dd className="mt-1 text-2xl font-black text-neutral-900">
                 {euroGlatt(gesamt)}
+                <Balken anteil={gesamt / Math.max(gericht.gesamt, gesamt)} className="bg-accent-600" />
               </dd>
               <dd className="mt-1 text-xs leading-5 text-neutral-500">
                 {istTrennung ? t("medipactNoteTrennung") : t("medipactNote")}
