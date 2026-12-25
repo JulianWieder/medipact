@@ -11,6 +11,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-25",
   intro:
     "Der Moment, in dem das Kündigungsschreiben auf dem Tisch liegt, fühlt sich an wie ein Sturz ins Bodenlose. Gestern noch Kollegin, Projektleiter, Teil des Teams – heute eine Personalnummer mit Fristablauf. Was dann beginnt, ist selten ein geordneter Prozess, sondern eine emotionale Achterbahnfahrt: Schock, Wut, Angst, Verhandeln, irgendwann Neuorientierung. Der Reflex heißt oft: Anwalt, Klage, Arbeitsgericht. Dabei gibt es einen Weg, der schneller ist, weniger zerstört und am Ende häufig mehr für beide Seiten herausholt.",
+  kurz:
+    "Abfindung, Zeugnis und Ausstieg lassen sich oft ohne Urteil regeln. Achten Sie aber auf die Frist: Eine Kündigungsschutzklage muss in der Regel innerhalb von drei Wochen nach Zugang der Kündigung eingereicht sein.",
   blocks: [
     { type: "heading", text: "Die Achterbahnfahrt: Was eine Kündigung emotional auslöst" },
     {

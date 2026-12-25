@@ -21,6 +21,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-12",
   intro:
     "Abends steht Frau Hartmann am Schlafzimmerfenster und sieht Rauch aus dem Schornstein nebenan aufsteigen. Ihr Herz schlägt schneller. Ein paar Meter weiter freuen sich zwei Männer über das erste Feuer in ihrem neuen Zuhause. Keiner von ihnen ahnt, dass gerade ein Streit beginnt, der alle drei Jahre kosten wird. Nachbarschaftsstreits fangen fast immer klein an: ein Kamin, ein Zaun, ein paar Büsche. Und irgendwann reden Menschen, die Wand an Wand wohnen, nur noch schriftlich miteinander. Dieser Artikel zeigt, was hinter so einem Streit stecken kann und warum es fast immer einen Ausgang gibt.",
+  kurz:
+    "Sprechen Sie zuerst ruhig an, wann und wo der Rauch stört. Hilft das nicht, klärt der Schornsteinfeger die Fakten. Oft geht es um mehr als den Rauch, und dann hilft eine Mediation eher als eine Klage.",
   blocks: [
     { type: "heading", text: "Die Geschichte der Hartmanns: „Der Rauch zieht in unser Schlafzimmer“" },
     {

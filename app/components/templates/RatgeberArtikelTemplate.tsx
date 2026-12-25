@@ -1,11 +1,11 @@
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { JsonLd } from "@/app/components/JsonLd";
 import type { RatgeberArticle } from "@/app/content/ratgeberArtikel";
 import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
-import { abschnitte, leseMinuten, type Abschnitt } from "@/app/content/ratgeber/lesehilfe";
+import { abschnitte, buttonMitte, leseMinuten, type Abschnitt } from "@/app/content/ratgeber/lesehilfe";
 import { PAARCHECK_URL, paarcheckTeaserDe } from "@/app/content/eignungscheck";
 
 const BASE_URL = "https://medipact.de";
@@ -124,6 +124,7 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
 
   const kapitel = abschnitte(article);
   const idZuBlock = new Map(kapitel.map((k) => [k.index, k.id]));
+  const mitte = buttonMitte(article);
   const zeigeInhalt = kapitel.length >= INHALT_AB;
 
   const articleSchema = {
@@ -219,13 +220,33 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
           <div className="container xl:grid xl:grid-cols-[13rem_minmax(0,45rem)_13rem] xl:justify-between">
             {zeigeInhalt && <InhaltAmRand eintraege={kapitel} />}
             <article className="mx-auto w-full max-w-[45rem] min-w-0 xl:col-start-2">
+              {article.kurz && (
+                <section
+                  aria-labelledby="kurz-gesagt"
+                  className="mb-10 rounded-2xl bg-accent-800 px-6 py-6 text-white sm:px-8 sm:py-7"
+                >
+                  <h2 id="kurz-gesagt" className="text-sm font-bold text-accent-200">
+                    Kurz gesagt
+                  </h2>
+                  <p className="mt-2 text-lg leading-8">{article.kurz}</p>
+                </section>
+              )}
               {zeigeInhalt && <InhaltKlappe eintraege={kapitel} />}
               {article.blocks.map((block, i) => {
                 if (block.type === "heading") {
                   return (
-                    <h2 key={i} id={idZuBlock.get(i)} className="heading-2 mt-12 first:mt-0 scroll-mt-24">
-                      {block.text}
-                    </h2>
+                    <Fragment key={i}>
+                      {mitte?.vor === i && (
+                        <div className="mt-10">
+                          <Link href={mitte.href} className="btn btn-secondary">
+                            {mitte.text}
+                          </Link>
+                        </div>
+                      )}
+                      <h2 id={idZuBlock.get(i)} className="heading-2 mt-12 first:mt-0 scroll-mt-24">
+                        {block.text}
+                      </h2>
+                    </Fragment>
                   );
                 }
                 if (block.type === "paragraph") {

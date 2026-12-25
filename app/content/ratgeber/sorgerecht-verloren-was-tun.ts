@@ -49,6 +49,8 @@ export const article: RatgeberArticle = {
   published: "2026-08-01",
   intro:
     "Es gibt einen Moment, den viele Eltern beschreiben und den kaum jemand vorher kennt: Man hält den Beschluss der zweiten Instanz in der Hand, liest darin, dass beide Eltern gleich geeignet sind – und begreift, dass man trotzdem verloren hat. Kein Fehler, kein Vorwurf, kein Gutachten. Nur eine Regelung, die nun gilt, und ein Satz am Ende: Die Rechtsbeschwerde wird nicht zugelassen. Dieser Text beschreibt, wie es so weit kommt, warum der Rechtsweg in bestimmten Konstellationen strukturell nicht weiterführt und was danach tatsächlich noch geht.",
+  kurz:
+    "Nach der zweiten Instanz ist der normale Rechtsweg meist zu Ende. Ändern lässt sich die Regelung nur noch über § 1696 BGB, und dafür braucht es neue, gewichtige Gründe. Dass die Entscheidung falsch war, reicht nicht.",
   blocks: [
     {
       type: "paragraph",

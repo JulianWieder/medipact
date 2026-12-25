@@ -18,6 +18,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Man hat die Firma zusammen aufgebaut, Nächte durchgearbeitet, den ersten großen Auftrag gefeiert. Jetzt gehen E-Mails nur noch in Kopie an den Anwalt. Oder: Der Lieferant, mit dem man seit zehn Jahren arbeitet, schickt statt eines Anrufs eine Mahnung. Konflikte gehören zum Geschäftsleben – zwischen Gesellschaftern, im Team oder mit Geschäftspartnern. Werden sie nicht gelöst, kosten sie Zeit, Geld und oft die Geschäftsbeziehung. Wirtschaftsmediation bietet einen strukturierten Weg, solche Konflikte schnell, vertraulich und ohne Gericht zu klären.",
+  kurz:
+    "Unternehmen klären einen Streit vertraulich mit einer neutralen Person, statt ihn vor Gericht zu tragen. Das passt besonders, wenn beide weiter zusammenarbeiten wollen, etwa als Gesellschafter oder langjährige Geschäftspartner.",
   blocks: [
     { type: "heading", text: "Was ist Wirtschaftsmediation?" },
     {

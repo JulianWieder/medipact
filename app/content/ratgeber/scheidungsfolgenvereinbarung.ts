@@ -37,6 +37,8 @@ export const article: RatgeberArticle = {
   published: "2026-08-12",
   intro:
     "Eine Scheidungsfolgenvereinbarung – umgangssprachlich Scheidungsvertrag – ist der Vertrag, in dem Sie beide regeln, was nach der Ehe gelten soll: Vermögen, Unterhalt, Versorgungsausgleich, Immobilie, Kinder. Sie ist der Grund, warum manche Scheidungen in drei Monaten erledigt sind und andere über Jahre laufen. Dieser Artikel zeigt, was hineingehört, wann Sie zwingend zum Notar müssen, was das kostet – und an welcher Stelle die eigentlichen Kosten entstehen.",
+  kurz:
+    "Darin regeln Sie beide vor der Scheidung Vermögen, Rente, Unterhalt, Immobilie und Kinder. Die wichtigsten Punkte muss ein Notar beurkunden. Seine Gebühr hängt vom Geschäftswert ab: rund 230 € bei 25.000 €, rund 1.900 € bei 500.000 €, jeweils plus Umsatzsteuer und Auslagen.",
   blocks: [
     {
       type: "paragraph",

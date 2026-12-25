@@ -26,6 +26,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-25",
   intro:
     "Beim Pflichtteil geht es formal um einen Geldanspruch. Tatsächlich geht es fast immer um etwas anderes: um die Frage, warum jemand enterbt oder übergangen wurde, und was das über die Beziehung sagt. Ein Prozess klärt nur den Betrag – und macht den Riss endgültig. Dieser Artikel zeigt, wie sich ein Pflichtteil verhandeln lässt, ohne dass am Ende niemand mehr miteinander spricht.",
+  kurz:
+    "Den Pflichtteil können Sie meist ohne Klage einfordern: erst Auskunft über den Nachlass, dann Bewertung, dann Zahlung, auf Wunsch in Raten. Der Anspruch verjährt, klären Sie die Frist deshalb früh.",
   blocks: [
     {
       type: "heading",

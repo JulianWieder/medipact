@@ -58,6 +58,9 @@ export type RatgeberArticle = {
   noindex?: boolean;
   /** Lead-Absatz oben im Artikel. */
   intro: string;
+  /** „Kurz gesagt": die Antwort auf die Titelfrage in 2–4 kurzen Sätzen, ohne
+   *  Links. Nur, was auch im Artikel steht. Kasten über dem Artikeltext. */
+  kurz?: string;
   blocks: RatgeberBlock[];
   faq: RatgeberFaq[];
   /** Interne Verlinkung ans Ende (andere Artikel/Seiten). */

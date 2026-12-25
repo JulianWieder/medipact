@@ -25,6 +25,8 @@ export const article: RatgeberArticle = {
   published: "2026-12-19",
   intro:
     "Es ist Dienstagabend im Vereinsheim. Zwölf Tänzerinnen und Tänzer stehen in ihren neuen Kostümen vor dem Spiegel. Die Jacken spannen an den Schultern, die Röcke hängen schief. Niemand sagt etwas. Dann zieht die Erste ihren Rock wieder aus und legt ihn auf den Stuhl: „So gehe ich nicht auf die Bühne.“",
+  kurz:
+    "Sprechen Sie früh miteinander, bevor Mahnungen und Anwaltsbriefe folgen. Oft hilft eine Lösung in der Sache mehr als die volle Rückzahlung: Nachbesserung mit festen Terminen, ein Preisnachlass oder geteilte Kosten.",
   blocks: [
     {
       type: "paragraph",

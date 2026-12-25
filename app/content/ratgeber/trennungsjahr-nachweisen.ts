@@ -26,6 +26,8 @@ export const article: RatgeberArticle = {
   published: "2026-07-31",
   intro:
     "Die häufigste Fehlannahme zuerst: Es gibt keine Behörde, bei der man eine Trennung anmeldet. Kein Formular, kein Amt, kein Stempel. Das Trennungsjahr beginnt an dem Tag, an dem Sie tatsächlich getrennt leben – und Sie selbst bestimmen, wie gut dieser Tag später belegbar ist. Dieser Artikel zeigt, worauf es dabei ankommt.",
+  kurz:
+    "Eine Meldung beim Amt gibt es nicht. Am besten halten beide das Trennungsdatum gemeinsam schriftlich fest. Getrennte Konten und getrennte Haushaltsführung helfen zusätzlich, auch wenn beide noch in derselben Wohnung leben.",
   blocks: [
     {
       type: "heading",

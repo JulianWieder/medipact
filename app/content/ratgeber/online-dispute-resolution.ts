@@ -11,6 +11,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Immer mehr Konflikte entstehen digital – und lassen sich auch digital lösen. Online Dispute Resolution (ODR) bezeichnet Verfahren, die Streitigkeiten vollständig über das Internet beilegen: von der Online-Mediation über die Online-Schlichtung bis zur automatisierten Abwicklung tausender gleichartiger Fälle. Dieser Ratgeber erklärt, welche ODR-Verfahren es gibt, wie sie ablaufen und wann sich welches lohnt.",
+  kurz:
+    "ODR heißt: Ein Streit wird vollständig online beigelegt, etwa per Online-Mediation oder Online-Schlichtung. Das lohnt sich vor allem, wenn die Beteiligten weit auseinander wohnen oder nicht an einem Tisch sitzen wollen.",
   blocks: [
     { type: "heading", text: "Was ist Online Dispute Resolution?" },
     {

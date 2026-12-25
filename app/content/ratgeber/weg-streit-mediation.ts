@@ -29,6 +29,8 @@ export const article: RatgeberArticle = {
   updated: "2026-10-31",
   intro:
     "Ein Streit in der Eigentümergemeinschaft hat eine Besonderheit: Er endet nicht, wenn er entschieden ist. Wer eine Beschlussanfechtung gewinnt, wohnt danach weiter im selben Haus wie die überstimmte Mehrheit – und die nächste Eigentümerversammlung kommt bestimmt. Dieser Artikel zeigt, wie sich WEG-Konflikte klären lassen, bevor sie zur Klage werden.",
+  kurz:
+    "Klären Sie den Streit vor der nächsten Eigentümerversammlung und bringen Sie eine abgestimmte Beschlussvorlage mit. Für die Anfechtung eines Beschlusses gelten kurze Fristen, die Sie parallel anwaltlich sichern sollten.",
   blocks: [
     {
       type: "heading",

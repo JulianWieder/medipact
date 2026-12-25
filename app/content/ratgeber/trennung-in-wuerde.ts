@@ -12,6 +12,8 @@ export const article: RatgeberArticle = {
   published: "2026-09-03",
   intro:
     "Niemand steht am Traualtar und denkt: In zwölf Jahren zerlegen wir uns vor Gericht. Ihr habt Ja gesagt, weil ihr es geglaubt habt. Das war keine Naivität, das war Mut - und es ist eine der schönsten Sachen, zu denen Menschen fähig sind. Dieser Artikel handelt davon, wie diese Nähe leise verloren geht, wie man sie oft zurückholen kann, und was zu tun ist, wenn es dafür zu spät ist: nämlich so auseinanderzugehen, dass die guten Jahre gute Jahre bleiben.",
+  kurz:
+    "In Würde trennt ihr euch, wenn ihr Kinder, Wohnung und Geld gemeinsam klärt statt gegeneinander. Antwortet nicht im Affekt und trefft Entscheidungen nicht in nächtlichen Nachrichten.",
   blocks: [
     { type: "heading", text: "Es gab einen Grund, warum ihr Ja gesagt habt" },
     {

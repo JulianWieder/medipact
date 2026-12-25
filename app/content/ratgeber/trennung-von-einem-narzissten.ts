@@ -11,6 +11,8 @@ export const article: RatgeberArticle = {
   updated: "2026-10-15",
   intro:
     "Wenn du dich von einem narzisstischen Partner trennst, endet die Beziehung - aber der Kampf beginnt oft erst richtig. Jede Verhandlung wird zur Bühne, jedes Zugeständnis zur Schwäche erklärt, jede Begegnung kostet dich Tage der Erholung. Dieser Artikel zeigt dir, warum Gespräche mit einem narzisstischen Ex-Partner so aufreibend sind, wie du dich auf Verhandlungen und Gerichtstermine vorbereitest - und warum ein schriftliches, strukturiertes Verfahren dir genau den Schutz gibt, der dir im direkten Schlagabtausch fehlt.",
+  kurz:
+    "Verhandle möglichst schriftlich, setz dir vorher klare Grenzen und halte jede Absprache fest. Auf Provokationen musst du nicht antworten. Bei Gewalt oder Drohungen gilt: zuerst Schutz, keine Mediation.",
   blocks: [
     { type: "heading", text: "Du kennst dieses Gefühl nach jedem Gespräch" },
     {

@@ -16,6 +16,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Eine wütende E-Mail, ein eskaliertes Gespräch im Treppenhaus, eine Drohung mit dem Anwalt: In der akuten Konfliktlage entscheidet sich oft, ob ein Streit lösbar bleibt oder dauerhaft vergiftet wird. Die gute Nachricht: Die ersten 48 Stunden folgen einfachen Regeln. Dieser Ratgeber zeigt, was jetzt hilft – und welche verständlichen Impulse Sie teuer zu stehen kommen können.",
+  kurz:
+    "Antworten Sie nicht sofort. Warten Sie möglichst 24 Stunden, schreiben Sie auf, was passiert ist, und sichern Sie Belege. Laufende Fristen gelten trotzdem weiter. Bei Gewalt oder akuter Gefahr rufen Sie die 110.",
   blocks: [
     { type: "heading", text: "Regel 1: Nichts Unumkehrbares tun" },
     {

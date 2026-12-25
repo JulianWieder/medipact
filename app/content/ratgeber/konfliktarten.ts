@@ -27,6 +27,8 @@ export const article: RatgeberArticle = {
   published: "2026-10-16",
   intro:
     "Konflikte wirken oft chaotisch – dahinter stecken aber wiederkehrende Muster. Die Konfliktforschung unterscheidet sechs zentrale Konfliktarten: Sachkonflikt, Interessenkonflikt, Beziehungskonflikt, Wertekonflikt, Rollenkonflikt und Machtkonflikt. Wer sie erkennt, versteht, warum ein Streit festgefahren ist und welcher Lösungsweg passt.",
+  kurz:
+    "Es gibt sechs Konfliktarten: Sach-, Interessen-, Beziehungs-, Werte-, Rollen- und Machtkonflikte. Meist mischen sie sich. Hinter dem Streit um eine Sache steckt oft ein Problem in der Beziehung, und dort setzt auch die Lösung an.",
   blocks: [
     { type: "heading", text: "Welche Arten von Konflikten gibt es?" },
     {

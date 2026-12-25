@@ -11,6 +11,8 @@ export const article: RatgeberArticle = {
   updated: "2026-07-15",
   intro:
     "Es gibt Sätze, die wiegen mehr als ganze Jahre. „Ich will mich trennen“ ist so einer. Viele tragen ihn monatelang, manchmal jahrelang mit sich herum - unausgesprochen, versteckt hinter einem Alltag, der nach außen völlig in Ordnung aussieht. Dieser Artikel handelt von dem Moment davor: von der Angst, ihn auszusprechen, vom Preis des Schweigens - und davon, wie der erste Schritt aussehen kann, wenn du ihn nicht allein gehen willst.",
+  kurz:
+    "Sag es ruhig, ehrlich und als deine Entscheidung, nicht als Vorwurf. Du musst in diesem Moment nicht alles geklärt haben. Wenn du Angst vor der Reaktion hast, hol dir zuerst Hilfe und sprich nicht allein mit ihm oder ihr.",
   blocks: [
     { type: "heading", text: "Karins Geschichte: „Ich weiß gar nicht mehr, wie sich mein Leben anfühlt“" },
     {

@@ -17,6 +17,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Es gibt diesen Moment, in dem man merkt, dass ein Streit nicht mehr von allein vorbeigeht. Man formuliert nachts Antworten auf Sätze, die tagsüber gefallen sind. Man zuckt, wenn der Name auf dem Display erscheint. Ob Streit im Unternehmen, in der Familie oder mit Geschäftspartnern: Die meisten Konflikte landen entweder gar nicht auf dem Tisch – oder gleich vor Gericht. Zwischen Aussitzen und Prozess gibt es einen dritten Weg: Mediation. Dieser Leitfaden zeigt, wie Mediation als Konfliktlösung funktioniert, für welche Konflikte sie sich eignet und wie die fünf Phasen des Verfahrens ablaufen.",
+  kurz:
+    "Mediation lohnt sich, wenn beide Seiten reden wollen, allein aber nicht weiterkommen. Eine neutrale Person führt durch das Verfahren, entschieden wird gemeinsam. Bei Gewalt oder Drohungen ist sie nicht der richtige Weg.",
   blocks: [
     { type: "heading", text: "Warum Mediation als Weg der Konfliktlösung?" },
     {

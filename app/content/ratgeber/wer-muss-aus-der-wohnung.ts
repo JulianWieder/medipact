@@ -26,6 +26,8 @@ export const article: RatgeberArticle = {
   published: "2026-07-31",
   intro:
     "Die kurze Antwort: erst einmal niemand. Beide Ehegatten dürfen in der gemeinsamen Wohnung bleiben, unabhängig davon, wem sie gehört oder wer im Mietvertrag steht. Wer auszieht, tut das freiwillig – und sollte vorher wissen, was das auslöst. Dieser Artikel erklärt, wann das anders ist und welcher Fehler am häufigsten gemacht wird.",
+  kurz:
+    "Zunächst muss niemand ausziehen, auch nicht, wer weder im Grundbuch noch im Mietvertrag steht. Bei Gewalt oder einer anderen unbilligen Härte kann das Gericht die Wohnung einem Ehegatten allein zuweisen.",
   blocks: [
     {
       type: "callout",

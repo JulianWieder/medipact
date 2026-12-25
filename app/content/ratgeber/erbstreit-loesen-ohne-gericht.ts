@@ -43,6 +43,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-25",
   intro:
     "Ein Erbstreit ist selten ein reiner Streit ums Geld. Es geht um Anerkennung, um alte Rollen zwischen Geschwistern und um die Frage, wer sich damals gekümmert hat. Genau deshalb lassen sich Erbstreitigkeiten vor Gericht oft nur formal beenden – und emotional gar nicht. Dieser Artikel zeigt, wie eine außergerichtliche Einigung abläuft, was sie kostet und wann sie nicht mehr funktioniert.",
+  kurz:
+    "Ohne Gericht geht es per Gespräch, Mediation oder Vermittlung durch einen Notar. In allen drei Fällen müssen am Ende alle Erben zustimmen. Bei medipact kostet die Mediation 399 € für den ganzen Fall.",
   blocks: [
     {
       type: "heading",

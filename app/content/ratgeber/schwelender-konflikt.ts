@@ -35,6 +35,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-19",
   intro:
     "Ein schwelender Konflikt ist ein Streit, der noch nicht offen ausgebrochen ist, aber unter der Oberfläche weiterwirkt. Die meisten Konflikte beginnen nicht mit einem Knall, sondern mit einem Knirschen: eine Bemerkung, die hängen bleibt, eine E-Mail im falschen Ton, ein Nachbar, der plötzlich nicht mehr grüßt. Monatelang ist unklar, ob sich das auswächst oder hochschaukelt. Genau in dieser Schwebephase machen viele den gleichen Fehler – sie tun nichts, bis es zu spät ist. Die Alternative heißt: strukturiert beobachten. So behalten Sie den Überblick, ohne den Konflikt größer zu machen, als er ist.",
+  kurz:
+    "Ein schwelender Konflikt ist spürbar, aber nicht ausgesprochen: kühler Ton, vermiedener Kontakt, wiederkehrende Reibereien. Halten Sie fest, was passiert, und sprechen Sie es früh an, bevor sich die Fronten verhärten.",
   blocks: [
     { type: "heading", text: "Was ist ein schwelender Konflikt? Bedeutung", id: "bedeutung" },
     {

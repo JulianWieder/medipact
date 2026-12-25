@@ -24,6 +24,8 @@ export const article: RatgeberArticle = {
   published: "2026-07-31",
   intro:
     "Diese Frage wird meist nachts gestellt, wenn die Entscheidung noch nicht gefallen ist. Die ehrliche Antwort lautet: Es gibt nicht die eine Summe, die Ihnen zusteht. Es gibt vier voneinander unabhängige Bereiche, die getrennt geregelt werden – und in drei davon können Sie mitbestimmen. Dieser Artikel zeigt, welche das sind und woran sich die Höhe bemisst.",
+  kurz:
+    "Geregelt werden vier Dinge getrennt: der Ausgleich des Vermögenszuwachses, die Teilung der Rentenansprüche aus der Ehe, der Unterhalt sowie Wohnung und Hausrat. Das Vermögen wird nicht einfach halbiert, und den Zugewinnausgleich müssen Sie selbst verlangen.",
   blocks: [
     {
       type: "paragraph",

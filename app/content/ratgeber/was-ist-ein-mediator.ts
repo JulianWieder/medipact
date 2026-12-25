@@ -19,6 +19,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Wenn zwei Menschen nicht mehr miteinander reden können, braucht es jemanden, der nicht mitstreitet. Jemanden, der zuhört, ohne Partei zu ergreifen, und der einen Raum schafft, in dem beide wieder ausreden dürfen. Das ist der Mediator: die neutrale Person, die durch ein Mediationsverfahren führt. Anders als ein Richter entscheidet er nichts – seine Aufgabe ist eine andere. Dieser Artikel erklärt, was ein Mediator genau tut, wozu ihn das Gesetz verpflichtet, wo seine Grenzen liegen und woran man einen guten erkennt.",
+  kurz:
+    "Ein Mediator führt neutral durch ein Konfliktgespräch und hilft beiden Seiten, selbst eine Lösung zu finden. Er entscheidet nicht, urteilt nicht und gibt keine Rechtsberatung.",
   blocks: [
     { type: "heading", text: "Die Rolle des Mediators" },
     {

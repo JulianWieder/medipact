@@ -45,6 +45,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Eine Scheidung mit Mediator kostet in der Regel deutlich weniger als zwei Anwälte plus Gerichtsverfahren – vor allem, weil weniger gestritten und schneller entschieden wird. Online geführt wird sie noch einmal deutlich günstiger, ohne dass inhaltlich weniger geklärt wird. Dieser Artikel zeigt, welche Preismodelle üblich sind, womit Sie insgesamt rechnen müssen, wer bezahlt, wie gut die Erfolgsaussichten stehen und wann sich Mediation nicht mehr lohnt.",
+  kurz:
+    "Üblich sind Stundensätze von 150 bis 250 €, insgesamt kommen so oft mehrere tausend Euro zusammen. Bei medipact zahlen Sie einen Festpreis von 399 bis 899 € pro Partei. Gericht und mindestens ein Anwalt für die Scheidung selbst kommen immer hinzu.",
   blocks: [
     {
       type: "heading",

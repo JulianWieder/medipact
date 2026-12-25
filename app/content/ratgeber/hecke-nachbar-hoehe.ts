@@ -29,6 +29,8 @@ export const article: RatgeberArticle = {
   published: "2026-07-31",
   intro:
     "Die Antwort, die Sie im Netz meistens finden, ist falsch: Es gibt keine bundesweit gültige Heckenhöhe. Das Nachbarrecht ist Ländersache, und die Regeln unterscheiden sich erheblich. Was überall gleich ist: Der Zusammenhang zwischen Höhe und Grenzabstand – und eine Frist, die Ihren Anspruch stillschweigend beendet.",
+  kurz:
+    "Eine bundesweite Höchstgrenze gibt es nicht. Entscheidend sind das Nachbarrecht Ihres Bundeslandes und der Abstand zur Grenze. Warten Sie nicht zu lange, denn der Anspruch auf Rückschnitt kann verjähren.",
   blocks: [
     {
       type: "heading",

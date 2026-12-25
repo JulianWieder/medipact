@@ -28,6 +28,8 @@ export const article: RatgeberArticle = {
   updated: "2026-10-15",
   intro:
     "Von allen Trennungsthemen ist die Betreuung der Kinder das einzige, das nicht abgeschlossen werden kann. Vermögen wird einmal geteilt, Unterhalt einmal berechnet – die Frage, wer das Kind wann hat und wer welche Entscheidung trifft, stellt sich in den nächsten Jahren immer wieder neu. Deshalb kommt es hier weniger auf ein Ergebnis an als auf eine Regelung, die sich anpassen lässt, ohne dass jedes Mal gestritten wird.",
+  kurz:
+    "Sorge und Umgang können Eltern ohne Gericht regeln, solange beide gesprächsbereit sind. Am besten schriftlich, mit Regeln für Alltag, Ferien und Übergaben. Durchsetzbar wird der Umgang, wenn das Familiengericht die Vereinbarung billigt.",
   blocks: [
     {
       type: "heading",

@@ -29,6 +29,8 @@ export const article: RatgeberArticle = {
   published: "2026-08-12",
   intro:
     "Direkt nach einer Trennung ist vieles gleichzeitig offen: Wer bleibt in der Wohnung, wer zahlt welche Rechnung, wann sind die Kinder bei wem, was passiert mit dem gemeinsamen Konto. Eine Trennungsvereinbarung hält das schriftlich fest, solange beide noch miteinander reden. Dieser Artikel zeigt, was hineingehört, was Sie sich sparen können – und die eine Regelung, die viele vereinbaren, obwohl sie unwirksam ist.",
+  kurz:
+    "Hinein gehören Trennungsdatum, Wohnung, Hausrat, Unterhalt, Kinder und Konten. Einen Notar brauchen Sie dafür meistens nicht. Ein Verzicht auf künftigen Trennungsunterhalt ist unwirksam, auch wenn beide unterschreiben.",
   blocks: [
     {
       type: "paragraph",

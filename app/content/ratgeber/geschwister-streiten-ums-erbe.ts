@@ -29,6 +29,8 @@ export const article: RatgeberArticle = {
   published: "2026-07-31",
   intro:
     "Es geht fast nie um das Geld. Es geht darum, wer sich gekümmert hat, wer weggezogen ist, wer immer schon der Liebling war und wer das Gefühl hat, zum zweiten Mal übergangen zu werden. Der Nachlass liefert nur die Rechnung, auf der das alles zusammenkommt. Dieser Artikel beschreibt die Muster – und den Ausweg.",
+  kurz:
+    "Klären Sie zuerst die Fakten: ein vollständiges Nachlassverzeichnis, eine gemeinsame Bewertung und offengelegte Schenkungen. Erst danach geht es ums Verteilen. Oft eskaliert der Streit nicht am Betrag, sondern daran, dass jeder etwas anderes für vorhanden hält.",
   blocks: [
     {
       type: "paragraph",

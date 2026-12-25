@@ -20,6 +20,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-14",
   intro:
     "Ob Dauerlärm von nebenan, eskalierende E-Mails in der Erbengemeinschaft oder immer dasselbe Streitthema in der Trennung: Wer einen Konflikt dokumentiert, verschafft sich Überblick, Entlastung und eine belastbare Grundlage für jeden späteren Schritt – Gespräch, Mediation oder notfalls Gericht. Dieser Ratgeber zeigt, wie ein gutes Streit-Tagebuch aussieht, gibt Ihnen eine Vorlage an die Hand und erklärt, welche Fehler Sie vermeiden sollten.",
+  kurz:
+    "Notieren Sie jeden Vorfall noch am selben Tag: Datum, Uhrzeit, Beteiligte, was genau passiert ist und welche Folgen es hatte. Beschreiben statt bewerten, und alles an einem Ort sammeln.",
   blocks: [
     { type: "heading", text: "Warum Sie Ihren Konflikt dokumentieren sollten" },
     {

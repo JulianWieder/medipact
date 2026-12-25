@@ -21,6 +21,8 @@ export const article: RatgeberArticle = {
   published: "2026-10-15",
   intro:
     "Wer am Arbeitsplatz gemobbt wird, erlebt selten den einen großen Vorfall. Es sind viele kleine: die nicht weitergeleitete Mail, der Spruch in der Teamrunde, das Meeting, zu dem man plötzlich nicht mehr eingeladen wird. Einzeln wirkt jeder harmlos – erst zusammen ergeben sie ein Bild. Deshalb ist ein Mobbing-Tagebuch der wichtigste erste Schritt: Es macht aus einem Gefühl eine nachvollziehbare Chronologie. Dieser Ratgeber zeigt, wie Sie es führen, damit es später trägt.",
+  kurz:
+    "Schreiben Sie jeden Vorfall zeitnah auf: Datum, Uhrzeit, Beteiligte, Zeugen, wörtliche Aussagen und Folgen für Sie. Erst viele konkrete Einträge zeigen das Muster, auf das es bei Mobbing ankommt.",
   blocks: [
     { type: "heading", text: "Warum ohne Dokumentation fast nichts geht" },
     {

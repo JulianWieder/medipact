@@ -27,6 +27,8 @@ export const article: RatgeberArticle = {
   updated: "2026-12-25",
   intro:
     "Die 5 Phasen der Mediation sind der Standard-Ablauf jedes Mediationsverfahrens: Einleitung, Themensammlung, Interessenklärung, Lösungssuche und Abschlussvereinbarung. Zählt man Vorbereitung und Umsetzung dazu, ergibt sich das ausführlichere 7-Phasen-Modell – gemeint ist derselbe Prozess. Dieser Ablauf gibt dem Gespräch Struktur und sorgt dafür, dass am Ende eine tragfähige Lösung steht statt eines neuen Streits.",
+  kurz:
+    "Einleitung, Themensammlung, Interessenklärung, Suche nach Lösungen, Vereinbarung: So läuft jede Mediation ab. Die wichtigste Phase ist die dritte, denn erst wenn klar ist, was beide wirklich brauchen, tragen Lösungen.",
   blocks: [
     { type: "heading", text: "Die 5 Phasen der Mediation im Überblick" },
     {

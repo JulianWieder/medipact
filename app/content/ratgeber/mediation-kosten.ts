@@ -36,6 +36,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "Ein Mediator kostet bei privaten Konflikten üblicherweise 150 bis 250 Euro pro Stunde, in der Wirtschaftsmediation deutlich mehr. Was am Ende zusammenkommt, hängt aber weniger am Stundensatz als an der Zahl der Sitzungen. Dieser Artikel zeigt die üblichen Stundensätze und Preismodelle, womit Sie insgesamt rechnen müssen, wer die Kosten trägt und wie Mediation im Vergleich zum Gericht abschneidet.",
+  kurz:
+    "Nach Stunden abgerechnet kostet eine private Mediation meist 2.000 bis knapp 5.000 € für beide zusammen, bei 150 bis 250 € pro Stunde. Bei medipact gelten Festpreise: ab 49 € pro Partei, bei einer Trennung 399 bis 899 € pro Partei.",
   blocks: [
     // Kurzantwort zuerst: wer "was kostet eine mediation" sucht, will eine
     // Spanne, nicht die Herleitung. medipact-Preise aus backend/app/pricing.py –

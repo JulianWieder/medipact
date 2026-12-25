@@ -18,6 +18,8 @@ export const article: RatgeberArticle = {
   updated: "2026-11-29",
   intro:
     "„Wir sehen uns vor Gericht.“ Der Satz fühlt sich stark an. Nach Gerechtigkeit. Nach: Jetzt wird das endlich geklärt. Aber zwischen diesem Satz und einem Urteil liegen Monate oder Jahre, eine Rechnung, die du heute nicht kennst – und ein Ausgang, den dir niemand versprechen kann. Dieser Artikel zeigt, was vor Gericht wirklich passiert. Und welchen Weg du gehen kannst, bevor du diesen Satz aussprichst.",
+  kurz:
+    "Vor Gericht entscheidet ein Fremder, und wer verliert, zahlt im Zivilprozess in der Regel beide Seiten. In der Mediation entscheidet ihr selbst, meist schneller und zu planbaren Kosten. Sie setzt aber voraus, dass beide mitmachen.",
   blocks: [
     {
       type: "paragraph",
