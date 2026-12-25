@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { EinladungsAssistent } from "@/app/components/EinladungsAssistent";
+import { SatzTausch } from "@/app/components/ui/InhaltsBilder";
 import { JsonLd } from "@/app/components/JsonLd";
 import { VertiefungTemplate } from "@/app/components/templates/VertiefungTemplate";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
@@ -93,18 +94,25 @@ export default function AndereSeiteEinladenPage() {
             </p>
             <dl className="mt-12 divide-y divide-neutral-200 border-y border-neutral-200">
               {saetze.map((satz) => (
-                <div key={satz.statt} className="grid gap-4 py-7 md:grid-cols-[2fr_3fr] md:gap-12">
+                <SatzTausch key={satz.statt} className="grid gap-4 overflow-x-clip py-7 md:grid-cols-[2fr_3fr] md:gap-12">
                   <div>
                     <dt className="text-sm font-semibold text-neutral-600">Lieber nicht</dt>
-                    <dd className="mt-1 leading-7 text-neutral-600">„{satz.statt}“</dd>
+                    <dd className="mt-1 leading-7 text-neutral-600">
+                      <span
+                        data-teil="alt"
+                        className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:100%_1.5px] bg-[position:0_55%] bg-no-repeat"
+                      >
+                        „{satz.statt}“
+                      </span>
+                    </dd>
                   </div>
                   <div>
                     <dt className="text-sm font-semibold text-accent-700">Besser</dt>
-                    <dd className="mt-1 text-xl font-semibold leading-8 text-neutral-900">
+                    <dd data-teil="neu" className="mt-1 text-xl font-semibold leading-8 text-neutral-900">
                       „{satz.besser}“
                     </dd>
                   </div>
-                </div>
+                </SatzTausch>
               ))}
             </dl>
           </div>

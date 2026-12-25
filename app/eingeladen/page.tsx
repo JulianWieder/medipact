@@ -5,6 +5,7 @@ import { Button } from "@/app/components/ui/Button";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { FeatureCard } from "@/app/components/ui/FeatureCard";
 import { NumberedSteps, type NumberedStep } from "@/app/components/ui/NumberedSteps";
+import { WerSiehtWas } from "@/app/components/WerSiehtWas";
 import { JsonLd } from "@/app/components/JsonLd";
 import gespraechPhoto from "@/fotos/medi_gespraech.jpg";
 import { ANMELDEN_URL } from "@/lib/nutzerbereich";
@@ -182,6 +183,7 @@ export default function EingeladenPage() {
               <FeatureCard key={p.title} title={p.title} text={p.text} />
             ))}
           </div>
+          <WerSiehtWas />
           <p className="mt-8 text-center">
             <ArrowLink href="/methode" className="text-base">
               Wie das Verfahren abläuft

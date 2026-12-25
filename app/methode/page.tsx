@@ -8,6 +8,8 @@ import { aboutGrundsaetze } from "@/app/content/aboutPage";
 import { JsonLd } from "@/app/components/JsonLd";
 import { DidYouKnowSection } from "@/app/components/ui/DidYouKnowSection";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
+import { MethodenBild, PunkteFeld, type MethodenArt } from "@/app/components/ui/InhaltsBilder";
+import { Schrittlinie } from "@/app/components/ui/ScrollEffekte";
 import { SectionNav } from "@/app/components/ui/SectionNav";
 import whiteboardPhoto from "../../fotos/whiteboard-erklaerung.jpg";
 import { pageMetadata } from "@/lib/seo";
@@ -180,26 +182,30 @@ const variants = [
 // (methode_harvard / _shuttle / _transformativ / _evaluativ). Sie sind
 // additiv zum Basis-Workflow: Der Mediator ordnet einem Fall eine Methode zu,
 // dann kommen deren Schritte zu den Standardschritten der Phase dazu.
-const methodVariants = [
+const methodVariants: { art: MethodenArt; name: string; claim: string; text: string; fit: string }[] = [
   {
+    art: "harvard",
     name: "Harvard-Methode",
     claim: "Sachbezogen zum Ja",
     text: "Hart in der Sache, weich zu den Menschen: Interessen statt Positionen, ein durchdachter Plan B, eine Optionen-Werkstatt und objektive Kriterien – bis beide Seiten guten Gewissens zustimmen können.",
     fit: "Der Standardweg für die meisten Fälle",
   },
   {
+    art: "shuttle",
     name: "Shuttle-Mediation",
     claim: "Getrennte Gespräche",
     text: "Die Parteien treffen sich zunächst gar nicht. Der Mediator pendelt vertraulich zwischen beiden Seiten und bringt nur das hinüber, was helfen soll.",
     fit: "Bei starker Eskalation, Machtgefälle oder hartem Verhandlungspoker",
   },
   {
+    art: "transformativ",
     name: "Transformative Mediation",
     claim: "Beziehung zuerst",
     text: "Erst die Menschen, dann die Sache: Anerkennung, Perspektivwechsel und ein gemeinsames Zukunftsbild stehen vor der Einigung über Zahlen.",
     fit: "Wenn Sie danach weiter zusammenarbeiten oder Familie bleiben",
   },
   {
+    art: "evaluativ",
     name: "Evaluative Mediation",
     claim: "Realitätscheck",
     text: "Der ehrliche Blick auf Zahlen und Risiken: Was kostet der Streit wirklich, wie stehen die Chancen vor Gericht, wo liegt die Einigungszone? Jede Option bekommt ein Preisschild.",
@@ -627,10 +633,13 @@ export default function MethodePage() {
               </p>
             </div>
 
-            <ol className="relative space-y-8 border-l border-neutral-200 pl-8 sm:pl-10">
+            <Schrittlinie className="space-y-8 pl-8 sm:pl-10" linieClassName="-left-px">
               {mediationPhases.map((phase) => (
                 <li key={phase.num} className="relative">
-                  <span className="absolute -left-[45px] flex h-9 w-9 items-center justify-center rounded-full border border-accent-200 bg-accent-50 text-sm font-black text-accent-700 sm:-left-[53px]">
+                  <span
+                    data-punkt=""
+                    className="absolute -left-[50px] flex h-9 w-9 items-center justify-center rounded-full border border-accent-700 bg-accent-700 text-sm font-black text-white transition duration-300 data-[an=false]:scale-90 data-[an=false]:border-accent-200 data-[an=false]:bg-accent-50 data-[an=false]:text-accent-700 sm:-left-[58px]"
+                  >
                     {phase.num}
                   </span>
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -652,7 +661,7 @@ export default function MethodePage() {
                   </p>
                 </li>
               ))}
-            </ol>
+            </Schrittlinie>
 
             <div className="mt-12 flex flex-wrap gap-x-8 gap-y-3">
               <ArrowLink href="/ratgeber/5-phasen-der-mediation">
@@ -851,6 +860,7 @@ export default function MethodePage() {
             <h2 className="heading-2">
               Zwei Punkte entscheiden. Dreißig halten auf.
             </h2>
+            <PunkteFeld />
             <p className="mt-6 text-lg leading-8 text-neutral-700">
               In fast jedem Konflikt gibt es zwei oder drei Fragen, an denen
               tatsächlich etwas hängt — und einen langen Rest, an dem sich der
@@ -968,6 +978,7 @@ export default function MethodePage() {
                   key={m.name}
                   className="rounded-[2rem] border border-neutral-200 bg-white p-8"
                 >
+                  <MethodenBild art={m.art} />
                   <div className="inline-flex items-center rounded border border-accent-200 bg-accent-50 px-3 py-1.5 text-xs font-semibold uppercase text-accent-700">
                     {m.claim}
                   </div>

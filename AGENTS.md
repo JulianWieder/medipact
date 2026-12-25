@@ -106,6 +106,13 @@ instead of hand-rolling the same markup per call-site:
   ist immer der fertige Zustand, bewegt wird nur per transform/opacity.
   Dazu `Einsortieren` (Logbuch-Vorschau) und `Balken` (Kostenvergleich in
   `KostenrechnerHinweis` und im Rechner; der Betrag steht immer als Text dabei).
+- **`InhaltsBilder.tsx`** — bewegte Bilder für einzelne Unterseiten, jedes
+  zeigt genau den Satz daneben: `PunkteFeld` und `MethodenBild` (/methode),
+  `Faden` (/konflikte), `GeteilterBetrag` (/preise, Beträge müssen zum
+  Rechenbeispiel passen), `GedankenOrt` (/konflikt-logbuch), `SatzTausch`
+  (/andere-seite-einladen). Nicht auf andere Seiten kopieren: ohne den
+  passenden Satz sind sie nur Deko. `WerSiehtWas` (/eingeladen) muss mit
+  Grundsätzen und FAQ dort übereinstimmen.
 - **`WegeLinien.tsx`** — zwei Linien (Sie / die andere Seite), die über den
   Schritten des `StepExplorer` zusammenfinden; an per Prop `seiten`.
 - **`themaWahl.ts`** — die in der `ThemenBuehne` gewählte Konfliktart;

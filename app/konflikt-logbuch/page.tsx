@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
 import { JsonLd } from "@/app/components/JsonLd";
+import { GedankenOrt } from "@/app/components/ui/InhaltsBilder";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { Card } from "@/app/components/ui/Card";
 import logbuchPhoto from "../../fotos/medi_gespraech.jpg";
@@ -216,7 +217,7 @@ export default function KonfliktLogbuchPage() {
           bewusst VOR "Warum dokumentieren", weil sie die emotionale Frage
           beantwortet und der Rest die funktionale.
         */}
-        <section className="section section-strong">
+        <section className="section section-strong overflow-x-clip">
           <div className="mx-auto max-w-4xl px-6 lg:px-8">
             <div className="eyebrow mb-4 text-accent-300">
               Der eigentliche Nutzen
@@ -245,6 +246,7 @@ export default function KonfliktLogbuchPage() {
               Kindern am Tisch sitzen, sitzen Sie mit Ihren Kindern am Tisch.
               Der Konflikt hat jetzt einen Ort — und der ist nicht überall.
             </p>
+            <GedankenOrt />
           </div>
         </section>
 

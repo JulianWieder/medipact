@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import QuickCheck from "@/app/components/QuickCheck";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
+import { Faden } from "@/app/components/ui/InhaltsBilder";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import konFormenPhoto from "@/fotos/kon_formen.jpg";
 import kostenPhoto from "@/fotos/kosten.jpg";
@@ -438,7 +439,7 @@ export default function KonfliktePage() {
         </div>
       </section>
 
-      <section className="section section-muted">
+      <section className="section section-muted overflow-x-clip">
         <div className="container grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
             <p className="eyebrow mb-4">Warum Mediation?</p>
@@ -452,6 +453,9 @@ export default function KonfliktePage() {
               tragfähige Lösung noch möglich ist. Ziel ist nicht Harmonie um
               jeden Preis, sondern eine klare, realistische Vereinbarung.
             </p>
+            <div className="mt-8">
+              <Faden />
+            </div>
           </div>
 
           <div className="card-accent">

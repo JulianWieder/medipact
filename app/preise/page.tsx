@@ -7,6 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/app/components/JsonLd";
 import Icon from "@/app/components/ui/Icon";
 import { StarterpaketSection } from "@/app/components/StarterpaketSection";
+import { GeteilterBetrag } from "@/app/components/ui/InhaltsBilder";
 import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
 import {
   PAARCHECK_PREIS_EUR,
@@ -534,6 +535,7 @@ export default function Preise() {
                     <p className="text-sm font-semibold text-neutral-900 mb-2">
                       Rechenbeispiel
                     </p>
+                    <GeteilterBetrag summe="€1.148" anteil="€574" />
                     <p className="text-xs text-neutral-700">
                       Zwei Parteien, eine zusätzliche Mediator-Stunde:{" "}
                       <strong>2 × €499 + €150 = €1.148</strong> gesamt – also{" "}
@@ -720,6 +722,7 @@ export default function Preise() {
                     <p className="text-sm font-semibold text-neutral-900 mb-2">
                       Rechenbeispiel
                     </p>
+                    <GeteilterBetrag summe="€1.798" anteil="€899" />
                     <p className="text-xs text-neutral-700">
                       Zwei Parteien, alles im Paket:{" "}
                       <strong>2 × €899 = €1.798</strong> gesamt – fünf
