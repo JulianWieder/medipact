@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { betragsStufe, trackEvent } from "@/lib/analytics";
 import Link from "next/link";
 import { Balken } from "@/app/components/ui/ScrollEffekte";
+import { LaufZahl } from "@/app/components/ui/LaufZahl";
 import {
   BEZIEHUNGSPREIS,
   GUTACHTEN_STUNDEN_DEFAULT,
@@ -81,6 +82,68 @@ const zahl = (v: string, fallback: number) => {
 };
 
 const ALLE_GEGENSTAENDE = KINDSCHAFTSSACHEN.map((s) => s.key);
+
+/** Das Ergebnis in einer Zeile: was zwischen Gericht und Mediation liegt. */
+function Unterschied({
+  gericht,
+  mediation,
+  notiz,
+}: {
+  gericht: number;
+  mediation: number;
+  notiz: string;
+}) {
+  const guenstiger = gericht > mediation;
+  const groesster = Math.max(gericht, mediation, 1);
+  return (
+    <div className="sticky bottom-3 z-20 mt-6 rounded-2xl bg-accent-800 px-5 py-4 text-white shadow-xl shadow-neutral-900/20 sm:px-8 sm:py-5">
+      <div className="grid items-center gap-x-10 gap-y-3 sm:grid-cols-[auto_1fr]">
+        <div>
+          <p className="text-sm font-semibold text-accent-100">
+            {guenstiger ? "Mit Mediation günstiger um" : "Hier ist das Gericht günstiger um"}
+          </p>
+          <p className="text-3xl font-black sm:text-4xl">
+            {/* Gerundet voneinander abgezogen, damit die sichtbaren Zahlen aufgehen. */}
+            <LaufZahl
+              wert={Math.abs(Math.round(gericht) - Math.round(mediation))}
+              format={euroGlatt}
+            />
+          </p>
+        </div>
+        <div className="space-y-1.5 text-sm">
+          <Vergleichszeile label="Gericht" wert={gericht} anteil={gericht / groesster} farbe="bg-white/70" />
+          <Vergleichszeile label="Mediation" wert={mediation} anteil={mediation / groesster} farbe="bg-accent-300" />
+        </div>
+      </div>
+      <p className="mt-2 text-xs text-accent-100">{notiz}</p>
+    </div>
+  );
+}
+
+function Vergleichszeile({
+  label,
+  wert,
+  anteil,
+  farbe,
+}: {
+  label: string;
+  wert: number;
+  anteil: number;
+  farbe: string;
+}) {
+  return (
+    <div className="grid grid-cols-[4.75rem_1fr_5.5rem] items-center gap-3">
+      <span>{label}</span>
+      <span aria-hidden="true" className="h-2.5 overflow-hidden rounded-full bg-white/15">
+        <span
+          className={`block h-full w-full origin-left rounded-full transition-transform duration-500 motion-reduce:transition-none ${farbe}`}
+          style={{ transform: `scaleX(${anteil})` }}
+        />
+      </span>
+      <LaufZahl wert={wert} format={euroGlatt} className="text-right font-semibold" />
+    </div>
+  );
+}
 
 export default function KostenrechnerClient({ className, preise, start }: Props) {
   const [art, setArt] = useState<Konfliktart>(start ?? "nachbarschaft");
@@ -285,6 +348,10 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
 
   return (
     <div className={className}>
+      {/* Eingabe und Unterschied in einem Rahmen: Die Leiste klebt unten am
+          Fenster, solange man oben Werte ändert, und legt sich am Ende der
+          Eingabe ab. */}
+      <div>
       {/* ── EINGABE ─────────────────────────────────────────────────────── */}
       <div className="rounded-2xl border-2 border-accent-200 bg-white p-6 sm:p-8">
         <fieldset>
@@ -477,6 +544,19 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
         </fieldset>
       </div>
 
+        <Unterschied
+          gericht={gericht.gesamt}
+          mediation={mediationGesamt}
+          notiz={
+            istKindschaft
+              ? "Nur nach Gebührentabelle. Gutachten und weitere Verfahren stehen unten."
+              : istTrennung
+                ? "Beide Seiten zusammen, einvernehmliche Scheidung eingerechnet."
+                : "Beide Seiten zusammen, wenn die Mediation gelingt."
+          }
+        />
+      </div>
+
       {/* ── ERGEBNIS ────────────────────────────────────────────────────── */}
       <div className="mt-8 grid gap-6 lg:grid-cols-3">
         {/* Karte 1: Gerichtsweg */}
@@ -485,7 +565,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             Vor Gericht
           </div>
           <div className="mt-2 text-3xl font-black text-neutral-900">
-            {euro(gericht.gesamt)}
+            <LaufZahl wert={gericht.gesamt} format={euro} />
           </div>
           <Balken anteil={gericht.gesamt / hoechster} className="bg-neutral-700" />
           <p className="mt-1 text-xs text-neutral-500">
@@ -549,7 +629,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             Mit medipact
           </div>
           <div className="mt-2 text-3xl font-black text-accent-700">
-            {euro(mediationGesamt)}
+            <LaufZahl wert={mediationGesamt} format={euro} />
           </div>
           <Balken anteil={mediationGesamt / hoechster} className="bg-accent-600" />
           <p className="mt-1 text-xs text-neutral-600">
@@ -619,11 +699,6 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             </p>
           )}
 
-          {ersparnis > 0 && (
-            <p className="mt-4 text-sm font-semibold text-accent-700">
-              Differenz: {euro(ersparnis)}
-            </p>
-          )}
         </div>
 
         {/* Karte 3: gescheitert */}
@@ -632,7 +707,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
             Wenn die Mediation scheitert
           </div>
           <div className="mt-2 text-3xl font-black text-neutral-700">
-            {euro(gescheitert)}
+            <LaufZahl wert={gescheitert} format={euro} />
           </div>
           <Balken anteil={gescheitert / hoechster} className="bg-neutral-400" />
           <p className="mt-1 text-xs text-neutral-500">
@@ -778,7 +853,7 @@ export default function KostenrechnerClient({ className, preise, start }: Props)
                 Pro Elternteil
               </div>
               <div className="mt-2 text-4xl font-black text-accent-300">
-                {euro(esk.proElternteil)}
+                <LaufZahl wert={esk.proElternteil} format={euro} />
               </div>
               <p className="mt-2 text-xs leading-5 text-neutral-400">
                 {istKindschaft
