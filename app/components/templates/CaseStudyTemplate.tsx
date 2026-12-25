@@ -7,6 +7,7 @@ import {
   Breadcrumbs,
   type BreadcrumbItem,
 } from "@/app/components/ui/Breadcrumbs";
+import { Hereinschieben, Schrittlinie, VonBeidenSeiten } from "@/app/components/ui/ScrollEffekte";
 import { JsonLd } from "@/app/components/JsonLd";
 import Link from "next/link";
 import { ReactNode } from "react";
@@ -284,7 +285,7 @@ export function CaseStudyTemplate({
           </div>
         </section>
 
-        <section className="section section-muted">
+        <section className="section section-muted overflow-x-clip">
           <div className="container">
             <SectionHeader
               eyebrow="Die Ausgangssituation"
@@ -292,7 +293,7 @@ export function CaseStudyTemplate({
               description={situationIntro}
             />
 
-            <div className="grid gap-6 lg:grid-cols-2">
+            <VonBeidenSeiten className="grid gap-6 lg:grid-cols-2">
               {[perspectiveA, perspectiveB].map((perspective) => (
                 <Card key={perspective.title}>
                   <span
@@ -309,7 +310,7 @@ export function CaseStudyTemplate({
                   </p>
                 </Card>
               ))}
-            </div>
+            </VonBeidenSeiten>
           </div>
         </section>
 
@@ -430,12 +431,16 @@ export function CaseStudyTemplate({
               center
             />
 
-            <ol className="relative mx-auto max-w-3xl space-y-12 border-l-2 border-accent-200 pl-8 sm:pl-10">
+            <Schrittlinie
+              className="mx-auto max-w-3xl space-y-12 pl-8 sm:pl-10"
+              linieClassName="left-0"
+            >
               {steps.map((step) => (
                 <li key={step.label} className="relative">
                   <span
                     aria-hidden
-                    className="absolute -left-[2.65rem] top-1 h-4 w-4 rounded-full border-4 border-white bg-accent-500 shadow ring-1 ring-accent-200 sm:-left-[3.15rem]"
+                    data-punkt=""
+                    className="absolute -left-[2.4375rem] top-1 h-4 w-4 rounded-full border-4 border-white bg-accent-600 shadow ring-2 ring-accent-600 transition duration-300 data-[an=false]:scale-75 data-[an=false]:bg-white data-[an=false]:ring-accent-200 sm:-left-[2.9375rem]"
                   />
                   <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-600">
                     {step.label}
@@ -446,7 +451,7 @@ export function CaseStudyTemplate({
                   </p>
                 </li>
               ))}
-            </ol>
+            </Schrittlinie>
           </div>
         </section>
 
@@ -461,9 +466,9 @@ export function CaseStudyTemplate({
 
               <div className="space-y-6">
                 {twists.map((twist) => (
-                  <div
+                  <Hereinschieben
                     key={twist.einigung}
-                    className="grid overflow-hidden rounded-2xl border border-neutral-200 md:grid-cols-[2fr_3fr]"
+                    className="grid rounded-2xl border border-neutral-200 md:grid-cols-[2fr_3fr]"
                   >
                     <div className="bg-neutral-50 p-6 sm:p-8">
                       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-500">
@@ -481,7 +486,7 @@ export function CaseStudyTemplate({
                         {twist.einigung}
                       </p>
                     </div>
-                  </div>
+                  </Hereinschieben>
                 ))}
               </div>
             </div>

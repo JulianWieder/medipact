@@ -84,7 +84,8 @@ instead of hand-rolling the same markup per call-site:
 
 - **`ThemenBuehne.tsx`** (+ `.module.css`, Startseite direkt unter dem Hero) —
   Gegenstück zur `StartBuehne` von mandexis: Zettel beider Seiten fliegen
-  herein und ordnen sich beim Scrollen zu gemeinsamen Themen. Baut auf
+  herein und ordnen sich beim Scrollen Thema für Thema; beim Wechsel der
+  Konfliktart sortieren sie sich von selbst neu (`anlauf`). Baut auf
   `ScrollPinFrame`/`useScrollPin`; bewegt werden
   nur die Teile des gewählten Themas (`data-teil`), direkt per
   transform/opacity. Keine Scroll-Variable an die Sektion hängen, das
@@ -95,6 +96,14 @@ instead of hand-rolling the same markup per call-site:
   `min-h` statt `h`. Nicht auf feste Höhe zurückstellen, sonst verschwinden
   Hero-Buttons auf Laptops. Für niedrige Fenster Abstände mit `pinknapp:`
   (<900px) und `pineng:` (<820px) verkleinern.
+
+- **`ScrollEffekte.tsx`** — Scroll-Effekte für vorhandene Texte: `SatzLicht`
+  (Kernsatz leuchtet Wort für Wort auf, höchstens einmal je Seite),
+  `VonBeidenSeiten` (zwei Sichtweisen kommen von links und rechts),
+  `Hereinschieben` („Vor Gericht" → „Am Mediationstisch") und `Schrittlinie`
+  (Ablauflinie wächst mit, Punkte schalten sich ein). Eingebaut in
+  `CaseStudyTemplate`, `MarketingPageTemplate` und der Startseite. Das Markup
+  ist immer der fertige Zustand, bewegt wird nur per transform/opacity.
 
 When adding a similar effect to another page, build a small page-specific
 component on top of these primitives (don't fork their internals) so

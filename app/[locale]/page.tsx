@@ -1,6 +1,7 @@
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/app/components/JsonLd";
+import { SatzLicht } from "@/app/components/ui/ScrollEffekte";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { NumberedSteps, type NumberedStep } from "@/app/components/ui/NumberedSteps";
 import { StepExplorer } from "@/app/components/ui/StepExplorer";
@@ -446,7 +447,7 @@ export default async function MedipactLanding({
               {t("mission.eyebrow")}
             </div>
             <h2 className="text-3xl font-black tracking-tight text-neutral-900 sm:text-4xl leading-[1.15]">
-              {t("mission.statement")}
+              <SatzLicht text={t("mission.statement")} />
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-neutral-700">
               {t("mission.text")}

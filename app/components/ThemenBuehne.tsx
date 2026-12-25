@@ -15,7 +15,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
-import { useInView, useMotionValueEvent, useScroll, useSpring } from "framer-motion";
+import { animate, useInView, useMotionValue, useMotionValueEvent, useScroll, useSpring } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { ScrollPinFrame, usePinActive, useScrollPin } from "@/app/components/ui/ScrollPinSection";
@@ -37,23 +37,46 @@ type Lage = {
 // Lose Lage je Zeile: x in cqw (Breite der Akte), y in rem, Drehung in Grad.
 // Nach innen verschoben, damit nichts über den Rand läuft.
 const LOSE = {
-  a: [[14, -1.75, -6], [2, 1, 5], [18, 2.25, 7]],
-  b: [[-3, 1.75, 5], [-16, 2.25, -7], [-2, -0.75, -4]],
+  a: [[16, -1.5, -9], [3, 1.25, 7], [19, 2.25, 10]],
+  b: [[-5, 2, 8], [-18, 2.5, -10], [-3, -0.5, -6]],
 } as const;
 
-/** Setzt ein Teil auf den Stand e. Bewusst direkt am Element und nur
- *  transform/opacity: Als CSS-Variable an der Sektion musste der Browser je
- *  Bild die Stile aller vier Themen neu rechnen, das ruckelte (23.12.2026). */
-function bewegen(el: HTMLElement, e: number) {
+/** Anteil 0 → 1 des Abschnitts von..bis am Stand e */
+const teilweg = (e: number, von: number, bis: number) =>
+  Math.max(0, Math.min(1, (e - von) / (bis - von)));
+
+/** Läuft leicht über das Ziel hinaus und rastet dann ein */
+const einrasten = (p: number) => 1 + 2.4 * (p - 1) ** 3 + 1.4 * (p - 1) ** 2;
+
+/** Setzt ein Teil auf den Stand e (0 lose, 1 geordnet). Erst kommt das Blatt,
+ *  dann ein Thema nach dem anderen: Zettel rasten ein, das Thema springt auf,
+ *  die Klammer verbindet beide Seiten, darunter steht, worum es geht.
+ *  `anlauf` hält nur die Zeilen zurück (Themenwechsel), nicht das Blatt.
+ *  Bewusst direkt am Element und nur transform/opacity: Als CSS-Variable an
+ *  der Sektion musste der Browser je Bild die Stile aller vier Themen neu
+ *  rechnen, das ruckelte (23.12.2026). */
+function bewegen(el: HTMLElement, e: number, anlauf: number) {
   const { teil, seite, zeile } = el.dataset;
+  if (zeile === undefined) {
+    el.style.opacity = String(teilweg(e, 0, 0.22));
+    return;
+  }
+  const n = Number(zeile);
+  const z = teilweg(Math.min(e, anlauf), 0.1 + n * 0.25, 0.5 + n * 0.25);
   if (teil === "zettel") {
-    const [x, y, d] = LOSE[seite as "a" | "b"][Number(zeile) % 3];
-    const r = 1 - e;
+    const [x, y, d] = LOSE[seite as "a" | "b"][n % 3];
+    const r = 1 - einrasten(teilweg(z, 0, 0.7));
     el.style.transform = `translate(${x * r}cqw, ${y * r}rem) rotate(${d * r}deg)`;
+  } else if (teil === "thema") {
+    const p = teilweg(z, 0.45, 0.8);
+    el.style.opacity = String(Math.min(1, p * 2));
+    el.style.transform = `scale(${0.5 + 0.5 * einrasten(p)})`;
   } else if (teil === "arm") {
-    el.style.transform = `scaleX(${Math.max(0, (e - 0.5) / 0.5)})`;
+    el.style.transform = `scaleX(${teilweg(z, 0.65, 0.95)})`;
   } else {
-    el.style.opacity = String(Math.max(0, (e - 0.45) / 0.55));
+    const p = teilweg(z, 0.75, 1);
+    el.style.opacity = String(p);
+    el.style.transform = `translateY(${(1 - p) * 0.5}rem)`;
   }
 }
 
@@ -73,25 +96,34 @@ export function ThemenBuehne() {
   const pinWeg = useScrollPin(akt);
   const { scrollYProgress: akteWeg } = useScroll({
     target: akte,
-    offset: ["start 0.55", "start 0.1"],
+    offset: ["start 0.6", "start 0.05"],
   });
   const stand = useCallback(() => {
-    const roh = pinned ? (pinWeg.get() - 0.05) / 0.35 : akteWeg.get();
-    const p = Math.max(0, Math.min(1, roh));
-    return p * p * (3 - 2 * p);
+    const roh = pinned ? (pinWeg.get() - 0.04) / 0.48 : akteWeg.get();
+    return Math.max(0, Math.min(1, roh));
   }, [pinned, pinWeg, akteWeg]);
   const e = useSpring(0, { stiffness: 260, damping: 36, mass: 0.6 });
   const teile = useRef<HTMLElement[]>([]);
 
-  const zeichnen = useCallback((wert: number) => {
-    for (const el of teile.current) bewegen(el, wert);
-  }, []);
+  // Themenwechsel: Zettel fliegen lose herein und sortieren sich dann von
+  // selbst bis zum aktuellen Scrollstand. 1 = kein Anlauf, nur Scrollen.
+  const anlauf = useMotionValue(1);
+  const waehlen = (n: number) => {
+    setAktiv(n);
+    anlauf.jump(0);
+    animate(anlauf, 1, { delay: 0.6, duration: 1.6, ease: "linear" });
+  };
+
+  const zeichnen = useCallback(() => {
+    for (const el of teile.current) bewegen(el, e.get(), anlauf.get());
+  }, [e, anlauf]);
   const folgen = () => {
     if (teile.current.length) e.set(stand());
   };
   useMotionValueEvent(pinWeg, "change", folgen);
   useMotionValueEvent(akteWeg, "change", folgen);
   useMotionValueEvent(e, "change", zeichnen);
+  useMotionValueEvent(anlauf, "change", zeichnen);
 
   // Nur die Teile des gewählten Themas. Reduzierte Bewegung: keine Teile,
   // dann bleibt der geordnete Grundzustand aus dem Markup stehen.
@@ -103,14 +135,14 @@ export function ThemenBuehne() {
       ),
     ];
     e.jump(stand());
-    zeichnen(e.get());
+    zeichnen();
   }, [aktiv, e, stand, zeichnen]);
 
   return (
     <ScrollPinFrame
       ref={akt}
       id="themen"
-      heightVh={200}
+      heightVh={260}
       data-gesehen={gesehen}
       className={clsx(stil.akt, "bg-accent-800 text-white")}
     >
@@ -123,7 +155,7 @@ export function ThemenBuehne() {
                 key={l.tag}
                 type="button"
                 aria-pressed={n === aktiv}
-                onClick={() => setAktiv(n)}
+                onClick={() => waehlen(n)}
                 className={clsx(
                   "min-h-11 border-b-2 text-base font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white",
                   n === aktiv
@@ -188,10 +220,16 @@ export function ThemenBuehne() {
                 </div>
                 {l.zeilen.map((z, zeile) => (
                   <section key={z.thema} className={clsx(stil.zeile, "mt-3")}>
-                    <div className="grid grid-cols-[1fr_auto_1fr] gap-x-3">
-                      <span aria-hidden="true" data-teil="arm" className={clsx(stil.arm, stil.armLinks)} />
-                      <h4 data-teil="ordnung" className="text-base font-bold text-accent-700">{z.thema}</h4>
-                      <span aria-hidden="true" data-teil="arm" className={clsx(stil.arm, stil.armRechts)} />
+                    <div className="grid grid-cols-[1fr_auto_1fr]">
+                      <span aria-hidden="true" data-teil="arm" data-zeile={zeile} className={clsx(stil.arm, stil.armLinks)} />
+                      <h4
+                        data-teil="thema"
+                        data-zeile={zeile}
+                        className="rounded-full bg-accent-700 px-3.5 py-0.5 text-base font-bold text-white"
+                      >
+                        {z.thema}
+                      </h4>
+                      <span aria-hidden="true" data-teil="arm" data-zeile={zeile} className={clsx(stil.arm, stil.armRechts)} />
                     </div>
                     <div className="grid grid-cols-2 items-start gap-x-4 sm:gap-x-10">
                       <p data-teil="zettel" data-seite="a" data-zeile={zeile} className={clsx(stil.zettel, stil.a)}>
@@ -203,7 +241,7 @@ export function ThemenBuehne() {
                         {z.b}
                       </p>
                     </div>
-                    <p data-teil="ordnung" className="mt-1.5 text-center text-sm text-neutral-700">{z.geordnet}</p>
+                    <p data-teil="ordnung" data-zeile={zeile} className="mt-1.5 text-center text-sm font-medium text-neutral-800">{z.geordnet}</p>
                   </section>
                 ))}
                 <p data-teil="ordnung" className="mt-auto pt-3 text-xs text-neutral-600">{t("beispiel")}</p>

@@ -8,6 +8,7 @@ import { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import Image, { type StaticImageData } from "next/image";
 import NextLink from "next/link";
+import { SatzLicht, Schrittlinie } from "@/app/components/ui/ScrollEffekte";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
 import {
   DidYouKnowSection,
@@ -436,24 +437,23 @@ export function MarketingPageTemplate({
           <div className="container max-w-5xl">
             <SectionLead eyebrow={t("processEyebrow")} title={processTitle ?? t("process")} center />
 
-            <div className="space-y-5">
+            <Schrittlinie className="space-y-5" linieClassName="left-[1.4375rem]">
               {process.map((step, index) => (
-                <Card key={step.title}>
-                  <div className="flex gap-5">
-                    <div className="min-w-fit rounded-2xl bg-gradient-to-br from-accent-600 to-accent-500 px-4 py-3 text-center font-bold text-white shadow-md">
-                      {String(index + 1).padStart(2, "0")}
-                    </div>
-
-                    <div>
-                      <h3 className="heading-3">{step.title}</h3>
-                      <p className="mt-3 leading-7 text-neutral-700">
-                        {step.text}
-                      </p>
-                    </div>
-                  </div>
-                </Card>
+                <li key={step.title} className="relative flex items-start gap-4 sm:gap-6">
+                  <span
+                    aria-hidden="true"
+                    data-punkt=""
+                    className="flex h-12 w-12 flex-none items-center justify-center rounded-full border-2 border-accent-700 bg-accent-700 font-bold text-white transition duration-300 data-[an=false]:scale-90 data-[an=false]:border-accent-200 data-[an=false]:bg-white data-[an=false]:text-accent-700"
+                  >
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <Card className="min-w-0 flex-1">
+                    <h3 className="heading-3">{step.title}</h3>
+                    <p className="mt-3 leading-7 text-neutral-700">{step.text}</p>
+                  </Card>
+                </li>
               ))}
-            </div>
+            </Schrittlinie>
           </div>
         </section>
         )}
@@ -636,7 +636,7 @@ export function MarketingPageTemplate({
         >
           <div className="container max-w-4xl text-center">
             <h2 className="text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">
-              {finalCtaTitle}
+              <SatzLicht text={finalCtaTitle} />
             </h2>
 
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-neutral-300">

@@ -21,7 +21,7 @@
 /* Klammer vom Thema hinunter zu beiden Zetteln, wächst aus der Mitte */
 .arm {
   height: 1.1rem;
-  margin-top: 0.7rem;
+  margin-top: 0.8rem;
   border-top: 2px solid var(--color-accent-500);
 }
 .armLinks {
