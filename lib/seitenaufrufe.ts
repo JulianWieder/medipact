@@ -42,17 +42,37 @@ function tagesdatei(tag: string): string {
   return path.join(verzeichnis(), `${tag}.jsonl`);
 }
 
+function startseitenDatei(tag: string): string {
+  return path.join(verzeichnis(), `startseite-${tag}.jsonl`);
+}
+
+/** Startseiten-Messung: `ziel` null = Abschnitt gesehen, sonst Klick darin. */
+export type StartseitenEreignis = {
+  tag: string;
+  abschnitt: string;
+  ziel: string | null;
+  mobil: boolean;
+};
+
 let letzterTag = "";
 
-export async function seitenaufrufSpeichern(aufruf: Seitenaufruf): Promise<void> {
-  const tag = aufruf.t.slice(0, 10);
+async function anhaengen(tag: string, datei: string, zeile: object): Promise<void> {
   if (tag !== letzterTag) {
     // Einmal pro Tag (und nach jedem Neustart): Verzeichnis anlegen, Altes weg.
     await fs.mkdir(verzeichnis(), { recursive: true });
     await alteDateienLoeschen();
     letzterTag = tag;
   }
-  await fs.appendFile(tagesdatei(tag), JSON.stringify(aufruf) + "\n", "utf8");
+  await fs.appendFile(datei, JSON.stringify(zeile) + "\n", "utf8");
+}
+
+export function startseiteSpeichern(ereignis: StartseitenEreignis): Promise<void> {
+  return anhaengen(ereignis.tag, startseitenDatei(ereignis.tag), ereignis);
+}
+
+export function seitenaufrufSpeichern(aufruf: Seitenaufruf): Promise<void> {
+  const tag = aufruf.t.slice(0, 10);
+  return anhaengen(tag, tagesdatei(tag), aufruf);
 }
 
 async function alteDateienLoeschen(): Promise<void> {
@@ -62,21 +82,26 @@ async function alteDateienLoeschen(): Promise<void> {
   const dateien = await fs.readdir(verzeichnis()).catch(() => [] as string[]);
   await Promise.all(
     dateien
-      .filter((d) => /^\d{4}-\d{2}-\d{2}\.jsonl$/.test(d) && d.slice(0, 10) < grenze)
+      .filter((d) => /^(startseite-)?\d{4}-\d{2}-\d{2}\.jsonl$/.test(d) && d.slice(-16, -6) < grenze)
       .map((d) => fs.rm(path.join(verzeichnis(), d), { force: true })),
   );
 }
 
 /** Alle Aufrufe der letzten `tage` Tage (heute eingeschlossen). */
-export async function seitenaufrufeLesen(tage: number): Promise<Seitenaufruf[]> {
-  const ergebnis: Seitenaufruf[] = [];
+export const seitenaufrufeLesen = (tage: number) => lesen<Seitenaufruf>(tage, tagesdatei);
+
+export const startseiteLesen = (tage: number) =>
+  lesen<StartseitenEreignis>(tage, startseitenDatei);
+
+async function lesen<T>(tage: number, datei: (tag: string) => string): Promise<T[]> {
+  const ergebnis: T[] = [];
   for (let i = tage - 1; i >= 0; i--) {
     const tag = new Date(Date.now() - i * 86_400_000).toISOString().slice(0, 10);
-    const inhalt = await fs.readFile(tagesdatei(tag), "utf8").catch(() => "");
+    const inhalt = await fs.readFile(datei(tag), "utf8").catch(() => "");
     for (const zeile of inhalt.split("\n")) {
       if (!zeile) continue;
       try {
-        ergebnis.push(JSON.parse(zeile) as Seitenaufruf);
+        ergebnis.push(JSON.parse(zeile) as T);
       } catch {
         // Eine halb geschriebene Zeile (Absturz mitten im append) ueberspringen.
       }

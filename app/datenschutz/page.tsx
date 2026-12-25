@@ -436,7 +436,11 @@ export default function DatenschutzPage() {
               die zuvor besuchte Seite bzw. die Domain der verweisenden
               Website und ob es sich um ein Mobilgerät handelt. Letzteres
               leiten wir aus der Browserkennung ab, die Ihr Browser ohnehin
-              mitschickt; die Kennung selbst wird nicht gespeichert. Wir
+              mitschickt; die Kennung selbst wird nicht gespeichert. Auf der
+              Startseite zählen wir zusätzlich, welche Abschnitte angesehen und
+              welche Links zu unseren eigenen Seiten angeklickt werden; dazu
+              speichern wir nur den Tag, keine Uhrzeit. Ihre Antworten im
+              Kurz-Check und Klicks darin erfassen wir nicht. Wir
               speichern keine IP-Adresse und keine Kennung, setzen keine
               Cookies und greifen nicht auf Ihr Gerät zu. Ein Bezug zu Ihrer Person ist
               damit nicht möglich. Die Daten werden nicht weitergegeben und

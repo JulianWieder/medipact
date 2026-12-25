@@ -23,6 +23,7 @@ import heroPhoto from "../../fotos/medi_main.jpg";
 import { pageMetadata } from "@/lib/seo";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { MediatorSuche } from "@/app/components/MediatorSuche";
+import { StartseitenMessung } from "@/app/components/StartseitenMessung";
 
 // Body copy lives in messages/*.json under "home" (see migration-notes.md
 // for the lift-into-translations pattern used here and in HeroScrollPin).
@@ -293,7 +294,10 @@ export default async function MedipactLanding({
       <JsonLd data={serviceSchema} />
       <JsonLd data={webApplicationSchema} />
       <main className="app-shell pt-0">
-        <HeroScrollPin heroPhoto={heroPhoto} />
+        <StartseitenMessung />
+        <div data-abschnitt="hero">
+          <HeroScrollPin heroPhoto={heroPhoto} />
+        </div>
 
         <section className="relative z-10 px-6 lg:px-8">
           <div className="relative mx-auto -mt-10 max-w-5xl rounded-[1.75rem] border border-neutral-100 bg-white/95 px-6 py-7 shadow-xl shadow-neutral-900/10 backdrop-blur-sm sm:-mt-14 sm:px-10 sm:py-8 lg:-mt-16">
@@ -318,7 +322,7 @@ export default async function MedipactLanding({
 
         {/* Direkt unter dem Hero (23.12.2026): Zettel beider Seiten ordnen
             sich beim Scrollen zu Themen. Ersetzt das KampagnenKarussell. */}
-        <div className="mt-14 sm:mt-20">
+        <div data-abschnitt="themenbuehne" className="mt-14 sm:mt-20">
           <ThemenBuehne />
         </div>
 
@@ -326,7 +330,7 @@ export default async function MedipactLanding({
             Weg wählen. Die Fallanalyse ist seit 01.11.2026 kein eigener Schritt
             mehr, sondern steht als Bestandteil in der Starterpaket-Preiskarte.
             Texte unter home.einstieg in messages/*.json. */}
-        <section className="section section-base text-center">
+        <section data-abschnitt="einstieg" className="section section-base text-center">
           <div className="mx-auto max-w-5xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl">
               <div className="eyebrow mb-4 justify-center">{t("einstieg.eyebrow")}</div>
@@ -349,22 +353,32 @@ export default async function MedipactLanding({
             alle, die erst verstehen wollen, wie Mediation arbeitet, und
             mehrere Mediator:innen kennenlernen möchten, bevor sie sich
             festlegen (lib/mediatorVermittlung.ts). Hero verlinkt hierher. */}
-        <StarterpaketSection inhalt={starterpaket} />
+        <div data-abschnitt="starterpaket">
+          <StarterpaketSection inhalt={starterpaket} />
+        </div>
 
         {/* Einziger Check der Startseite (23.12.2026): der Schnell-Check zum
             sofort Ausfüllen, darunter der Weg zum ausführlichen
             Eignungscheck. Vorher standen beide getrennt auf der Seite. */}
-        <QuickCheck />
+        <div data-abschnitt="kurzcheck">
+          <QuickCheck />
+        </div>
 
         {/* Suche nach Schwerpunkt + PLZ/Ort → /suche (Ergebnisse statt
             direkt Registrierung). Nur Deutsch, wie Verzeichnis und /suche. */}
-        {locale === routing.defaultLocale && <MediatorSuche />}
+        {locale === routing.defaultLocale && (
+          <div data-abschnitt="mediatorsuche">
+            <MediatorSuche />
+          </div>
+        )}
 
-        <ErsteHilfeBox />
+        <div data-abschnitt="ersthilfe">
+          <ErsteHilfeBox />
+        </div>
 
         {/* Für die eingeladene Seite (01.11.2026): ohne ihr Ja kein Fall, und
             sie landet oft hier statt auf dem Link aus der Mail. */}
-        <section className="border-t border-neutral-100 bg-white py-4">
+        <section data-abschnitt="eingeladen" className="border-t border-neutral-100 bg-white py-4">
           <p className="mx-auto max-w-7xl px-6 text-center text-sm text-neutral-600 lg:px-8">
             {t("eingeladenText")}{" "}
             <ArrowLink href="/eingeladen" className="text-sm">
@@ -394,14 +408,21 @@ export default async function MedipactLanding({
           </div>
         </section>
 
-        <ZweiWelten />
+        <div data-abschnitt="zweiwelten">
+          <ZweiWelten />
+        </div>
 
-        <ThemenTabs />
+        <div data-abschnitt="themen">
+          <ThemenTabs />
+        </div>
 
-        <LogbuchSection />
+        <div data-abschnitt="logbuch">
+          <LogbuchSection />
+        </div>
 
         <section
           id="process"
+          data-abschnitt="ablauf"
           className="section section-muted border-y border-neutral-200 text-center scroll-mt-20"
         >
           <div className="mx-auto max-w-5xl px-6 lg:px-8">
@@ -439,10 +460,12 @@ export default async function MedipactLanding({
           </div>
         </section>
 
-        <OutcomeWand />
+        <div data-abschnitt="faelle">
+          <OutcomeWand />
+        </div>
 
         {/* Mission-Sektion (Palantir-Stil: Haltung statt Feature) */}
-        <section className="section section-accent border-y border-accent-100 text-center">
+        <section data-abschnitt="mission" className="section section-accent border-y border-accent-100 text-center">
           <div className="mx-auto max-w-3xl px-6 lg:px-8">
             <div className="eyebrow mb-4 justify-center">
               {t("mission.eyebrow")}
@@ -470,12 +493,17 @@ export default async function MedipactLanding({
           </div>
         </section>
 
-        <DidYouKnowSection facts={didYouKnowFacts} />
+        <div data-abschnitt="wussten">
+          <DidYouKnowSection facts={didYouKnowFacts} />
+        </div>
 
-        <NewsletterSignup variant="section" source="landing" />
+        <div data-abschnitt="newsletter">
+          <NewsletterSignup variant="section" source="landing" />
+        </div>
 
         <section
           id="cta"
+          data-abschnitt="cta"
           className="section section-strong border-t border-white/5 text-center"
         >
           <div className="mx-auto max-w-3xl px-6 lg:px-8">

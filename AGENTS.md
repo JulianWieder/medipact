@@ -211,7 +211,8 @@ nur setzen, wenn eine andere Seite darauf verlinkt. Links `[Text](/pfad)`
 gehen in `paragraph`, `list` und `callout`, nicht in FAQ und Tabellen.
 Rechtsaussagen am Gesetzestext prüfen und in allen Artikeln gleich halten
 (z. B. § 203 BGB: Mediation hemmt die Verjährung wie Verhandlungen, eine
-unbeantwortete Einladung nicht). `updated` nur bei inhaltlicher Änderung.
+unbeantwortete Einladung nicht). `kurz` („Kurz gesagt“) fasst nur zusammen,
+was im Artikel steht: bei Änderungen mitpflegen. `updated` nur bei inhaltlicher Änderung.
 
 ## Seitenaufrufe (eigenes Log, ohne Cookies)
 
@@ -225,3 +226,9 @@ Keine IP, kein User-Agent, keine Query-Strings, keine Kennung — nur deshalb
 läuft es ohne Banner (steht so in /datenschutz, Abschnitt 10). Wer Felder
 ergänzt, prüft das zuerst. Auswertung: `/intern/seitenaufrufe?k=<STATISTIK_SCHLUESSEL>`
 (ohne gesetzte Variable 404).
+
+Startseite: `StartseitenMessung.tsx` meldet gesehene Abschnitte
+(`data-abschnitt`) und Klicks auf eigene Links an `/api/startseite`
+(`startseite-JJJJ-MM-TT.jsonl`, nur Tag, keine Uhrzeit). Neuer Abschnitt:
+Schlüssel in `lib/startseitenMessung.ts` ergänzen. Im Kurz-Check nie Klicks
+zählen, das Ziel verriete das Ergebnis.
