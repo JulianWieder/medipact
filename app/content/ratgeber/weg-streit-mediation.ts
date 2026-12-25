@@ -27,7 +27,6 @@ export const article: RatgeberArticle = {
     "Streit in der Eigentümergemeinschaft um Beschlüsse, Kosten oder Verwalter? Wie Mediation eine Anfechtungsklage vermeidet – ab 49 € pro Partei.",
   eyebrow: "Ratgeber · Nachbarschaft",
   updated: "2026-10-31",
-  readingMinutes: 8,
   intro:
     "Ein Streit in der Eigentümergemeinschaft hat eine Besonderheit: Er endet nicht, wenn er entschieden ist. Wer eine Beschlussanfechtung gewinnt, wohnt danach weiter im selben Haus wie die überstimmte Mehrheit – und die nächste Eigentümerversammlung kommt bestimmt. Dieser Artikel zeigt, wie sich WEG-Konflikte klären lassen, bevor sie zur Klage werden.",
   blocks: [

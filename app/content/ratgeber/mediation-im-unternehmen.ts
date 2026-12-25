@@ -13,7 +13,6 @@ export const article: RatgeberArticle = {
     "Teamkonflikte kosten Produktivität und Mitarbeiter. Wie Mediation im Unternehmen wirkt, wann sie sich lohnt und was sie kostet – jetzt lesen.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
   updated: "2026-11-29",
-  readingMinutes: 9,
   intro:
     "Zwei Abteilungen blockieren sich, ein Team zerfällt in Lager, zwischen Führungskraft und Mitarbeitenden herrscht Eiszeit: Ungelöste Konflikte im Unternehmen sind teuer – durch Reibungsverluste, Krankheitstage, innere Kündigung und Fluktuation. Dieser Artikel richtet sich an Geschäftsführung, HR und Führungskräfte und zeigt, wann Mediation im Unternehmen das richtige Instrument ist und wie sie abläuft.",
   blocks: [

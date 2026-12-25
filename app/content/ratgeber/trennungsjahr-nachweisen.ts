@@ -22,9 +22,8 @@ export const article: RatgeberArticle = {
   description:
     "Ab wann läuft das Trennungsjahr – und wie belegen Sie den Beginn ohne Behörde? Was bei Versöhnungsversuchen gilt und warum das Datum bares Geld wert ist.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
-  updated: "2026-10-31",
+  updated: "2026-12-25",
   published: "2026-07-31",
-  readingMinutes: 7,
   intro:
     "Die häufigste Fehlannahme zuerst: Es gibt keine Behörde, bei der man eine Trennung anmeldet. Kein Formular, kein Amt, kein Stempel. Das Trennungsjahr beginnt an dem Tag, an dem Sie tatsächlich getrennt leben – und Sie selbst bestimmen, wie gut dieser Tag später belegbar ist. Dieser Artikel zeigt, worauf es dabei ankommt.",
   blocks: [
@@ -130,7 +129,7 @@ export const article: RatgeberArticle = {
         "Trennungsunterhalt kann ab der Trennung verlangt werden – rückwirkend allerdings nur eingeschränkt. Wer zu lange wartet, verliert Monate.",
         "Die steuerliche Zusammenveranlagung ist letztmalig für das Jahr der Trennung möglich; danach ändert sich die Steuerklasse.",
         "Der Zugewinnausgleich stellt zwar auf die Zustellung des Scheidungsantrags ab – die Trennung bestimmt aber, wann dieser überhaupt gestellt werden kann.",
-        "Nach einem Jahr Trennung und beiderseitigem Einverständnis kann geschieden werden; ohne Zustimmung dauert es deutlich länger.",
+        "Nach einem Jahr Trennung und beiderseitigem Einverständnis kann geschieden werden; ohne Zustimmung wird das Scheitern der Ehe erst nach drei Jahren Trennung unwiderlegbar vermutet (§ 1566 BGB). Vorher muss das Gericht überzeugt sein, dass die Ehe gescheitert ist.",
       ],
     },
     {
@@ -193,7 +192,7 @@ export const article: RatgeberArticle = {
     {
       question: "Kann man sich ohne Trennungsjahr scheiden lassen?",
       answer:
-        "Nur in seltenen Härtefällen, in denen ein Festhalten an der Ehe unzumutbar wäre – die Anforderungen daran sind hoch. Der Regelfall ist: nach einem Jahr Trennung mit Zustimmung beider Seiten, ohne Zustimmung erst nach deutlich längerer Zeit. Lassen Sie einen möglichen Härtefall anwaltlich prüfen.",
+        "Nur in seltenen Härtefällen, in denen ein Festhalten an der Ehe unzumutbar wäre – die Anforderungen daran sind hoch. Der Regelfall ist: nach einem Jahr Trennung mit Zustimmung beider Seiten, ohne Zustimmung spätestens nach drei Jahren, vorher nur, wenn das Gericht vom Scheitern der Ehe überzeugt ist. Lassen Sie einen möglichen Härtefall anwaltlich prüfen.",
     },
   ],
   related: [

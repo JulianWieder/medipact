@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { JsonLd } from "@/app/components/JsonLd";
 import type { RatgeberArticle } from "@/app/content/ratgeberArtikel";
 import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
+import { abschnitte, leseMinuten, type Abschnitt } from "@/app/content/ratgeber/lesehilfe";
 import { PAARCHECK_URL, paarcheckTeaserDe } from "@/app/content/eignungscheck";
 
 const BASE_URL = "https://medipact.de";
@@ -65,6 +66,54 @@ function renderInline(text: string) {
   return parts;
 }
 
+/** Ab so vielen Zwischenüberschriften lohnt sich ein Inhaltsverzeichnis. */
+const INHALT_AB = 4;
+
+function InhaltListe({ eintraege }: { eintraege: Abschnitt[] }) {
+  return (
+    <ol className="space-y-2.5 text-sm leading-6">
+      {eintraege.map((e) => (
+        <li key={e.id}>
+          <a
+            href={`#${e.id}`}
+            className="block text-neutral-600 underline-offset-4 transition hover:text-accent-700 hover:underline"
+          >
+            {e.text}
+          </a>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/**
+ * Inhaltsverzeichnis ohne JavaScript: ab xl klebt es links neben dem Text,
+ * darunter steht es zugeklappt über dem Artikel.
+ */
+function InhaltAmRand({ eintraege }: { eintraege: Abschnitt[] }) {
+  return (
+    <nav aria-label="Inhalt dieses Artikels" className="hidden xl:block">
+      <div className="sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto border-l-2 border-accent-200 pl-5">
+        <p className="mb-3 text-sm font-semibold text-neutral-900">In diesem Artikel</p>
+        <InhaltListe eintraege={eintraege} />
+      </div>
+    </nav>
+  );
+}
+
+function InhaltKlappe({ eintraege }: { eintraege: Abschnitt[] }) {
+  return (
+    <details className="mb-10 rounded-2xl border border-neutral-200 bg-white xl:hidden">
+      <summary className="cursor-pointer px-6 py-4 font-semibold text-neutral-900">
+        In diesem Artikel ({eintraege.length} Abschnitte)
+      </summary>
+      <nav aria-label="Inhalt dieses Artikels" className="px-6 pb-5">
+        <InhaltListe eintraege={eintraege} />
+      </nav>
+    </details>
+  );
+}
+
 /**
  * Rendert einen Ratgeber-Artikel inkl. Article- + FAQPage-JSON-LD und
  * Breadcrumbs. Server-Component (kein State) — Inhalt kommt aus
@@ -72,6 +121,10 @@ function renderInline(text: string) {
  */
 export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle }) {
   const url = `${BASE_URL}/ratgeber/${article.slug}`;
+
+  const kapitel = abschnitte(article);
+  const idZuBlock = new Map(kapitel.map((k) => [k.index, k.id]));
+  const zeigeInhalt = kapitel.length >= INHALT_AB;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -153,9 +206,9 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
                 {article.intro}
               </p>
 
-              <p className="mt-6 text-sm text-neutral-400">
+              <p className="mt-6 text-sm text-neutral-500">
                 {publishedLabel && <>Veröffentlicht am {publishedLabel} · </>}
-                Aktualisiert am {updatedLabel} · ca. {article.readingMinutes} Min. Lesezeit
+                Aktualisiert am {updatedLabel} · ca. {leseMinuten(article)} Min. Lesezeit
               </p>
             </div>
           </div>
@@ -163,99 +216,103 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
 
         {/* Artikelinhalt */}
         <section className="section section-base">
-          <article className="container max-w-3xl">
-            {article.blocks.map((block, i) => {
-              if (block.type === "heading") {
-                return (
-                  <h2 key={i} id={block.id} className="heading-2 mt-12 first:mt-0 scroll-mt-24">
-                    {block.text}
-                  </h2>
-                );
-              }
-              if (block.type === "paragraph") {
-                return (
-                  <p key={i} className="mt-5 leading-8 text-neutral-700">
-                    {renderInline(block.text)}
-                  </p>
-                );
-              }
-              if (block.type === "list") {
-                return (
-                  <ul key={i} className="mt-5 space-y-2.5 text-neutral-700">
-                    {block.items.map((item, j) => (
-                      <li key={j} className="flex gap-3 leading-7">
-                        <span className="mt-0.5 font-bold text-accent-600">•</span>
-                        <span>{renderInline(item)}</span>
-                      </li>
-                    ))}
-                  </ul>
-                );
-              }
-              if (block.type === "callout") {
-                return (
-                  <div
-                    key={i}
-                    className="mt-6 rounded-2xl border border-accent-200 bg-accent-50/60 px-6 py-5 text-neutral-700 leading-7"
-                  >
-                    {renderInline(block.text)}
-                  </div>
-                );
-              }
-              if (block.type === "table") {
-                return (
-                  <div
-                    key={i}
-                    className="mt-8 overflow-x-auto rounded-2xl border border-neutral-200 bg-white shadow-sm"
-                  >
-                    <table className="w-full min-w-[560px] text-left text-sm">
-                      <caption className="sr-only">{block.caption}</caption>
-                      <thead>
-                        <tr className="border-b border-neutral-200 bg-neutral-50 text-neutral-900">
-                          {block.headers.map((h) => (
-                            <th key={h} scope="col" className="px-5 py-4 font-semibold">
-                              {h}
-                            </th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {block.rows.map((row, r) => (
-                          <tr
-                            key={r}
-                            className="border-b border-neutral-100 last:border-0"
-                          >
-                            {row.map((cell, c) =>
-                              c === 0 ? (
-                                <th
-                                  key={c}
-                                  scope="row"
-                                  className="px-5 py-4 font-semibold text-neutral-900"
-                                >
-                                  {cell}
-                                </th>
-                              ) : (
-                                <td key={c} className="px-5 py-4 leading-6 text-neutral-600">
-                                  {cell}
-                                </td>
-                              ),
-                            )}
+          <div className="container xl:grid xl:grid-cols-[13rem_minmax(0,45rem)_13rem] xl:justify-between">
+            {zeigeInhalt && <InhaltAmRand eintraege={kapitel} />}
+            <article className="mx-auto w-full max-w-[45rem] min-w-0 xl:col-start-2">
+              {zeigeInhalt && <InhaltKlappe eintraege={kapitel} />}
+              {article.blocks.map((block, i) => {
+                if (block.type === "heading") {
+                  return (
+                    <h2 key={i} id={idZuBlock.get(i)} className="heading-2 mt-12 first:mt-0 scroll-mt-24">
+                      {block.text}
+                    </h2>
+                  );
+                }
+                if (block.type === "paragraph") {
+                  return (
+                    <p key={i} className="mt-5 leading-8 text-neutral-700">
+                      {renderInline(block.text)}
+                    </p>
+                  );
+                }
+                if (block.type === "list") {
+                  return (
+                    <ul key={i} className="mt-5 space-y-2.5 text-neutral-700">
+                      {block.items.map((item, j) => (
+                        <li key={j} className="flex gap-3 leading-7">
+                          <span className="mt-0.5 font-bold text-accent-600">•</span>
+                          <span>{renderInline(item)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  );
+                }
+                if (block.type === "callout") {
+                  return (
+                    <div
+                      key={i}
+                      className="mt-6 rounded-2xl border border-accent-200 bg-accent-50/60 px-6 py-5 text-neutral-700 leading-7"
+                    >
+                      {renderInline(block.text)}
+                    </div>
+                  );
+                }
+                if (block.type === "table") {
+                  return (
+                    <div
+                      key={i}
+                      className="mt-8 overflow-x-auto rounded-2xl border border-neutral-200 bg-white shadow-sm"
+                    >
+                      <table className="w-full min-w-[560px] text-left text-sm">
+                        <caption className="sr-only">{block.caption}</caption>
+                        <thead>
+                          <tr className="border-b border-neutral-200 bg-neutral-50 text-neutral-900">
+                            {block.headers.map((h) => (
+                              <th key={h} scope="col" className="px-5 py-4 font-semibold">
+                                {h}
+                              </th>
+                            ))}
                           </tr>
-                        ))}
-                      </tbody>
-                    </table>
+                        </thead>
+                        <tbody>
+                          {block.rows.map((row, r) => (
+                            <tr
+                              key={r}
+                              className="border-b border-neutral-100 last:border-0"
+                            >
+                              {row.map((cell, c) =>
+                                c === 0 ? (
+                                  <th
+                                    key={c}
+                                    scope="row"
+                                    className="px-5 py-4 font-semibold text-neutral-900"
+                                  >
+                                    {cell}
+                                  </th>
+                                ) : (
+                                  <td key={c} className="px-5 py-4 leading-6 text-neutral-600">
+                                    {cell}
+                                  </td>
+                                ),
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                }
+                // cta
+                return (
+                  <div key={i} className="mt-8">
+                    <Link href={block.href} className="btn btn-primary">
+                      {block.text}
+                    </Link>
                   </div>
                 );
-              }
-              // cta
-              return (
-                <div key={i} className="mt-8">
-                  <Link href={block.href} className="btn btn-primary">
-                    {block.text}
-                  </Link>
-                </div>
-              );
-            })}
-          </article>
+              })}
+            </article>
+          </div>
         </section>
 
         <CheckBand article={article} />

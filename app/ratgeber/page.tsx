@@ -11,6 +11,7 @@ import {
   ratgeberCategories,
   type RatgeberArticle,
 } from "@/app/content/ratgeberArtikel";
+import { leseMinuten } from "@/app/content/ratgeber/lesehilfe";
 import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 import ratgeberHero from "@/fotos/medi_ratgeber.jpg";
 import { pageMetadata } from "@/lib/seo";
@@ -152,7 +153,7 @@ function ArtikelKarte({
       }`}
     >
       <span className="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-500">
-        {a.readingMinutes} Min. Lesezeit
+        {leseMinuten(a)} Min. Lesezeit
       </span>
       <h3
         className={`mt-3 font-bold leading-snug text-neutral-900 group-hover:text-accent-700 ${

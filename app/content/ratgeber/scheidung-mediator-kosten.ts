@@ -43,7 +43,6 @@ export const article: RatgeberArticle = {
     "Scheidung mit Mediator: meist 150–250 € pro Stunde, geteilt durch beide. Vergleich zu Anwalt & Gericht – oder Festpreis ab 399 € je Partei.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-11-29",
-  readingMinutes: 10,
   intro:
     "Eine Scheidung mit Mediator kostet in der Regel deutlich weniger als zwei Anwälte plus Gerichtsverfahren – vor allem, weil weniger gestritten und schneller entschieden wird. Online geführt wird sie noch einmal deutlich günstiger, ohne dass inhaltlich weniger geklärt wird. Dieser Artikel zeigt, welche Preismodelle üblich sind, womit Sie insgesamt rechnen müssen, wer bezahlt, wie gut die Erfolgsaussichten stehen und wann sich Mediation nicht mehr lohnt.",
   blocks: [

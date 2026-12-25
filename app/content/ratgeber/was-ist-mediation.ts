@@ -18,7 +18,6 @@ export const article: RatgeberArticle = {
     "Mediation einfach erklärt: Was sie bedeutet, wie ein Verfahren abläuft, wann es sich eignet und welche Vorteile es gegenüber dem Gericht hat.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-21",
-  readingMinutes: 10,
   intro:
     "Die meisten Menschen suchen nicht nach „Mediation“, weil sie das Wort interessiert. Sie suchen danach, weil etwas festgefahren ist: Die Gespräche mit dem Ex-Partner enden jedes Mal im selben Vorwurf, die Schwester antwortet nicht mehr, der Geschäftspartner schreibt nur noch über seinen Anwalt. Mediation ist der Weg, einen solchen Konflikt außergerichtlich und einvernehmlich zu lösen – mit Unterstützung einer neutralen Person, aber in Ihrer eigenen Verantwortung. Dieser Artikel erklärt, was Mediation genau ist, wie sie abläuft, was das Gesetz dazu sagt und wann sie die bessere Wahl ist.",
   blocks: [

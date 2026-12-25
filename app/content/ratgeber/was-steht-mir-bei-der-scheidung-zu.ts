@@ -20,9 +20,8 @@ export const article: RatgeberArticle = {
   description:
     "Zugewinn, Unterhalt, Rente, Hausrat: Was bei einer Scheidung tatsächlich aufgeteilt wird, was nicht – und woran sich die Höhe bemisst.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
-  updated: "2026-07-31",
+  updated: "2026-12-25",
   published: "2026-07-31",
-  readingMinutes: 9,
   intro:
     "Diese Frage wird meist nachts gestellt, wenn die Entscheidung noch nicht gefallen ist. Die ehrliche Antwort lautet: Es gibt nicht die eine Summe, die Ihnen zusteht. Es gibt vier voneinander unabhängige Bereiche, die getrennt geregelt werden – und in drei davon können Sie mitbestimmen. Dieser Artikel zeigt, welche das sind und woran sich die Höhe bemisst.",
   blocks: [
@@ -54,7 +53,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Der Zugewinnausgleich wird nur durchgeführt, wenn ihn jemand verlangt. Er passiert nicht von selbst. Wer schweigt, verzichtet faktisch – und das ist der teuerste vermeidbare Fehler in diesem Bereich.",
+      text: "Der Zugewinnausgleich wird nur durchgeführt, wenn ihn jemand verlangt. Er passiert nicht von selbst. Und er verjährt: in der Regel drei Jahre nach dem Ende des Jahres, in dem die Scheidung rechtskräftig wurde und Sie davon wussten (§§ 195, 199 BGB). Wer bis dahin nichts unternimmt, kann leer ausgehen – das ist der teuerste vermeidbare Fehler in diesem Bereich.",
     },
     {
       type: "heading",
@@ -66,7 +65,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Anders als beim Zugewinn führt das Gericht den Versorgungsausgleich bei Ehen ab einer gewissen Dauer von Amts wegen durch. Sie müssen ihn nicht beantragen. Für viele ist das langfristig der wertvollste Posten der ganzen Scheidung – und der, über den am wenigsten gesprochen wird.",
+      text: "Anders als beim Zugewinn führt das Gericht den Versorgungsausgleich von Amts wegen durch, Sie müssen ihn nicht beantragen. Eine Ausnahme gilt für kurze Ehen: Bei einer Ehezeit von bis zu drei Jahren findet er nur auf Antrag statt (§ 3 Abs. 3 VersAusglG). Für viele ist das langfristig der wertvollste Posten der ganzen Scheidung – und der, über den am wenigsten gesprochen wird.",
     },
     {
       type: "heading",
@@ -112,7 +111,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "heading",
-      text: "Was Ihnen niemand zusteht: eine schnelle Antwort",
+      text: "Was Ihnen niemand geben kann: eine schnelle Antwort",
     },
     {
       type: "paragraph",
@@ -153,7 +152,7 @@ export const article: RatgeberArticle = {
     {
       question: "Was steht mir bei einer Scheidung zu?",
       answer:
-        "Vier Dinge werden getrennt geregelt: der Zugewinnausgleich (die Hälfte des Vermögenszuwachses des anderen), der Versorgungsausgleich (hälftige Teilung der in der Ehe erworbenen Rentenanwartschaften), Unterhalt für Kinder und gegebenenfalls für Sie selbst sowie die Nutzung von Wohnung und Hausrat. Eine pauschale Summe gibt es nicht.",
+        "Vier Dinge werden getrennt geregelt: der Zugewinnausgleich (wer in der Ehe mehr dazugewonnen hat, zahlt die Hälfte des Unterschieds), der Versorgungsausgleich (hälftige Teilung der in der Ehe erworbenen Rentenanwartschaften), Unterhalt für Kinder und gegebenenfalls für Sie selbst sowie die Nutzung von Wohnung und Hausrat. Eine pauschale Summe gibt es nicht.",
     },
     {
       question: "Wird bei einer Scheidung das Vermögen halbiert?",
@@ -173,7 +172,7 @@ export const article: RatgeberArticle = {
     {
       question: "Muss ich den Zugewinnausgleich beantragen?",
       answer:
-        "Ja. Anders als der Versorgungsausgleich, den das Gericht bei entsprechend langer Ehe von Amts wegen durchführt, wird der Zugewinnausgleich nur auf Verlangen ausgeglichen. Wer ihn nicht geltend macht, bekommt ihn nicht. Lassen Sie deshalb vor einer Einigung anwaltlich prüfen, ob und in welcher Höhe Ihnen ein Anspruch zusteht.",
+        "Ja. Anders als der Versorgungsausgleich, den das Gericht bei einer Ehezeit von mehr als drei Jahren von Amts wegen durchführt, wird der Zugewinnausgleich nur auf Verlangen ausgeglichen. Wer ihn nicht geltend macht, bekommt ihn nicht, und der Anspruch verjährt in der Regel nach drei Jahren. Lassen Sie deshalb vor einer Einigung anwaltlich prüfen, ob und in welcher Höhe Ihnen ein Anspruch zusteht.",
     },
   ],
   related: [

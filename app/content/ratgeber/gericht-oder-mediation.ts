@@ -16,7 +16,6 @@ export const article: RatgeberArticle = {
     "Mediation oder Gerichtsverfahren? Kosten, Dauer, Ergebnis und Vertraulichkeit im direkten Vergleich – und wann der Weg vor Gericht trotzdem richtig ist.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-29",
-  readingMinutes: 8,
   intro:
     "„Wir sehen uns vor Gericht.“ Der Satz fühlt sich stark an. Nach Gerechtigkeit. Nach: Jetzt wird das endlich geklärt. Aber zwischen diesem Satz und einem Urteil liegen Monate oder Jahre, eine Rechnung, die du heute nicht kennst – und ein Ausgang, den dir niemand versprechen kann. Dieser Artikel zeigt, was vor Gericht wirklich passiert. Und welchen Weg du gehen kannst, bevor du diesen Satz aussprichst.",
   blocks: [
@@ -113,7 +112,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Selbst wenn du gewinnst" },
     {
       type: "paragraph",
-      text: "Sagen wir, es läuft gut. Du bekommst dein Urteil. Was du damit noch nicht hast: dein Geld. Ein Urteil muss vollstreckt werden – und wenn bei der Gegenseite nichts zu holen ist, hast du gewonnen und stehst trotzdem mit leeren Händen da. Was du danach sicher nicht mehr hast: eine Beziehung zur Gegenseite. Der Nachbar wohnt aber weiter nebenan. Die Miterbin bleibt deine Schwester. Der Geschäftspartner sitzt weiter im selben Markt, manchmal im selben Büro. Ein Prozess kennt nur Sieger und Verlierer – und produziert erstaunlich oft zwei Verlierer.",
+      text: "Sagen wir, es läuft gut. Du bekommst dein Urteil. Was du damit noch nicht hast: dein Geld. Ein Urteil muss vollstreckt werden – und wenn bei der Gegenseite nichts zu holen ist, hast du gewonnen und stehst trotzdem mit leeren Händen da. Was du danach sicher nicht mehr hast: eine Beziehung zur Gegenseite. Der Nachbar wohnt aber weiter nebenan. Die Miterbin bleibt deine Schwester. Der Geschäftspartner sitzt weiter im selben Markt, manchmal im selben Büro. Warum ein Urteil oft zu spät käme, zeigt der Fall [Auftrag schiefgelaufen, Anzahlung weg](/ratgeber/auftrag-schiefgelaufen-anzahlung). Ein Prozess kennt nur Sieger und Verlierer – und produziert erstaunlich oft zwei Verlierer.",
     },
     {
       type: "paragraph",

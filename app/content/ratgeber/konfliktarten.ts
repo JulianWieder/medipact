@@ -25,7 +25,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-08",
   published: "2026-10-16",
-  readingMinutes: 7,
   intro:
     "Konflikte wirken oft chaotisch – dahinter stecken aber wiederkehrende Muster. Die Konfliktforschung unterscheidet sechs zentrale Konfliktarten: Sachkonflikt, Interessenkonflikt, Beziehungskonflikt, Wertekonflikt, Rollenkonflikt und Machtkonflikt. Wer sie erkennt, versteht, warum ein Streit festgefahren ist und welcher Lösungsweg passt.",
   blocks: [

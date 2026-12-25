@@ -6,7 +6,7 @@
 // Erbauseinandersetzung).
 //
 // ACHTUNG: Der Pflichtteil ist stark verrechtlicht (Höhe, Auskunftsanspruch,
-// Verjährung, Pflichtteilsergänzung). Der Text nennt bewusst KEINE Fristen,
+// Verjährung, Pflichtteilsergänzung). Der Text nennt bewusst KEINE Fristlängen,
 // Quoten oder Beträge und verweist konsequent auf anwaltliche Prüfung.
 // Vor Veröffentlichung juristisch gegenlesen.
 //
@@ -23,8 +23,7 @@ export const article: RatgeberArticle = {
   description:
     "Pflichtteil einfordern, ohne dass die Familie zerbricht: warum Mediation hier oft besser wirkt als eine Klage – Ablauf, Auszahlung, Kosten, Grenzen.",
   eyebrow: "Ratgeber · Familie & Erbe",
-  updated: "2026-10-31",
-  readingMinutes: 8,
+  updated: "2026-12-25",
   intro:
     "Beim Pflichtteil geht es formal um einen Geldanspruch. Tatsächlich geht es fast immer um etwas anderes: um die Frage, warum jemand enterbt oder übergangen wurde, und was das über die Beziehung sagt. Ein Prozess klärt nur den Betrag – und macht den Riss endgültig. Dieser Artikel zeigt, wie sich ein Pflichtteil verhandeln lässt, ohne dass am Ende niemand mehr miteinander spricht.",
   blocks: [
@@ -109,7 +108,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Pflichtteilsansprüche verjähren. Eine Mediation hemmt Fristen nicht automatisch, und ein laufendes Gespräch schützt nicht davor, dass ein Anspruch untergeht. Wenn eine Verjährung absehbar ist, klären Sie das vor dem Start anwaltlich – nötigenfalls wird der Anspruch fristwahrend geltend gemacht und parallel verhandelt. Beides schließt sich nicht aus.",
+      text: "Pflichtteilsansprüche verjähren. Solange beide Seiten über den Anspruch verhandeln, ist die Verjährung nach § 203 BGB gehemmt, und eine Mediation gilt als solche Verhandlung. Verlassen sollten Sie sich darauf trotzdem nicht: Die bloße Einladung genügt nicht, solange die andere Seite sich nicht auf Gespräche einlässt, und verweigert eine Seite die Fortsetzung, läuft die Frist weiter. Halten Sie deshalb Beginn und Ende der Gespräche schriftlich fest. Ist eine Verjährung absehbar, klären Sie das vor dem Start anwaltlich – nötigenfalls wird der Anspruch fristwahrend geltend gemacht und parallel verhandelt. Beides schließt sich nicht aus.",
     },
     {
       type: "callout",
@@ -152,7 +151,7 @@ export const article: RatgeberArticle = {
     {
       question: "Hemmt eine Mediation die Verjährung des Pflichtteils?",
       answer:
-        "Nicht automatisch. Ein laufendes Gespräch schützt nicht davor, dass ein Anspruch verjährt. Wenn eine Frist absehbar abläuft, lassen Sie das vor dem Start anwaltlich klären – der Anspruch kann fristwahrend geltend gemacht und parallel mediiert werden. Beides schließt sich ausdrücklich nicht aus.",
+        "In der Regel ja: Solange beide Seiten über den Anspruch verhandeln, ist die Verjährung nach § 203 BGB gehemmt, und eine Mediation gilt als Verhandlung. Eine unbeantwortete Einladung reicht dafür aber nicht, und nach einem Abbruch läuft die Frist weiter. Wenn eine Frist absehbar abläuft, lassen Sie das vor dem Start anwaltlich klären – der Anspruch kann fristwahrend geltend gemacht und parallel mediiert werden.",
     },
     {
       question: "Was tun, wenn der Erbe keine Auskunft gibt?",

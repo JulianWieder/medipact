@@ -14,7 +14,6 @@ export const article: RatgeberArticle = {
     "Ein Konflikt-Journal hilft, Gefühle zu sortieren und klarer zu entscheiden. So führen Sie es richtig – privat und getrennt von der Faktendokumentation.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-07-22",
-  readingMinutes: 9,
   intro:
     "In einem Konflikt gibt es zwei Ebenen: das, was passiert – und das, was es mit Ihnen macht. Für die Fakten gibt es das Streit-Tagebuch. Für alles andere gibt es das Konflikt-Journal: einen streng privaten Ort für Wut, Zweifel, Ängste und die Gedanken, die Sie (noch) niemandem zeigen wollen. Dieser Ratgeber erklärt, warum genau diese Trennung so wirksam ist und wie Sie ein Journal führen, das Ihnen wirklich hilft.",
   blocks: [

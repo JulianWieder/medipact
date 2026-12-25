@@ -199,6 +199,17 @@ im Kern ergänzen. Kern nicht erreichbar → Hinweis statt Absturz.
 Profilseiten bleiben noindex, keine Kontaktdaten. Die Profiladresse
 verlinkt der Workspace, nicht umbenennen. Keine Fallbewertung (RDG).
 
+## Ratgeber-Artikel (`app/content/ratgeber/`)
+
+Lesezeit, Anker und Inhaltsverzeichnis („In diesem Artikel“, ab 4 Zwischen-
+überschriften; ab xl am Rand, sonst zum Aufklappen) leitet `lesehilfe.ts` aus
+den Blöcken ab: nichts davon von Hand pflegen. Eine `id` an einer Überschrift
+nur setzen, wenn eine andere Seite darauf verlinkt. Links `[Text](/pfad)`
+gehen in `paragraph`, `list` und `callout`, nicht in FAQ und Tabellen.
+Rechtsaussagen am Gesetzestext prüfen und in allen Artikeln gleich halten
+(z. B. § 203 BGB: Mediation hemmt die Verjährung wie Verhandlungen, eine
+unbeantwortete Einladung nicht). `updated` nur bei inhaltlicher Änderung.
+
 ## Seitenaufrufe (eigenes Log, ohne Cookies)
 
 Neben GA4 (nur mit Einwilligung, `Analytics.tsx`) zählt die Website jeden

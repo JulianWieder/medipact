@@ -22,9 +22,8 @@ export const article: RatgeberArticle = {
   description:
     "Erst einmal niemand. Wann eine Zuweisung möglich ist, was der Mietvertrag bedeutet und warum ein vorschneller Auszug teuer werden kann.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
-  updated: "2026-07-31",
+  updated: "2026-12-25",
   published: "2026-07-31",
-  readingMinutes: 8,
   intro:
     "Die kurze Antwort: erst einmal niemand. Beide Ehegatten dürfen in der gemeinsamen Wohnung bleiben, unabhängig davon, wem sie gehört oder wer im Mietvertrag steht. Wer auszieht, tut das freiwillig – und sollte vorher wissen, was das auslöst. Dieser Artikel erklärt, wann das anders ist und welcher Fehler am häufigsten gemacht wird.",
   blocks: [
@@ -75,7 +74,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wichtig zur Einordnung: Der Auszug ändert nichts am Eigentum und nichts an Ihrer Verpflichtung aus einem Mietvertrag. Wer den Mietvertrag mitunterschrieben hat, schuldet dem Vermieter weiterhin die Miete – auch wenn er dort nicht mehr wohnt. Aus dem Vertrag kommt man nur mit Zustimmung des Vermieters heraus.",
+      text: "Wichtig zur Einordnung: Der Auszug ändert nichts am Eigentum und nichts an Ihrer Verpflichtung aus einem Mietvertrag. Wer den Mietvertrag mitunterschrieben hat, schuldet dem Vermieter weiterhin die Miete – auch wenn er dort nicht mehr wohnt. Während der Trennung kommt man aus einem gemeinsamen Vertrag nur heraus, wenn der Vermieter zustimmt oder beide zusammen kündigen. Nach der Scheidung ist es einfacher: Teilen beide Ehegatten dem Vermieter mit, wem die Wohnung überlassen wird, führt dieser den Mietvertrag allein fort (§ 1568a Abs. 3 BGB).",
     },
     {
       type: "heading",
@@ -147,7 +146,7 @@ export const article: RatgeberArticle = {
     {
       question: "Muss ich weiter Miete zahlen, wenn ich ausgezogen bin?",
       answer:
-        "Wenn Sie den Mietvertrag mitunterschrieben haben: ja. Gegenüber dem Vermieter bleiben Sie verpflichtet, auch wenn Sie dort nicht mehr wohnen. Aus dem Vertrag kommen Sie nur mit Zustimmung des Vermieters heraus. Wer intern etwas anderes vereinbart, regelt damit nur das Verhältnis untereinander, nicht das zum Vermieter.",
+        "Wenn Sie den Mietvertrag mitunterschrieben haben: ja. Gegenüber dem Vermieter bleiben Sie verpflichtet, auch wenn Sie dort nicht mehr wohnen. Während der Trennung kommen Sie nur mit Zustimmung des Vermieters oder durch eine gemeinsame Kündigung heraus. Nach der Scheidung genügt es, wenn beide dem Vermieter mitteilen, wer die Wohnung behält (§ 1568a Abs. 3 BGB). Wer intern etwas anderes vereinbart, regelt damit nur das Verhältnis untereinander, nicht das zum Vermieter.",
     },
     {
       question: "Kann man sich trennen, ohne auszuziehen?",

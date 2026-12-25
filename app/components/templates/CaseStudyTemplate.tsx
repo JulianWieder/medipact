@@ -381,8 +381,8 @@ export function CaseStudyTemplate({
                     >
                       §
                     </span>
-                    <div>
-                      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-700">
+                    <div className="min-w-0">
+                      <p className="hyphens-auto break-words text-xs font-semibold uppercase tracking-[0.2em] text-accent-700">
                         {notiz.norm}
                       </p>
                       <p className="mt-3 leading-8 text-neutral-700">

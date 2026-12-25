@@ -33,7 +33,6 @@ export const article: RatgeberArticle = {
     "Was bedeutet schwelender Konflikt? Definition, Beispiele aus Familie, Job und Nachbarschaft, 5 Warnsignale – und wie Sie gegensteuern, bevor es eskaliert.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-12-19",
-  readingMinutes: 8,
   intro:
     "Ein schwelender Konflikt ist ein Streit, der noch nicht offen ausgebrochen ist, aber unter der Oberfläche weiterwirkt. Die meisten Konflikte beginnen nicht mit einem Knall, sondern mit einem Knirschen: eine Bemerkung, die hängen bleibt, eine E-Mail im falschen Ton, ein Nachbar, der plötzlich nicht mehr grüßt. Monatelang ist unklar, ob sich das auswächst oder hochschaukelt. Genau in dieser Schwebephase machen viele den gleichen Fehler – sie tun nichts, bis es zu spät ist. Die Alternative heißt: strukturiert beobachten. So behalten Sie den Überblick, ohne den Konflikt größer zu machen, als er ist.",
   blocks: [
@@ -52,8 +51,8 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Familie: Seit dem Streit über die Pflege der Mutter telefonieren die Geschwister nur noch, wenn es sein muss – und jedes Gespräch endet mit einer Spitze.",
-        "Arbeit: Eine Kollegin wird nicht mehr zu Besprechungen eingeladen. Niemand sagt etwas, aber Informationen erreichen sie nur noch über Umwege.",
-        "Nachbarschaft: Der Nachbar grüßt nicht mehr, seit es um die Hecke ging. Jetzt steht sein Auto regelmäßig halb vor Ihrer Einfahrt.",
+        "Arbeit: Eine Kollegin wird nicht mehr zu Besprechungen eingeladen. Niemand sagt etwas, aber Informationen erreichen sie nur noch über Umwege. Häuft sich das, hilft ein [Mobbing-Tagebuch](/ratgeber/mobbing-tagebuch-fuehren).",
+        "Nachbarschaft: Der Nachbar grüßt nicht mehr, seit es um [die Höhe der Hecke](/ratgeber/hecke-nachbar-hoehe) ging. Jetzt steht sein Auto regelmäßig halb vor Ihrer Einfahrt.",
         "Paarbeziehung: Über das Geld wird nicht mehr gestritten, sondern geschwiegen – und jede größere Ausgabe wird still gegeneinander aufgerechnet.",
       ],
     },

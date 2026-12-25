@@ -36,7 +36,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-07-31",
   published: "2026-07-31",
-  readingMinutes: 11,
   intro:
     "Nein, Sie müssen nicht verkaufen. Niemand kann Sie dazu zwingen, solange Sie sich einigen. Zwangsläufig wird ein Verkauf erst, wenn Sie sich nicht einigen – dann entscheidet am Ende ein Verfahren, das für beide Seiten das schlechteste Ergebnis bringt. Dieser Artikel zeigt die vier realistischen Wege und die eine Hürde, die fast immer unterschätzt wird.",
   blocks: [

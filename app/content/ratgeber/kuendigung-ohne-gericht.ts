@@ -8,8 +8,7 @@ export const article: RatgeberArticle = {
   description:
     "Gekündigt worden? Welche Fristen laufen, was Sie sofort tun sollten und wie sich ein Arbeitsgerichtsverfahren vermeiden lässt.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
-  updated: "2026-07-15",
-  readingMinutes: 7,
+  updated: "2026-12-25",
   intro:
     "Der Moment, in dem das Kündigungsschreiben auf dem Tisch liegt, fühlt sich an wie ein Sturz ins Bodenlose. Gestern noch Kollegin, Projektleiter, Teil des Teams – heute eine Personalnummer mit Fristablauf. Was dann beginnt, ist selten ein geordneter Prozess, sondern eine emotionale Achterbahnfahrt: Schock, Wut, Angst, Verhandeln, irgendwann Neuorientierung. Der Reflex heißt oft: Anwalt, Klage, Arbeitsgericht. Dabei gibt es einen Weg, der schneller ist, weniger zerstört und am Ende häufig mehr für beide Seiten herausholt.",
   blocks: [
@@ -46,7 +45,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Wichtig: Mediation ersetzt keine Fristen. Wer sich die Möglichkeit einer Kündigungsschutzklage offenhalten will, muss sie in der Regel innerhalb von drei Wochen nach Zugang der Kündigung erheben. Eine Mediation kann parallel starten oder nach Klageerhebung – viele Verfahren enden dann mit einer Einigung statt eines Urteils. Im Zweifel rechtlich beraten lassen.",
+      text: "Wichtig: Mediation ersetzt keine Fristen. Wer sich die Möglichkeit einer Kündigungsschutzklage offenhalten will, muss sie in der Regel innerhalb von drei Wochen nach Zugang der Kündigung erheben. Eine Mediation kann parallel starten oder nach Klageerhebung – viele Verfahren enden dann mit einer Einigung statt eines Urteils. Melden Sie sich außerdem bei der Agentur für Arbeit arbeitsuchend: spätestens drei Monate vor dem Ende des Arbeitsverhältnisses, bei kürzerer Zeit innerhalb von drei Tagen nach der Kündigung (§ 38 SGB III). Das gilt auch, während Sie noch verhandeln. Im Zweifel rechtlich beraten lassen.",
     },
     { type: "heading", text: "Warum sich dieser Text auch an die Personalabteilung richtet" },
     {

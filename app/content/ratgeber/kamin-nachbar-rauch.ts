@@ -19,7 +19,6 @@ export const article: RatgeberArticle = {
     "Rauch vom Kamin nebenan, ein zu hoher Zaun, ein Ultimatum: Was hinter einem eskalierten Nachbarschaftsstreit steckt und wie eine Mediation den Ausweg öffnet.",
   eyebrow: "Ratgeber · Nachbarschaft",
   updated: "2026-12-12",
-  readingMinutes: 8,
   intro:
     "Abends steht Frau Hartmann am Schlafzimmerfenster und sieht Rauch aus dem Schornstein nebenan aufsteigen. Ihr Herz schlägt schneller. Ein paar Meter weiter freuen sich zwei Männer über das erste Feuer in ihrem neuen Zuhause. Keiner von ihnen ahnt, dass gerade ein Streit beginnt, der alle drei Jahre kosten wird. Nachbarschaftsstreits fangen fast immer klein an: ein Kamin, ein Zaun, ein paar Büsche. Und irgendwann reden Menschen, die Wand an Wand wohnen, nur noch schriftlich miteinander. Dieser Artikel zeigt, was hinter so einem Streit stecken kann und warum es fast immer einen Ausgang gibt.",
   blocks: [
@@ -123,7 +122,7 @@ export const article: RatgeberArticle = {
         "Neutrale Messung: Ein Schornsteinfeger prüft die Emissionen, die Kosten werden geteilt. Das ersetzt den Streit über Wahrnehmungen durch eine gemeinsame Grundlage.",
         "Rücksicht beim Heizen: kein Feuer bei Wind in Richtung Nachbarhaus, feste Heizzeiten, nur trockenes Holz, eventuell ein Feinstaubfilter.",
         "Kurze Ankündigung: eine Nachricht vor dem Anheizen. Wer vorher Bescheid weiß, kann das Fenster schließen und fühlt sich nicht ausgeliefert.",
-        "Ausgleich beim Zaun: Rückbau auf die zulässige Höhe, neue Bepflanzung an der Grenze gemeinsam auswählen.",
+        "Ausgleich beim Zaun: Rückbau auf die zulässige Höhe, neue Bepflanzung an der Grenze gemeinsam auswählen. Was dabei gilt, steht unter [Wie hoch darf die Hecke des Nachbarn sein?](/ratgeber/hecke-nachbar-hoehe)",
         "Regel für künftige Konflikte: erst miteinander reden, bevor jemand einen Brief schreibt oder einen Anwalt einschaltet.",
         "Testphase: die Vereinbarung eine Heizperiode lang ausprobieren und danach gemeinsam auswerten.",
       ],

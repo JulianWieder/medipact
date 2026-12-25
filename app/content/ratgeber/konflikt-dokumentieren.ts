@@ -18,7 +18,6 @@ export const article: RatgeberArticle = {
     "Streit richtig dokumentieren: Was ins Konflikttagebuch gehört, eine Vorlage zum Übernehmen, Lärm- und Gedächtnisprotokoll und wie Sie WhatsApp & E-Mails sichern.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-12-14",
-  readingMinutes: 12,
   intro:
     "Ob Dauerlärm von nebenan, eskalierende E-Mails in der Erbengemeinschaft oder immer dasselbe Streitthema in der Trennung: Wer einen Konflikt dokumentiert, verschafft sich Überblick, Entlastung und eine belastbare Grundlage für jeden späteren Schritt – Gespräch, Mediation oder notfalls Gericht. Dieser Ratgeber zeigt, wie ein gutes Streit-Tagebuch aussieht, gibt Ihnen eine Vorlage an die Hand und erklärt, welche Fehler Sie vermeiden sollten.",
   blocks: [
@@ -115,7 +114,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Sonderfall Lärmprotokoll: Nachbarschaftsstreit dokumentieren" },
     {
       type: "paragraph",
-      text: "Beim Streit um Lärm ist die Dokumentation besonders wichtig, weil einzelne Vorfälle harmlos wirken – erst die Häufung macht die Belastung greifbar. Ein Lärmprotokoll hält für jeden Vorfall fest: Datum, Beginn und Ende (Dauer!), Art des Geräuschs (Musik, Bohren, Hundegebell, Trittschall), wahrgenommene Lautstärke und die Auswirkung auf Sie (z. B. Kinder aufgewacht). Führen Sie das Protokoll über mehrere Wochen – so entsteht ein Bild, das sich weder wegdiskutieren noch als Einzelfall abtun lässt.",
+      text: "Beim Streit um Lärm ist die Dokumentation besonders wichtig, weil einzelne Vorfälle harmlos wirken – erst die Häufung macht die Belastung greifbar. Ein Lärmprotokoll hält für jeden Vorfall fest: Datum, Beginn und Ende (Dauer!), Art des Geräuschs (Musik, Bohren, Hundegebell, Trittschall), wahrgenommene Lautstärke und die Auswirkung auf Sie (z. B. Kinder aufgewacht). Führen Sie das Protokoll über mehrere Wochen – so entsteht ein Bild, das sich weder wegdiskutieren noch als Einzelfall abtun lässt. Dasselbe hilft bei Geruch: Wie ein Streit um den [Rauch vom Kamin des Nachbarn](/ratgeber/kamin-nachbar-rauch) verläuft, zeigt ein eigener Ratgeber.",
     },
     {
       type: "paragraph",

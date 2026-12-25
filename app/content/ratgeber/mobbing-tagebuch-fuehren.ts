@@ -19,7 +19,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Arbeitsplatz",
   updated: "2026-10-15",
   published: "2026-10-15",
-  readingMinutes: 8,
   intro:
     "Wer am Arbeitsplatz gemobbt wird, erlebt selten den einen großen Vorfall. Es sind viele kleine: die nicht weitergeleitete Mail, der Spruch in der Teamrunde, das Meeting, zu dem man plötzlich nicht mehr eingeladen wird. Einzeln wirkt jeder harmlos – erst zusammen ergeben sie ein Bild. Deshalb ist ein Mobbing-Tagebuch der wichtigste erste Schritt: Es macht aus einem Gefühl eine nachvollziehbare Chronologie. Dieser Ratgeber zeigt, wie Sie es führen, damit es später trägt.",
   blocks: [
@@ -104,7 +103,7 @@ export const article: RatgeberArticle = {
         "Das direkte Gespräch – mit der Person selbst oder mit der nächsthöheren Führungskraft. Mit konkreten Vorfällen statt Pauschalvorwürfen.",
         "Die Beschwerde: Beschäftigte können sich bei der zuständigen Stelle im Betrieb beschweren, wenn sie sich benachteiligt oder ungerecht behandelt fühlen (§ 84 BetrVG). Geht es um Benachteiligung etwa wegen Geschlecht, ethnischer Herkunft oder Alter, gibt es zusätzlich die Beschwerdestelle nach dem AGG. Ein Betriebsrat kann Sie dabei unterstützen.",
         "Ärztliche und psychologische Hilfe: Ihr Tagebuch hilft auch Ihrer Ärztin oder Ihrem Therapeuten, die Belastung einzuordnen.",
-        "Anwaltliche Beratung, wenn Sie über Ansprüche oder eine Trennung vom Arbeitgeber nachdenken. Achten Sie auf Ausschlussfristen in Arbeits- und Tarifverträgen – Ansprüche können schon nach wenigen Monaten verfallen.",
+        "Anwaltliche Beratung, wenn Sie über Ansprüche oder eine Trennung vom Arbeitgeber nachdenken. Achten Sie auf Ausschlussfristen in Arbeits- und Tarifverträgen – Ansprüche können schon nach wenigen Monaten verfallen. Steht eine Kündigung im Raum, lesen Sie [Kündigung ohne Gericht klären](/ratgeber/kuendigung-ohne-gericht).",
         "Eine Mediation, wenn beide Seiten weiter zusammenarbeiten wollen und kein starkes Machtgefälle besteht.",
       ],
     },

@@ -15,7 +15,6 @@ export const article: RatgeberArticle = {
     "Konflikte am Arbeitsplatz: Wann Mediation sinnvoll ist, wie sie zwischen Mitarbeitenden oder mit der Führungskraft abläuft und was Arbeitgeber beachten.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
   updated: "2026-11-29",
-  readingMinutes: 9,
   intro:
     "Sonntagabend, und der Magen zieht sich zusammen. Nicht wegen der Arbeit – wegen der Kollegin, die seit Wochen nicht mehr grüßt, oder wegen des Vorgesetzten, bei dem jede Rückfrage wie ein Angriff ankommt. Ein Konflikt am Arbeitsplatz bleibt nicht im Büro; er sitzt mit am Abendbrottisch und liegt nachts mit wach. Ungelöste Konflikte im Team gehören zu den teuersten Problemen im Arbeitsalltag: Sie kosten Motivation, Produktivität und nicht selten gute Mitarbeitende. Mediation am Arbeitsplatz setzt an, bevor Kündigung, Krankschreibung oder Arbeitsgericht die einzigen Auswege scheinen.",
   blocks: [

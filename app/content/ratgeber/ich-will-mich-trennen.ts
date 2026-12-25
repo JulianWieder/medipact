@@ -9,7 +9,6 @@ export const article: RatgeberArticle = {
     "Warum es so schwer ist, eine Trennung auszusprechen, was das Schweigen dich wirklich kostet und wie dir der erste Schritt leichter fällt.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-07-15",
-  readingMinutes: 8,
   intro:
     "Es gibt Sätze, die wiegen mehr als ganze Jahre. „Ich will mich trennen“ ist so einer. Viele tragen ihn monatelang, manchmal jahrelang mit sich herum - unausgesprochen, versteckt hinter einem Alltag, der nach außen völlig in Ordnung aussieht. Dieser Artikel handelt von dem Moment davor: von der Angst, ihn auszusprechen, vom Preis des Schweigens - und davon, wie der erste Schritt aussehen kann, wenn du ihn nicht allein gehen willst.",
   blocks: [
@@ -64,7 +63,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Ja, es wird Tränen geben. Vielleicht Wut, vielleicht Angst. Aber eine Trennung muss kein Krieg werden - wie sie verläuft, hängt weniger vom Ob ab als vom Wie. Halte dabei von Anfang an fest, wann ihr euch getrennt habt – wie du das [Trennungsjahr nachweisen](/ratgeber/trennungsjahr-nachweisen) kannst, steht in einem eigenen Ratgeber.",
+      text: "Ja, es wird Tränen geben. Vielleicht Wut, vielleicht Angst. Aber eine Trennung muss kein Krieg werden - wie sie verläuft, hängt weniger vom Ob ab als vom Wie. Mehr dazu liest du unter [Trennung in Würde](/ratgeber/trennung-in-wuerde). Halte dabei von Anfang an fest, wann ihr euch getrennt habt – wie du das [Trennungsjahr nachweisen](/ratgeber/trennungsjahr-nachweisen) kannst, steht in einem eigenen Ratgeber.",
     },
     { type: "heading", text: "Wie medipact dir den schwersten Teil leichter macht" },
     {

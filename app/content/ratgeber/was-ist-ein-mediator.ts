@@ -17,7 +17,6 @@ export const article: RatgeberArticle = {
     "Was macht ein Mediator – und was nicht? Rolle und Pflichten nach dem Mediationsgesetz, Unterschied zu Richter und Anwalt, 130 Stunden Ausbildung.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-29",
-  readingMinutes: 11,
   intro:
     "Wenn zwei Menschen nicht mehr miteinander reden können, braucht es jemanden, der nicht mitstreitet. Jemanden, der zuhört, ohne Partei zu ergreifen, und der einen Raum schafft, in dem beide wieder ausreden dürfen. Das ist der Mediator: die neutrale Person, die durch ein Mediationsverfahren führt. Anders als ein Richter entscheidet er nichts – seine Aufgabe ist eine andere. Dieser Artikel erklärt, was ein Mediator genau tut, wozu ihn das Gesetz verpflichtet, wo seine Grenzen liegen und woran man einen guten erkennt.",
   blocks: [

@@ -27,7 +27,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Nachbarschaft",
   updated: "2026-10-15",
   published: "2026-07-31",
-  readingMinutes: 7,
   intro:
     "Die Antwort, die Sie im Netz meistens finden, ist falsch: Es gibt keine bundesweit gültige Heckenhöhe. Das Nachbarrecht ist Ländersache, und die Regeln unterscheiden sich erheblich. Was überall gleich ist: Der Zusammenhang zwischen Höhe und Grenzabstand – und eine Frist, die Ihren Anspruch stillschweigend beendet.",
   blocks: [
@@ -128,7 +127,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Heckenstreitigkeiten haben einen niedrigen Streitwert und eine hohe emotionale Aufladung. Das ist die schlechteste Kombination für ein Gerichtsverfahren: Die Kosten stehen in keinem Verhältnis zum Gegenstand, und am Ende wohnen Sie weiter nebeneinander, mit einem Urteil zwischen sich. Dasselbe gilt, wenn der [Nachbar zu laut](/konflikte/nachbarschaft) ist.",
+      text: "Heckenstreitigkeiten haben einen niedrigen Streitwert und eine hohe emotionale Aufladung. Das ist die schlechteste Kombination für ein Gerichtsverfahren: Die Kosten stehen in keinem Verhältnis zum Gegenstand, und am Ende wohnen Sie weiter nebeneinander, mit einem Urteil zwischen sich. Dasselbe gilt, wenn der [Nachbar zu laut](/konflikte/nachbarschaft) ist oder [Rauch aus seinem Kamin](/ratgeber/kamin-nachbar-rauch) herüberzieht.",
     },
     {
       type: "paragraph",

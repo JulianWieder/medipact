@@ -35,7 +35,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-10-16",
   published: "2026-08-12",
-  readingMinutes: 11,
   intro:
     "Eine Scheidungsfolgenvereinbarung – umgangssprachlich Scheidungsvertrag – ist der Vertrag, in dem Sie beide regeln, was nach der Ehe gelten soll: Vermögen, Unterhalt, Versorgungsausgleich, Immobilie, Kinder. Sie ist der Grund, warum manche Scheidungen in drei Monaten erledigt sind und andere über Jahre laufen. Dieser Artikel zeigt, was hineingehört, wann Sie zwingend zum Notar müssen, was das kostet – und an welcher Stelle die eigentlichen Kosten entstehen.",
   blocks: [

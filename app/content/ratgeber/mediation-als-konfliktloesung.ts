@@ -15,7 +15,6 @@ export const article: RatgeberArticle = {
     "Mediation als Konfliktlösung im Überblick: Phasen, Einsatzfelder und Grenzen. Jetzt herausfinden, welcher Weg zu Ihrem Konflikt passt.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-29",
-  readingMinutes: 12,
   intro:
     "Es gibt diesen Moment, in dem man merkt, dass ein Streit nicht mehr von allein vorbeigeht. Man formuliert nachts Antworten auf Sätze, die tagsüber gefallen sind. Man zuckt, wenn der Name auf dem Display erscheint. Ob Streit im Unternehmen, in der Familie oder mit Geschäftspartnern: Die meisten Konflikte landen entweder gar nicht auf dem Tisch – oder gleich vor Gericht. Zwischen Aussitzen und Prozess gibt es einen dritten Weg: Mediation. Dieser Leitfaden zeigt, wie Mediation als Konfliktlösung funktioniert, für welche Konflikte sie sich eignet und wie die fünf Phasen des Verfahrens ablaufen.",
   blocks: [

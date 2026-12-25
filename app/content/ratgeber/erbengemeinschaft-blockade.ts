@@ -25,7 +25,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-10-15",
   published: "2026-07-31",
-  readingMinutes: 8,
   intro:
     "Eine Erbengemeinschaft ist auf Auflösung angelegt, aber sie löst sich nicht von selbst auf. Solange ein Miterbe nicht mitzieht, steht alles still – oft über Jahre, während Kosten weiterlaufen und der Nachlass an Wert verliert. Dieser Artikel zeigt die vier Wege heraus und was jeder davon wirklich kostet.",
   blocks: [

@@ -9,7 +9,6 @@ export const article: RatgeberArticle = {
     "Warum streitige Scheidungen so oft eskalieren, was der Rosenkrieg wirklich kostet – und wie ihr zu einer fairen Lösung kommt, ohne euch zu zerlegen.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-07-14",
-  readingMinutes: 8,
   intro:
     "Eine Scheidung entscheidet sich nicht in Paragraphen. Sie entscheidet sich in Gesprächen: in der Nachricht, die du um 23 Uhr abschickst und bereust. In dem Satz, der im Streit fällt und nie wieder zurückgeholt werden kann. In dem Schweigen, wenn dein Kind fragt, was jetzt aus euch wird. Genau hier setzt Mediation an - und genau deshalb funktioniert sie bei Trennungen so gut. Dieser Artikel zeigt dir, wie ein Rosenkrieg entsteht, was er wirklich kostet und wie es anders geht.",
   blocks: [

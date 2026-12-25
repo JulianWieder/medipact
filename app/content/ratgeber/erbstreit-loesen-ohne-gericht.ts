@@ -40,8 +40,7 @@ export const article: RatgeberArticle = {
   description:
     "Erbstreit ohne Gericht? So schlichten Sie Streit in der Erbengemeinschaft: 5 Wege zur Konfliktlösung ohne Gericht, mit Dauer und Kosten. Mediation: 399 €.",
   eyebrow: "Ratgeber · Familie & Erbe",
-  updated: "2026-12-14",
-  readingMinutes: 11,
+  updated: "2026-12-25",
   intro:
     "Ein Erbstreit ist selten ein reiner Streit ums Geld. Es geht um Anerkennung, um alte Rollen zwischen Geschwistern und um die Frage, wer sich damals gekümmert hat. Genau deshalb lassen sich Erbstreitigkeiten vor Gericht oft nur formal beenden – und emotional gar nicht. Dieser Artikel zeigt, wie eine außergerichtliche Einigung abläuft, was sie kostet und wann sie nicht mehr funktioniert.",
   blocks: [
@@ -186,7 +185,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Die Abschlussvereinbarung ist ein bindender Vertrag zwischen den Erben. Sobald Grundstücke betroffen sind oder eine Erbengemeinschaft formal auseinandergesetzt wird, ist zusätzlich eine notarielle Beurkundung erforderlich, damit die Regelung wirksam umgesetzt werden kann. Die Mediation erarbeitet also den Inhalt – die Form gibt das Recht vor.",
+      text: "Die Abschlussvereinbarung ist ein bindender Vertrag zwischen den Erben. Gehören Grundstücke oder GmbH-Anteile zum Nachlass oder überträgt ein Erbe seinen ganzen Erbteil, ist zusätzlich eine notarielle Beurkundung erforderlich. Für andere Nachlasswerte wie Konten oder Hausrat genügt in der Regel die schriftliche Vereinbarung. Die Mediation erarbeitet also den Inhalt – die Form gibt das Recht vor.",
     },
     {
       type: "callout",
@@ -198,7 +197,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Mediation wirkt nicht nur, wenn der Streit schon da ist. Eltern, die Nachlass, Schenkungen oder die Übergabe des Familienbetriebs gemeinsam mit allen Kindern besprechen, nehmen dem späteren Erbfall viel Sprengkraft. Gerade die Fragen, an denen Erbengemeinschaften später scheitern – wer das Haus übernimmt, wie Pflege angerechnet wird, was eine frühere Schenkung bedeutet –, lassen sich zu Lebzeiten in Ruhe klären. Das Ergebnis fließt dann in Testament, Übergabevertrag oder Pflichtteilsverzicht ein, die notariell beurkundet werden.",
+      text: "Mediation wirkt nicht nur, wenn der Streit schon da ist. Eltern, die Nachlass, Schenkungen oder die Übergabe des Familienbetriebs gemeinsam mit allen Kindern besprechen, nehmen dem späteren Erbfall viel Sprengkraft. Gerade die Fragen, an denen Erbengemeinschaften später scheitern – wer das Haus übernimmt, wie Pflege angerechnet wird, was eine frühere Schenkung bedeutet –, lassen sich zu Lebzeiten in Ruhe klären. Das Ergebnis fließt dann in Testament, Übergabevertrag oder Pflichtteilsverzicht ein. Ein Testament kann auch handschriftlich verfasst werden; der Pflichtteilsverzicht und die Übergabe einer Immobilie müssen notariell beurkundet werden.",
     },
     {
       type: "heading",
@@ -206,7 +205,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Auch der Pflichtteil muss nicht eingeklagt werden: Er lässt sich außergerichtlich einfordern, und auch hier ist eine Mediation möglich – etwa, wenn über den Wert des Nachlasses oder eine Ratenzahlung gestritten wird. Beachten Sie dabei die Verjährung: Pflichtteilsansprüche verjähren in der Regel nach drei Jahren, gerechnet ab dem Ende des Jahres, in dem Sie vom Erbfall und von Ihrer Enterbung erfahren haben. Eine laufende Mediation schützt nicht automatisch davor. Mehr dazu im Ratgeber [Pflichtteil einfordern](/ratgeber/pflichtteil-einfordern).",
+      text: "Auch der Pflichtteil muss nicht eingeklagt werden: Er lässt sich außergerichtlich einfordern, und auch hier ist eine Mediation möglich – etwa, wenn über den Wert des Nachlasses oder eine Ratenzahlung gestritten wird. Beachten Sie dabei die Verjährung: Pflichtteilsansprüche verjähren in der Regel nach drei Jahren, gerechnet ab dem Ende des Jahres, in dem Sie vom Erbfall und von Ihrer Enterbung erfahren haben. Während beide Seiten verhandeln, auch in einer Mediation, ist die Verjährung nach § 203 BGB gehemmt; eine unbeantwortete Einladung genügt dafür nicht. Wird die Zeit knapp, lassen Sie die Frist anwaltlich sichern. Mehr dazu im Ratgeber [Pflichtteil einfordern](/ratgeber/pflichtteil-einfordern).",
     },
     {
       type: "heading",

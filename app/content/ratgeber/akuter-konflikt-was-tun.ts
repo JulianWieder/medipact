@@ -14,7 +14,6 @@ export const article: RatgeberArticle = {
     "Der Streit eskaliert gerade? 3 Regeln für jetzt: nichts Unumkehrbares tun, sofort dokumentieren, nicht verbreitern – plus Checkliste für 48 Stunden.",
   eyebrow: "Ratgeber · Mediation",
   updated: "2026-11-29",
-  readingMinutes: 9,
   intro:
     "Eine wütende E-Mail, ein eskaliertes Gespräch im Treppenhaus, eine Drohung mit dem Anwalt: In der akuten Konfliktlage entscheidet sich oft, ob ein Streit lösbar bleibt oder dauerhaft vergiftet wird. Die gute Nachricht: Die ersten 48 Stunden folgen einfachen Regeln. Dieser Ratgeber zeigt, was jetzt hilft – und welche verständlichen Impulse Sie teuer zu stehen kommen können.",
   blocks: [

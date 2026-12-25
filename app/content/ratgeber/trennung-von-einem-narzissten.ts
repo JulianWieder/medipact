@@ -9,7 +9,6 @@ export const article: RatgeberArticle = {
     "Manipulation, Provokation, Schuldumkehr: Wie du dich auf Gespräche mit einem narzisstischen Ex-Partner vorbereitest, ohne dich selbst zu verlieren.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-10-15",
-  readingMinutes: 9,
   intro:
     "Wenn du dich von einem narzisstischen Partner trennst, endet die Beziehung - aber der Kampf beginnt oft erst richtig. Jede Verhandlung wird zur Bühne, jedes Zugeständnis zur Schwäche erklärt, jede Begegnung kostet dich Tage der Erholung. Dieser Artikel zeigt dir, warum Gespräche mit einem narzisstischen Ex-Partner so aufreibend sind, wie du dich auf Verhandlungen und Gerichtstermine vorbereitest - und warum ein schriftliches, strukturiertes Verfahren dir genau den Schutz gibt, der dir im direkten Schlagabtausch fehlt.",
   blocks: [
@@ -20,7 +19,11 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wenn dir das bekannt vorkommt, bist du nicht zu schwach, nicht zu empfindlich und nicht zu dumm zum Verhandeln. Du verhandelst nur mit jemandem, der nicht verhandelt, sondern gewinnen will. Menschen mit stark narzisstischen Zügen stellen die eigenen Bedürfnisse und die eigene Sichtweise konsequent über alles andere. Typische Muster in Trennungssituationen: Schuldumkehr („Du zerstörst die Familie“), Verdrehen von Tatsachen bis du an deiner eigenen Erinnerung zweifelst, Charme nach außen und Härte nach innen, gezielte Provokationen - und das Benutzen von allem, was dir wichtig ist, als Druckmittel. Auch der Kinder.",
+      text: "Wenn dir das bekannt vorkommt, bist du nicht zu schwach, nicht zu empfindlich und nicht zu dumm zum Verhandeln. Du verhandelst nur mit jemandem, der nicht verhandelt, sondern gewinnen will.",
+    },
+    {
+      type: "paragraph",
+      text: "Menschen mit stark narzisstischen Zügen stellen die eigenen Bedürfnisse und die eigene Sichtweise konsequent über alles andere. Typische Muster in Trennungssituationen: Schuldumkehr („Du zerstörst die Familie“), Verdrehen von Tatsachen bis du an deiner eigenen Erinnerung zweifelst, Charme nach außen und Härte nach innen, gezielte Provokationen - und das Benutzen von allem, was dir wichtig ist, als Druckmittel. Auch der Kinder.",
     },
     {
       type: "callout",

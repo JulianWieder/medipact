@@ -65,7 +65,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Trennung & Erbe",
   updated: "2026-12-19",
   published: "2026-10-16",
-  readingMinutes: 20,
   intro:
     "Ein Haus, zwei oder mehr Eigentümer, und einer will verkaufen, während der andere nicht will: Das passiert nach einer Trennung ebenso wie in der Erbengemeinschaft oder unter Miteigentümern, die gemeinsam gekauft haben. Solange niemand nachgibt, steht alles still – die Raten laufen weiter, das Haus steht leer oder wird nur von einem genutzt, und jeder Monat verschärft den Streit. Dieser Ratgeber zeigt, welche rechtlichen Wege Sie haben: Auszahlung, Verkauf der eigenen Haushälfte, Teilungsversteigerung – mit Ablauf, Fristen und Kosten. Und er zeigt, wie Sie eine laufende Versteigerung stoppen können.",
   blocks: [

@@ -16,7 +16,6 @@ export const article: RatgeberArticle = {
     "Wirtschaftsmediation erklärt: Wann sich Mediation bei Gesellschafterstreit, Teamkonflikten und B2B-Streit lohnt, wie sie abläuft und was sie kostet.",
   eyebrow: "Ratgeber · Wirtschaftsmediation",
   updated: "2026-11-29",
-  readingMinutes: 9,
   intro:
     "Man hat die Firma zusammen aufgebaut, Nächte durchgearbeitet, den ersten großen Auftrag gefeiert. Jetzt gehen E-Mails nur noch in Kopie an den Anwalt. Oder: Der Lieferant, mit dem man seit zehn Jahren arbeitet, schickt statt eines Anrufs eine Mahnung. Konflikte gehören zum Geschäftsleben – zwischen Gesellschaftern, im Team oder mit Geschäftspartnern. Werden sie nicht gelöst, kosten sie Zeit, Geld und oft die Geschäftsbeziehung. Wirtschaftsmediation bietet einen strukturierten Weg, solche Konflikte schnell, vertraulich und ohne Gericht zu klären.",
   blocks: [
@@ -34,7 +33,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Gesellschafterstreit: unterschiedliche Vorstellungen über Strategie, Gewinnverwendung oder Rollen in der Geschäftsführung.",
-        "B2B-Streitigkeiten: Streit mit Kunden oder Lieferanten über Leistungen, Qualität, Termine oder Zahlungen.",
+        "B2B-Streitigkeiten: Streit mit Kunden oder Lieferanten über Leistungen, Qualität, Termine oder Zahlungen – etwa wenn ein [Auftrag schiefgelaufen](/ratgeber/auftrag-schiefgelaufen-anzahlung) und die Anzahlung ausgegeben ist.",
         "Projektkonflikte: Ein Projekt läuft aus dem Ruder, und beide Seiten geben einander die Schuld an Verzug und Mehrkosten.",
         "Nachfolge und Übergabe: Konflikte bei der Unternehmensnachfolge, gerade in Familienunternehmen.",
         "Vertragsverhandlungen: festgefahrene Verhandlungen, die neu strukturiert werden müssen.",

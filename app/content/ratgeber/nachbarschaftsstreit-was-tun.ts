@@ -28,7 +28,6 @@ export const article: RatgeberArticle = {
     "Lärm, Hecke, Grenze, Parkplatz: Nachbarschaftsstreit außergerichtlich lösen – Kosten, wer zahlt, Rechtsschutz und ein Muster-Anschreiben zum Anpassen.",
   eyebrow: "Ratgeber · Nachbarschaft",
   updated: "2026-10-16",
-  readingMinutes: 9,
   intro:
     "Nachbarschaftsstreitigkeiten haben eine unangenehme Eigenschaft: Man kann ihnen nicht ausweichen. Anders als bei einem Geschäftspartner oder einem Handwerker sehen Sie die Gegenseite jeden Tag – und ein gewonnener Prozess ändert daran nichts. Dieser Artikel zeigt, wie sich ein Nachbarschaftsstreit außergerichtlich klären lässt, was das kostet, wer zahlt und wie Sie das Thema ansprechen, ohne die Lage zu verschärfen.",
   blocks: [

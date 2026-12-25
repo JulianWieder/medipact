@@ -9,7 +9,6 @@ export const article: RatgeberArticle = {
     "Haus, Konto, Rente, Schulden: Was bei Trennung und Scheidung wirklich aufgeteilt wird, wie der Zugewinnausgleich rechnet und was fair heißt.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-07-17",
-  readingMinutes: 9,
   intro:
     "Irgendwann in jeder Trennung kommt der Moment, in dem es ums Geld geht. Um das Haus, das ihr zusammen abbezahlt habt. Um das Konto, auf das jahrelang zwei Gehälter flossen. Um die Frage, die so nüchtern klingt und so weh tut: Wem gehört eigentlich was? Dieser Artikel erklärt dir, was zum aufzuteilenden Vermögen zählt, wie der Zugewinnausgleich funktioniert, was mit Schulden passiert - und warum ihr die Aufteilung besser selbst verhandelt, statt sie einem Gericht zu überlassen.",
   blocks: [

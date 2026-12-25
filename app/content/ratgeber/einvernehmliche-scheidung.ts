@@ -10,7 +10,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-10-01",
   published: "2026-10-01",
-  readingMinutes: 9,
   intro:
     "Nicht jede Trennung beginnt mit Eskalation. Manchmal ist es eine gemeinsame Entscheidung: Ihr könnt noch miteinander reden und wollt - oft gerade wegen der Kinder - eine Scheidung, die zügig geht und ohne unnötige Härte abläuft. Und trotzdem steht ihr vor derselben Frage wie jedes andere Paar: Was müssen wir eigentlich alles regeln? Und womit fangen wir an? Dieser Artikel gibt euch den Überblick - und zeigt, an welcher Stelle gerade gutwillige Paare unnötig in Streit geraten.",
   blocks: [

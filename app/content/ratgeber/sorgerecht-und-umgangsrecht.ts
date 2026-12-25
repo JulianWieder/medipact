@@ -26,7 +26,6 @@ export const article: RatgeberArticle = {
     "Betreuung, Umgang, Wechselmodell: Wie Eltern nach der Trennung eine tragfähige Regelung finden – ohne Gutachten und Gericht. Ablauf, Kosten, Grenzen.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-10-15",
-  readingMinutes: 9,
   intro:
     "Von allen Trennungsthemen ist die Betreuung der Kinder das einzige, das nicht abgeschlossen werden kann. Vermögen wird einmal geteilt, Unterhalt einmal berechnet – die Frage, wer das Kind wann hat und wer welche Entscheidung trifft, stellt sich in den nächsten Jahren immer wieder neu. Deshalb kommt es hier weniger auf ein Ergebnis an als auf eine Regelung, die sich anpassen lässt, ohne dass jedes Mal gestritten wird.",
   blocks: [
@@ -145,7 +144,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Eine Elternvereinbarung ist zunächst eine Absprache zwischen den Eltern. Soll sie gerichtlich durchsetzbar sein, kann sie dem Familiengericht zur Billigung vorgelegt werden. Ob das in Ihrem Fall sinnvoll ist, hängt vom Vertrauensverhältnis ab – und ist eine Frage, die Sie anwaltlich klären sollten. In vielen Fällen genügt eine schriftliche Vereinbarung, gerade weil beide Eltern sie selbst entwickelt haben.",
+      text: "Eine Elternvereinbarung ist zunächst eine Absprache zwischen den Eltern. Soll sie gerichtlich durchsetzbar sein, kann sie dem Familiengericht zur Billigung vorgelegt werden. Ob das in Ihrem Fall sinnvoll ist, hängt vom Vertrauensverhältnis ab – und ist eine Frage, die Sie anwaltlich klären sollten. In vielen Fällen genügt eine schriftliche Vereinbarung, gerade weil beide Eltern sie selbst entwickelt haben. Was nach einer Niederlage vor Gericht noch bleibt, beschreibt [Sorgerecht verloren: was tun?](/ratgeber/sorgerecht-verloren-was-tun)",
     },
     {
       type: "callout",

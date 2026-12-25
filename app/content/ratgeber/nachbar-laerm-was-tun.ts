@@ -28,7 +28,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Nachbarschaft",
   updated: "2026-07-31",
   published: "2026-07-31",
-  readingMinutes: 8,
   intro:
     "Wer nachts nicht schlafen kann, sucht keine Rechtsberatung, sondern Ruhe. Die gute Nachricht: In den meisten Fällen ist die Lösung nicht juristisch. Die schlechte: Die Reihenfolge der Schritte entscheidet darüber, ob es in zwei Wochen erledigt ist oder in zwei Jahren vor Gericht. Dieser Artikel zeigt die Reihenfolge.",
   blocks: [

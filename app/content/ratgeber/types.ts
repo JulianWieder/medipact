@@ -56,7 +56,6 @@ export type RatgeberArticle = {
    * staerkere Seite zum selben Thema kannibalisieren.
    */
   noindex?: boolean;
-  readingMinutes: number;
   /** Lead-Absatz oben im Artikel. */
   intro: string;
   blocks: RatgeberBlock[];

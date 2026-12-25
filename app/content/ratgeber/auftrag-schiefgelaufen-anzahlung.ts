@@ -23,7 +23,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Wirtschaftsmediation",
   updated: "2026-12-19",
   published: "2026-12-19",
-  readingMinutes: 7,
   intro:
     "Es ist Dienstagabend im Vereinsheim. Zwölf Tänzerinnen und Tänzer stehen in ihren neuen Kostümen vor dem Spiegel. Die Jacken spannen an den Schultern, die Röcke hängen schief. Niemand sagt etwas. Dann zieht die Erste ihren Rock wieder aus und legt ihn auf den Stuhl: „So gehe ich nicht auf die Bühne.“",
   blocks: [

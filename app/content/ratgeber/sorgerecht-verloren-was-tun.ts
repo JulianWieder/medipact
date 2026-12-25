@@ -45,9 +45,8 @@ export const article: RatgeberArticle = {
   description:
     "Sorgerecht verloren: Anhörungsrüge, Verfassungsbeschwerde, Abänderung nach § 1696 BGB – was jeder Weg bringt, welche Fristen gelten, ehrlich eingeordnet.",
   eyebrow: "Ratgeber · Trennung & Scheidung",
-  updated: "2026-08-01",
+  updated: "2026-12-25",
   published: "2026-08-01",
-  readingMinutes: 11,
   intro:
     "Es gibt einen Moment, den viele Eltern beschreiben und den kaum jemand vorher kennt: Man hält den Beschluss der zweiten Instanz in der Hand, liest darin, dass beide Eltern gleich geeignet sind – und begreift, dass man trotzdem verloren hat. Kein Fehler, kein Vorwurf, kein Gutachten. Nur eine Regelung, die nun gilt, und ein Satz am Ende: Die Rechtsbeschwerde wird nicht zugelassen. Dieser Text beschreibt, wie es so weit kommt, warum der Rechtsweg in bestimmten Konstellationen strukturell nicht weiterführt und was danach tatsächlich noch geht.",
   blocks: [
@@ -162,7 +161,11 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Praktisch bedeutet das: Zwischen der einzigen Anhörung eines Kindes und der letzten Entscheidung können weit über zwölf Monate liegen. Bei einem Kind im Grundschul- oder frühen Jugendalter ist das eine sehr lange Zeit. Die Entscheidung beruht dann auf einer Momentaufnahme, die es so längst nicht mehr gibt. Nach § 68 Abs. 3 FamFG kann die zweite Instanz von einer erneuten Anhörung absehen, wenn davon keine neuen Erkenntnisse zu erwarten sind – wie belastbar diese Prognose ohne erneutes Gespräch ist, bleibt die offene Frage.",
+      text: "Praktisch bedeutet das: Zwischen der einzigen Anhörung eines Kindes und der letzten Entscheidung können weit über zwölf Monate liegen. Bei einem Kind im Grundschul- oder frühen Jugendalter ist das eine sehr lange Zeit. Die Entscheidung beruht dann auf einer Momentaufnahme, die es so längst nicht mehr gibt.",
+    },
+    {
+      type: "paragraph",
+      text: "Nach § 68 Abs. 3 FamFG kann die zweite Instanz von einer erneuten Anhörung absehen, wenn davon keine zusätzlichen Erkenntnisse zu erwarten sind. Diese Abkürzung ist ihr nur verwehrt, wenn im Hauptsacheverfahren ein Entzug der Personensorge nach §§ 1666, 1666a BGB, ein Ausschluss des Umgangs oder eine Verbleibensanordnung in Betracht kommt (§ 68 Abs. 5 FamFG). Im gewöhnlichen Streit zwischen zwei Eltern um den Lebensmittelpunkt bleibt sie möglich – wie belastbar diese Prognose ohne erneutes Gespräch ist, bleibt die offene Frage.",
     },
     {
       type: "heading",
@@ -281,7 +284,7 @@ export const article: RatgeberArticle = {
     {
       question: "Muss das Kind in der zweiten Instanz noch einmal angehört werden?",
       answer:
-        "Nicht zwingend: Nach § 68 Abs. 3 FamFG kann das Oberlandesgericht von einer erneuten Anhörung des Kindes absehen, wenn diese bereits in erster Instanz stattgefunden hat und davon keine zusätzlichen Erkenntnisse zu erwarten sind. Wenn seit der ersten Anhörung über ein Jahr vergangen ist und sich die Lebenssituation des Kindes verändert hat, lohnt es sich, eine erneute Anhörung ausdrücklich und begründet zu beantragen.",
+        "Nicht zwingend: Nach § 68 Abs. 3 FamFG kann das Oberlandesgericht von einer erneuten Anhörung des Kindes absehen, wenn diese bereits in erster Instanz stattgefunden hat und davon keine zusätzlichen Erkenntnisse zu erwarten sind. Das gilt nicht, wenn ein Entzug der Personensorge nach §§ 1666, 1666a BGB, ein Umgangsausschluss oder eine Verbleibensanordnung in Betracht kommt (§ 68 Abs. 5 FamFG). Wenn seit der ersten Anhörung über ein Jahr vergangen ist und sich die Lebenssituation des Kindes verändert hat, lohnt es sich, eine erneute Anhörung ausdrücklich und begründet zu beantragen.",
     },
     {
       question: "Kann Mediation nach einem verlorenen Verfahren noch etwas bringen?",

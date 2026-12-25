@@ -30,7 +30,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-08-12",
   published: "2026-08-12",
-  readingMinutes: 10,
   intro:
     "Ganz ohne Anwalt geht es nicht: Der Scheidungsantrag muss von einer Anwältin oder einem Anwalt gestellt werden. Was möglich ist, ist die Scheidung mit nur einem Anwalt – und das spart tatsächlich Geld. Dieser Artikel zeigt, wie das funktioniert, welchen Preis die nicht vertretene Seite dafür zahlt, und warum der eigentliche Kostenhebel ganz woanders liegt.",
   blocks: [

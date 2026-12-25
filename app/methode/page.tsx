@@ -1054,7 +1054,7 @@ export default function MethodePage() {
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {exampleCases.map((c) => (
                 <Link
-                  key={c.href}
+                  key={c.title}
                   href={c.href}
                   className="group rounded-[2rem] border border-neutral-200 bg-white p-7 transition hover:border-accent-200 hover:shadow-md"
                 >

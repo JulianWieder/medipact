@@ -10,7 +10,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Trennung & Scheidung",
   updated: "2026-09-03",
   published: "2026-09-03",
-  readingMinutes: 10,
   intro:
     "Niemand steht am Traualtar und denkt: In zwölf Jahren zerlegen wir uns vor Gericht. Ihr habt Ja gesagt, weil ihr es geglaubt habt. Das war keine Naivität, das war Mut - und es ist eine der schönsten Sachen, zu denen Menschen fähig sind. Dieser Artikel handelt davon, wie diese Nähe leise verloren geht, wie man sie oft zurückholen kann, und was zu tun ist, wenn es dafür zu spät ist: nämlich so auseinanderzugehen, dass die guten Jahre gute Jahre bleiben.",
   blocks: [
@@ -121,7 +120,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Die Scheidung selbst spricht in Deutschland das Familiengericht aus, und für den Scheidungsantrag besteht Anwaltszwang. Das nimmt euch keine Mediation ab. Der Unterschied ist trotzdem groß: Kommt ihr mit einer fertigen Vereinbarung ins Verfahren, wird aus der Kampfscheidung eine einvernehmliche Scheidung - in aller Regel schneller, günstiger und leiser. Einzelne Punkte, etwa zu Immobilien oder Versorgungsausgleich, gehören zusätzlich notariell oder gerichtlich abgesichert. Und wichtig: Bei Gewalt, Bedrohung oder einem starken Machtgefälle ist Mediation nicht der richtige Rahmen; dann braucht es zuerst Schutz und rechtlichen Beistand. Dieser Artikel ersetzt keine Rechtsberatung.",
+      text: "Die Scheidung selbst spricht in Deutschland das Familiengericht aus, und für den Scheidungsantrag besteht Anwaltszwang. Das nimmt euch keine Mediation ab. Der Unterschied ist trotzdem groß: Kommt ihr mit einer fertigen Vereinbarung ins Verfahren, wird aus der Kampfscheidung eine einvernehmliche Scheidung - in aller Regel schneller, günstiger und leiser. Einzelne Punkte, etwa zu Immobilien oder Versorgungsausgleich, gehören zusätzlich notariell oder gerichtlich abgesichert. Und wichtig: Bei Gewalt, Bedrohung oder einem starken Machtgefälle ist Mediation nicht der richtige Rahmen; dann braucht es zuerst Schutz und rechtlichen Beistand. Wie du dich gegen ein manipulatives Gegenüber behauptest, steht im Ratgeber [Trennung von einem Narzissten](/ratgeber/trennung-von-einem-narzissten). Dieser Artikel ersetzt keine Rechtsberatung.",
     },
     {
       type: "cta",

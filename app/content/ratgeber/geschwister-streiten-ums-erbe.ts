@@ -27,7 +27,6 @@ export const article: RatgeberArticle = {
   eyebrow: "Ratgeber · Familie & Erbe",
   updated: "2026-07-31",
   published: "2026-07-31",
-  readingMinutes: 9,
   intro:
     "Es geht fast nie um das Geld. Es geht darum, wer sich gekümmert hat, wer weggezogen ist, wer immer schon der Liebling war und wer das Gefühl hat, zum zweiten Mal übergangen zu werden. Der Nachlass liefert nur die Rechnung, auf der das alles zusammenkommt. Dieser Artikel beschreibt die Muster – und den Ausweg.",
   blocks: [
