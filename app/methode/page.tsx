@@ -7,7 +7,6 @@ import { starterpaketInhaltDe } from "@/app/content/starterpaket";
 import { aboutGrundsaetze } from "@/app/content/aboutPage";
 import { JsonLd } from "@/app/components/JsonLd";
 import { DidYouKnowSection } from "@/app/components/ui/DidYouKnowSection";
-import { EinladungsAssistent } from "@/app/components/EinladungsAssistent";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { SectionNav } from "@/app/components/ui/SectionNav";
 import whiteboardPhoto from "../../fotos/whiteboard-erklaerung.jpg";
@@ -1089,7 +1088,18 @@ export default function MethodePage() {
           </div>
         </section>
 
-        <EinladungsAssistent />
+        <section className="section section-base">
+          <div className="mx-auto max-w-5xl px-6 lg:px-8">
+            <h2 className="heading-2">Wie überzeuge ich die andere Seite?</h2>
+            <p className="mt-5 max-w-2xl text-lg leading-8 text-neutral-700">
+              Welche Sätze helfen, eine fertige Nachricht zum Kopieren und was Sie bei einem Nein
+              tun können, steht auf einer eigenen Seite.
+            </p>
+            <p className="mt-6">
+              <ArrowLink href="/andere-seite-einladen">Die andere Seite einladen</ArrowLink>
+            </p>
+          </div>
+        </section>
 
         <section id="faq" className="section section-base">
           <div className="mx-auto max-w-4xl px-6 lg:px-8">

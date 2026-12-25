@@ -66,7 +66,13 @@
     "ratgeberMediation": "Mediation verstehen",
     "ratgeberMediationDesc": "Ablauf, Kosten, Gericht oder Mediation",
     "ratgeberAlle": "Zum Ratgeber",
-    "beispieleAlle": "Zu den Fallbeispielen"
+    "beispieleAlle": "Zu den Fallbeispielen",
+    "methodeSchritte": "Ablauf in sechs Schritten",
+    "methodeSchritteDesc": "Vom ersten Rahmen bis zur Vereinbarung",
+    "methodeEinladen": "Andere Seite einladen",
+    "methodeEinladenDesc": "Vorlage und Tipps für den ersten Satz",
+    "methodeWarum": "Warum Mediation",
+    "methodeWarumDesc": "Haltung, Hintergründe und Fakten"
   },
   "footer": {
     "ctaEyebrow": "Sie entscheiden. Nicht das Gericht. Nicht die Eskalation.",
@@ -101,7 +107,7 @@
   },
   "cookieConsent": {
     "ariaLabel": "Cookie-Einstellungen",
-    "text": "Wir verwenden technisch notwendige Cookies, um medipact.de bereitzustellen. Mit Ihrer Einwilligung nutzen wir zusätzlich Analyse-Cookies, um die Nutzung der Plattform zu verstehen und zu verbessern. Details und Widerruf jederzeit in unserer <cookiePolicyLink>Cookie-Richtlinie</cookiePolicyLink>.",
+    "text": "Wir setzen notwendige Cookies ein. Mit Ihrer Einwilligung nutzen wir zusätzlich Analyse-Cookies, um die Website zu verbessern. Details und Widerruf jederzeit in der <cookiePolicyLink>Cookie-Richtlinie</cookiePolicyLink>.",
     "declineButton": "Nur notwendige",
     "acceptButton": "Alle akzeptieren"
   },
@@ -555,7 +561,33 @@
     ],
     "footnotesLabel": "Fußnoten",
     "footnoteRef": "Fußnote",
-    "footnoteBack": "Zurück zum Text"
+    "footnoteBack": "Zurück zum Text",
+    "mehr": {
+      "eyebrow": "Mehr erfahren",
+      "title": "Was möchten Sie noch wissen?",
+      "cards": [
+        {
+          "title": "So läuft eine Mediation ab",
+          "text": "Was vor dem Start geklärt wird und was in den sechs Schritten passiert.",
+          "href": "/ablauf"
+        },
+        {
+          "title": "Die andere Seite einladen",
+          "text": "Wie Sie das Thema ansprechen, mit fertiger Nachricht zum Kopieren.",
+          "href": "/andere-seite-einladen"
+        },
+        {
+          "title": "Warum Mediation?",
+          "text": "Wann es kein Gericht braucht und was dahintersteckt.",
+          "href": "/warum-mediation"
+        },
+        {
+          "title": "Erst einmal dokumentieren",
+          "text": "Das kostenlose Konflikt-Logbuch, wenn Sie noch nicht so weit sind.",
+          "href": "/konflikt-logbuch"
+        }
+      ]
+    }
   },
   "newsletter": {
     "eyebrow": "Newsletter",
@@ -703,5 +735,29 @@
     "ownNumbers": "Eigene Zahlen einsetzen",
     "start": "Mediation starten",
     "footnote": "Der Rechner ist kostenlos und ohne Anmeldung nutzbar. Jede Position mit Fundstelle im Gesetz, inklusive Vergleich mit einem Anwalts-Stundenhonorar."
+  },
+  "vertiefung": {
+    "ablauf": {
+      "metaTitle": "Ablauf Ihrer Mediation bei medipact: 6 Schritte",
+      "metaDescription": "Was vor dem Start geklärt wird, wie die andere Seite eingeladen wird und was in den sechs Schritten einer Online-Mediation bei medipact passiert.",
+      "breadcrumb": "Ablauf",
+      "eyebrow": "So funktioniert es",
+      "title": "So läuft Ihre Mediation ab.",
+      "intro": "Zuerst wird geklärt, ob Mediation passt und ob beide Seiten mitmachen. Danach führt das Verfahren in sechs Schritten zur möglichen Vereinbarung.",
+      "cta": "Fall kostenlos anlegen",
+      "second": "Preise ansehen",
+      "imageAlt": "Gespräch an einem Tisch, eine Person erklärt etwas"
+    },
+    "warum": {
+      "metaTitle": "Warum Mediation? Konflikte ohne Gericht klären | medipact",
+      "metaDescription": "Warum die meisten Konflikte kein Gericht brauchen, für wen Mediation gemacht ist und was das Mediationsgesetz regelt – mit nachprüfbaren Fakten.",
+      "breadcrumb": "Warum Mediation",
+      "eyebrow": "Unsere Haltung",
+      "title": "Warum Mediation?",
+      "intro": "Ein Streit kostet Geld, Zeit und oft die Beziehung. Hier lesen Sie, was Mediation anders macht und für wen sie gedacht ist.",
+      "cta": "Fall kostenlos anlegen",
+      "second": "So läuft es ab",
+      "imageAlt": "Zwei Menschen im ruhigen Gespräch"
+    }
   }
 }

@@ -32,6 +32,8 @@ export const routing = defineRouting({
       de: "/scheidungsmediation",
       en: "/divorce-mediation",
     },
+    "/ablauf": { de: "/ablauf", en: "/how-it-works" },
+    "/warum-mediation": { de: "/warum-mediation", en: "/why-mediation" },
   },
 });
 
@@ -67,7 +69,7 @@ function internalPath(path: string, locale: string): string {
  * back off. Add a path here ONLY the same moment it's moved into
  * app/[locale]/ (see migration-notes.md).
  */
-export const MIGRATED_LOCALE_ROUTES = ["/", "/scheidungsmediation"];
+export const MIGRATED_LOCALE_ROUTES = ["/", "/scheidungsmediation", "/ablauf", "/warum-mediation"];
 
 export function isMigratedLocalePath(pathname: string): boolean {
   const istEn = /^\/en(?=\/|$)/.test(pathname);
@@ -93,7 +95,7 @@ export function isMigratedLocalePath(pathname: string): boolean {
  * 31.10.2026: /scheidungsmediation freigegeben (trennungPage.en.ts und das
  * Template-Chrome in MarketingPageTemplate uebersetzt).
  */
-export const INDEXED_LOCALE_ROUTES = ["/", "/scheidungsmediation"];
+export const INDEXED_LOCALE_ROUTES = ["/", "/scheidungsmediation", "/ablauf", "/warum-mediation"];
 
 export function isIndexedLocalePath(path: string): boolean {
   return INDEXED_LOCALE_ROUTES.includes(path || "/");

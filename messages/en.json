@@ -66,7 +66,13 @@
     "ratgeberMediation": "Understanding mediation",
     "ratgeberMediationDesc": "Process, cost, court or mediation",
     "ratgeberAlle": "Go to the guides",
-    "beispieleAlle": "Go to the case studies"
+    "beispieleAlle": "Go to the case studies",
+    "methodeSchritte": "The process, step by step",
+    "methodeSchritteDesc": "From the first ground rules to the agreement",
+    "methodeEinladen": "Inviting the other side",
+    "methodeEinladenDesc": "Template and tips for the first sentence (in German)",
+    "methodeWarum": "Why mediation",
+    "methodeWarumDesc": "What we believe, background and facts"
   },
   "footer": {
     "ctaEyebrow": "You decide. Not the court. Not the escalation.",
@@ -101,7 +107,7 @@
   },
   "cookieConsent": {
     "ariaLabel": "Cookie settings",
-    "text": "We use technically necessary cookies to provide medipact.de. With your consent, we also use analytics cookies to understand and improve how the platform is used. Details and withdrawal of consent at any time in our <cookiePolicyLink>cookie policy</cookiePolicyLink>.",
+    "text": "We use necessary cookies. With your consent, we also use analytics cookies to improve the website. Details and withdrawal at any time in our <cookiePolicyLink>cookie policy</cookiePolicyLink>.",
     "declineButton": "Necessary only",
     "acceptButton": "Accept all"
   },
@@ -779,7 +785,33 @@
     ],
     "footnotesLabel": "Footnotes",
     "footnoteRef": "Footnote",
-    "footnoteBack": "Back to text"
+    "footnoteBack": "Back to text",
+    "mehr": {
+      "eyebrow": "Find out more",
+      "title": "What else would you like to know?",
+      "cards": [
+        {
+          "title": "How a mediation works",
+          "text": "What is settled before the start and what happens along the way.",
+          "href": "/ablauf"
+        },
+        {
+          "title": "Inviting the other side",
+          "text": "How to raise the subject, with a ready-made message to copy (in German).",
+          "href": "/andere-seite-einladen"
+        },
+        {
+          "title": "Why mediation?",
+          "text": "When a dispute does not need a court, and what is behind the idea.",
+          "href": "/warum-mediation"
+        },
+        {
+          "title": "Write things down first",
+          "text": "The free conflict log, if you are not ready yet (in German).",
+          "href": "/konflikt-logbuch"
+        }
+      ]
+    }
   },
   "newsletter": {
     "eyebrow": "Newsletter",
@@ -930,6 +962,30 @@
     "art": {
       "trennung": "separation & divorce",
       "kindschaft": "custody & contact disputes"
+    }
+  },
+  "vertiefung": {
+    "ablauf": {
+      "metaTitle": "How your online mediation with medipact works",
+      "metaDescription": "What is settled before the start, how the other side is invited and how the structured online mediation process with medipact leads to an agreement.",
+      "breadcrumb": "How it works",
+      "eyebrow": "How it works",
+      "title": "How your mediation works.",
+      "intro": "First we clarify whether mediation fits and whether both sides want to take part. Then a structured process leads towards a possible agreement.",
+      "cta": "Open your case for free",
+      "second": "View pricing",
+      "imageAlt": "Conversation at a table, one person explaining something"
+    },
+    "warum": {
+      "metaTitle": "Why mediation? Resolving conflicts without court | medipact",
+      "metaDescription": "Why most conflicts do not need a court, who mediation is made for and what German mediation law says – with verifiable facts.",
+      "breadcrumb": "Why mediation",
+      "eyebrow": "What we believe",
+      "title": "Why mediation?",
+      "intro": "A dispute costs money, time and often the relationship. Here is what mediation does differently and who it is for.",
+      "cta": "Open your case for free",
+      "second": "How it works",
+      "imageAlt": "Two people in a calm conversation"
     }
   }
 }

@@ -168,6 +168,12 @@ export default function Header() {
               icon: "compass",
             },
             {
+              label: t("methodeSchritte"),
+              href: "/ablauf",
+              desc: t("methodeSchritteDesc"),
+              icon: "sort",
+            },
+            {
               label: t("methodeStarter"),
               href: "/methode#starterpaket",
               desc: t("methodeStarterDesc"),
@@ -202,6 +208,18 @@ export default function Header() {
               href: "/einigung/ohne-mediator",
               desc: t("methodeOhneMediatorDesc"),
               icon: "user",
+            },
+            {
+              label: t("methodeEinladen"),
+              href: "/andere-seite-einladen",
+              desc: t("methodeEinladenDesc"),
+              icon: "mail",
+            },
+            {
+              label: t("methodeWarum"),
+              href: "/warum-mediation",
+              desc: t("methodeWarumDesc"),
+              icon: "handshake",
             },
           ],
         },

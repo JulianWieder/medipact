@@ -1,19 +1,14 @@
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/app/components/JsonLd";
-import { SatzLicht } from "@/app/components/ui/ScrollEffekte";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { NumberedSteps, type NumberedStep } from "@/app/components/ui/NumberedSteps";
-import { StepExplorer } from "@/app/components/ui/StepExplorer";
 import { HeroScrollPin } from "@/app/components/HeroScrollPin";
 import { ThemenTabs } from "@/app/components/ThemenTabs";
-import { DidYouKnowSection, type DidYouKnowFact } from "@/app/components/ui/DidYouKnowSection";
-import { ErsteHilfeBox } from "@/app/components/ErsteHilfeBox";
 import NewsletterSignup from "@/app/components/NewsletterSignup";
 import QuickCheck from "@/app/components/QuickCheck";
-import LogbuchSection from "@/app/components/LogbuchSection";
 import { ThemenBuehne } from "@/app/components/ThemenBuehne";
-import ZweiWelten from "@/app/components/ZweiWelten";
+import { MehrErfahren } from "@/app/components/MehrErfahren";
 import OutcomeWand from "@/app/components/OutcomeWand";
 import { StarterpaketSection } from "@/app/components/StarterpaketSection";
 import { starterpaketInhaltDe, type StarterpaketInhalt } from "@/app/content/starterpaket";
@@ -275,7 +270,6 @@ export default async function MedipactLanding({
   const stats = t.raw("stats") as { value: string; label: string; fn?: number }[];
   const bekanntAusTags = t.raw("bekanntAusTags") as { text: string; fn?: number }[];
   const footnotes = t.raw("footnotes") as FootnoteItem[];
-  const processSteps = t.raw("processSteps") as NumberedStep[];
   const einstiegSteps = t.raw("einstieg.steps") as NumberedStep[];
   // Nur en hat eigene Fakten; Deutsch nutzt die Standard-Fakten der Komponente.
   // Deutsch aus den Konstanten (app/content/starterpaket.ts), damit Preis und
@@ -284,9 +278,6 @@ export default async function MedipactLanding({
     locale === routing.defaultLocale
       ? starterpaketInhaltDe
       : (t.raw("starter") as StarterpaketInhalt);
-  const didYouKnowFacts = t.has("didYouKnowFacts")
-    ? (t.raw("didYouKnowFacts") as DidYouKnowFact[])
-    : undefined;
 
   return (
     <>
@@ -372,10 +363,6 @@ export default async function MedipactLanding({
           </div>
         )}
 
-        <div data-abschnitt="ersthilfe">
-          <ErsteHilfeBox />
-        </div>
-
         {/* Für die eingeladene Seite (01.11.2026): ohne ihr Ja kein Fall, und
             sie landet oft hier statt auf dem Link aus der Mail. */}
         <section data-abschnitt="eingeladen" className="border-t border-neutral-100 bg-white py-4">
@@ -408,94 +395,17 @@ export default async function MedipactLanding({
           </div>
         </section>
 
-        <div data-abschnitt="zweiwelten">
-          <ZweiWelten />
-        </div>
-
         <div data-abschnitt="themen">
           <ThemenTabs />
         </div>
-
-        <div data-abschnitt="logbuch">
-          <LogbuchSection />
-        </div>
-
-        <section
-          id="process"
-          data-abschnitt="ablauf"
-          className="section section-muted border-y border-neutral-200 text-center scroll-mt-20"
-        >
-          <div className="mx-auto max-w-5xl px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl">
-              <div className="eyebrow mb-4 justify-center">
-                {t("processEyebrow")}
-              </div>
-              <h2 className="heading-2">{t("processTitle")}</h2>
-              <p className="mt-5 text-lg leading-8 text-neutral-700">
-                {t("processText")}
-              </p>
-            </div>
-            <StepExplorer
-              steps={processSteps}
-              ariaLabel={t("processTitle")}
-              prevLabel={t("processPrev")}
-              nextLabel={t("processNext")}
-              seiten={[t("kampagnen.seiteA"), t("kampagnen.seiteB")]}
-              className="mt-12"
-            />
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center sm:gap-x-10">
-              <ArrowLink href="/methode" className="text-base">
-                {t("processLink")}
-              </ArrowLink>
-              {/* Zweiter Ausgang bewusst hierhin: Der Preis-Einwand entsteht
-                  direkt nach der Prozessbeschreibung, nicht erst auf /preise. */}
-              <ArrowLink href="/einigung" className="text-base">
-                {t("processLinkEinigung")}
-              </ArrowLink>
-              {/* Zweiter Weg: das Starterpaket (Sektion unter dem Hero). */}
-              <ArrowLink href="#starterpaket" tone="muted" className="text-base">
-                {t("processLinkPersoenlich")}
-              </ArrowLink>
-            </div>
-          </div>
-        </section>
 
         <div data-abschnitt="faelle">
           <OutcomeWand />
         </div>
 
-        {/* Mission-Sektion (Palantir-Stil: Haltung statt Feature) */}
-        <section data-abschnitt="mission" className="section section-accent border-y border-accent-100 text-center">
-          <div className="mx-auto max-w-3xl px-6 lg:px-8">
-            <div className="eyebrow mb-4 justify-center">
-              {t("mission.eyebrow")}
-            </div>
-            <h2 className="text-3xl font-black tracking-tight text-neutral-900 sm:text-4xl leading-[1.15]">
-              <SatzLicht text={t("mission.statement")} />
-            </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-neutral-700">
-              {t("mission.text")}
-            </p>
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
-              <ArrowLink href="/about" className="text-base">
-                {t("mission.link")}
-              </ArrowLink>
-              {/*
-                19.09.2026: Der Kostenrechner war nur im Header verlinkt. Er
-                beziffert genau das, was die Mission behauptet (Geld, Monate,
-                Beziehung) - und ist als Werkzeug-Link ein Plattform-Signal,
-                kein Ratgeber-Signal. Siehe intent-verfahren-statt-ratgeber.
-              */}
-              <ArrowLink href="/kostenrechner" className="text-base">
-                {t("mission.linkRechner")}
-              </ArrowLink>
-            </div>
-          </div>
-        </section>
-
-        <div data-abschnitt="wussten">
-          <DidYouKnowSection facts={didYouKnowFacts} />
-        </div>
+        {/* 25.12.2026: Erste Phase, Ablauf, Logbuch, Mission, Zwei Welten und
+            die Fakten stehen seitdem auf /ablauf und /warum-mediation. */}
+        <MehrErfahren />
 
         <div data-abschnitt="newsletter">
           <NewsletterSignup variant="section" source="landing" />

@@ -36,8 +36,8 @@ scroll/tab wiring whenever a new marketing page wants the same feel.
   carousel, modernized: dark `section-strong` block, serif headline, one fact
   at a time with a `01 / 0n` counter, prev/next arrows and dot pagination,
   crossfading via `CrossfadePanel` (from `TabSwitcher.tsx`). Exports two
-  verified default fact sets — `mediationFacts` (general/history, used on the
-  homepage) and `mediationsgesetzFacts` (German mediation law specifics, used
+  verified default fact sets — `mediationFacts` (general/history, used on
+  `/warum-mediation`) and `mediationsgesetzFacts` (German mediation law specifics, used
   on `/about` via `MarketingPageTemplate`'s optional `didYouKnowFacts` prop).
   Pass a custom `facts` array for other pages; omit `didYouKnowFacts` in
   `MarketingPageTemplate` to skip the section (e.g. the `/konflikte/*`
@@ -63,7 +63,7 @@ instead of hand-rolling the same markup per call-site:
 
 - **`StepExplorer.tsx`** — klickbare Variante von `NumberedSteps`
   (Schrittleiste mit Fortschrittslinie, darunter der gewählte Schritt).
-  Genutzt im Ablauf der Startseite. Alle Texte bleiben im HTML (SEO), kein
+  Genutzt auf `/ablauf`. Alle Texte bleiben im HTML (SEO), kein
   automatisches Weiterschalten.
 - **`.btn` / `.btn-primary` / `.btn-secondary` / `.btn-ghost`**
   (`globals.css`, `@layer components`) — Klassen-Gegenstück zu `Button.tsx`;
@@ -157,6 +157,15 @@ Zwei Regeln beim Einsatz:
    (`PhaseNotesClient`, `StepBlocks`) bleiben bewusst statisch: ein
    Arbeitsbereich wird täglich benutzt, dort wird ein Fade nach dem
    dritten Mal als Verzögerung wahrgenommen, nicht als Politur.
+
+## Startseite kurz halten
+
+Seit 25.12.2026 führt die Startseite nur noch zum Handeln. Erklärendes steht
+auf `/ablauf` (en `/how-it-works`), `/warum-mediation` (en `/why-mediation`)
+und `/andere-seite-einladen` (nur Deutsch), alle auf `VertiefungTemplate`;
+`MehrErfahren` verlinkt dorthin. Neues Erklärstück: dorthin, nicht auf die
+Startseite. `/andere-seite-einladen` und `/eingeladen` müssen bei Kosten und
+Freiwilligkeit dasselbe sagen. Button-Texte im Ratgeber höchstens ~45 Zeichen.
 
 ## Eignungscheck (/eignungscheck)
 

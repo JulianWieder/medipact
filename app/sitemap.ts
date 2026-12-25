@@ -58,6 +58,8 @@ const STAND = {
   ortsseiten: new Date("2026-10-31"),
   // /eignungscheck neu (Kurz-Check nach Glasl, Paar-Check).
   eignungscheck: new Date("2026-11-03"),
+  // Startseite gekürzt; /ablauf, /warum-mediation, /andere-seite-einladen neu.
+  startseite: new Date("2026-12-25"),
 };
 
 // Freigabedatum je Sprachfassung (Pfad -> Datum), gilt NUR fuer die
@@ -66,8 +68,10 @@ const STAND = {
 // ergaenzt, traegt hier dessen Freigabetag ein — sonst faellt der Eintrag
 // auf das deutsche Datum zurueck, das VOR der Existenz der /en-URL liegt.
 const SPRACHFREIGABE: Record<string, Date> = {
-  "": new Date("2026-10-25"),
+  "": new Date("2026-12-25"),
   "/scheidungsmediation": new Date("2026-10-31"),
+  "/ablauf": new Date("2026-12-25"),
+  "/warum-mediation": new Date("2026-12-25"),
 };
 
 type Route = {
@@ -85,7 +89,7 @@ const m = (path: string, priority: number, lastModified = STAND.basis): Route =>
 });
 
 const ROUTES: Route[] = [
-  { path: "", lastModified: STAND.basis, changeFrequency: "weekly", priority: 1.0 },
+  { path: "", lastModified: STAND.startseite, changeFrequency: "weekly", priority: 1.0 },
 
   // Verfahren & Angebot
   m("/preise", 0.9, STAND.vermittlung),
@@ -98,6 +102,9 @@ const ROUTES: Route[] = [
   // Für die eingeladene Seite: Link aus der Einladung, Suche "zur Mediation
   // eingeladen".
   m("/eingeladen", 0.7),
+  m("/ablauf", 0.8, STAND.startseite),
+  m("/andere-seite-einladen", 0.7, STAND.startseite),
+  m("/warum-mediation", 0.6, STAND.startseite),
   // Zusatzbaustein „Mediator:in vermitteln" (lib/mediatorVermittlung.ts).
   m("/mediator-finden", 0.7, STAND.vermittlung),
   // Nur solange die Stellenanzeige online ist (app/karriere/status.ts).
