@@ -466,27 +466,30 @@
     },
     "stats": [
       {
-        "value": "6 steps",
-        "label": "structured process"
+        "value": "100% online",
+        "label": "each side on its own, no joint appointment needed"
       },
       {
-        "value": "< 4 months",
-        "label": "typical time to agreement"
+        "value": "1–2 weeks",
+        "label": "usually, for the online process without sessions"
       },
       {
         "value": "from €49",
         "label": "fixed price per party, no hourly fees"
       },
       {
-        "value": "Erasable",
-        "label": "account and log, immediately and completely",
-        "fn": 1
+        "value": "€0",
+        "label": "create your case, decide afterwards"
       }
     ],
     "bekanntAusLabel": "Verifiable",
     "eingeladenText": "Have you been invited to a mediation?",
     "eingeladenLink": "What it means and what it costs (in German)",
     "bekanntAusTags": [
+      {
+        "text": "Account and log can be deleted",
+        "fn": 1
+      },
       {
         "text": "Harvard method"
       },

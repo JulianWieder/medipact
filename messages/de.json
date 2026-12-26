@@ -359,27 +359,30 @@
     },
     "stats": [
       {
-        "value": "6 Schritte",
-        "label": "strukturiertes Verfahren"
+        "value": "100 % online",
+        "label": "jede Seite für sich, kein gemeinsamer Termin nötig"
       },
       {
-        "value": "< 4 Monate",
-        "label": "typische Dauer bis zur Vereinbarung"
+        "value": "1–2 Wochen",
+        "label": "meist im Online-Verfahren ohne Sitzungen"
       },
       {
         "value": "ab 49 €",
         "label": "Festpreis je Partei, kein Stundenhonorar"
       },
       {
-        "value": "Löschbar",
-        "label": "Konto und Logbuch, sofort und vollständig",
-        "fn": 1
+        "value": "0 €",
+        "label": "Fall anlegen, erst danach entscheiden"
       }
     ],
     "bekanntAusLabel": "Nachprüfbar",
     "eingeladenText": "Sie wurden zu einer Mediation eingeladen?",
     "eingeladenLink": "Was das bedeutet und was es kostet",
     "bekanntAusTags": [
+      {
+        "text": "Konto und Logbuch löschbar",
+        "fn": 1
+      },
       {
         "text": "Harvard-Methode"
       },
