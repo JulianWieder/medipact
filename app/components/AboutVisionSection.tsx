@@ -1,4 +1,4 @@
-import { FeatureCard } from "@/app/components/ui/FeatureCard";
+import { TechnikRaster } from "@/app/components/ui/TechnikRaster";
 import type { aboutVision } from "@/app/content/aboutPage";
 
 /**
@@ -22,10 +22,8 @@ export function AboutVisionSection({ vision }: { vision: typeof aboutVision }) {
           </h2>
           <p className="mt-5 text-lg leading-8 text-neutral-700">{vision.text}</p>
         </div>
-        <div className="mt-10 grid gap-4 md:grid-cols-3">
-          {vision.points.map((point) => (
-            <FeatureCard key={point.title} title={point.title} text={point.text} />
-          ))}
+        <div className="mt-10">
+          <TechnikRaster items={vision.points} kennung="V" />
         </div>
       </div>
     </section>

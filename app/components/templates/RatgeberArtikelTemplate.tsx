@@ -411,7 +411,7 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
                 Wer mitten im Streit steckt, schreibt keine guten Texte.
               </p>
               <p>
-                Ein zertifizierter Mediator kommt dort dazu, wo es einen
+                Ein Mediator kommt dort dazu, wo es einen
                 Menschen braucht – in einzelnen Videositzungen, an den
                 strittigen Punkten. Nicht in sechs Terminen, in denen erst
                 einmal sortiert wird.

@@ -162,7 +162,7 @@ export const aboutPageContent = {
       },
       {
         title: "Menschliche Mediation, wenn sie gebraucht wird",
-        text: "Bei den Einstiegstarifen sind eine moderierte Videositzung, eine geprüfte Abschlussvereinbarung und Express-Bearbeitung einzeln zubuchbar statt Voraussetzung. Bei Trennungen gibt es stattdessen die durchgehend begleiteten Pakete Hybrid und Vollservice.",
+        text: "Bei Nachbarschafts- und Verbraucherkonflikten sind eine moderierte Videositzung, eine geprüfte Abschlussvereinbarung und Express-Bearbeitung einzeln zubuchbar statt Voraussetzung. Bei Trennungen gibt es stattdessen die durchgehend begleiteten Pakete Hybrid und Vollservice.",
       },
       {
         title: "Der Prozesskostenrechner",

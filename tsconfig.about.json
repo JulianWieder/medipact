@@ -34,6 +34,9 @@
   "app/components/FounderSection.tsx",
   "app/components/templates/MarketingPageTemplate.tsx",
   "app/components/JsonLd.tsx",
-  "lib/seo.ts"
+  "lib/seo.ts",
+  "app/components/ui/TechnikRaster.tsx",
+  "app/components/AboutVisionSection.tsx",
+  "app/components/AboutGrundsaetzeSection.tsx"
  ]
 }

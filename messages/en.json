@@ -113,15 +113,15 @@
   },
   "home": {
     "meta": {
-      "title": "Online mediation: resolve your conflict with certified mediators | medipact",
-      "description": "Resolve your conflict online: a structured six-step mediation process, supported by certified mediators. Open your case for free."
+      "title": "Online mediation: resolve your conflict with mediators | medipact",
+      "description": "Resolve your conflict online: a structured six-step mediation process, supported by mediators. Open your case for free."
     },
     "hero": {
       "badge": "Online mediation at a fixed price",
       "tagline": "You decide. Not the court. Not the escalation.",
       "titleLine1": "Every conflict",
       "titleLine2": "has a way out.",
-      "subline": "Guided online mediation: a structured process, an initial case analysis, certified mediators.",
+      "subline": "Guided online mediation: a structured process, an initial case analysis, support from mediators.",
       "intro": "Six clear steps towards an agreement that both sides can stand behind – entirely online, supported by experienced mediators.",
       "konfliktLabel": "What is your conflict about?",
       "ctaPrimary": "Open your case for free",

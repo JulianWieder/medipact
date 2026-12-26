@@ -18,6 +18,7 @@ import { Breadcrumbs, type BreadcrumbItem } from "@/app/components/ui/Breadcrumb
 import { LogbuchHinweis } from "@/app/components/ui/LogbuchHinweis";
 import { KostenrechnerHinweis } from "@/app/components/ui/KostenrechnerHinweis";
 import { MediatorVermittlungHinweis } from "@/app/components/ui/MediatorVermittlungHinweis";
+import { TechnikRaster } from "@/app/components/ui/TechnikRaster";
 import { EinordnungHinweis } from "@/app/components/ui/EinordnungHinweis";
 import type { Konfliktart } from "@/lib/kostenrecht";
 
@@ -163,6 +164,10 @@ type MarketingPageTemplateProps = {
    * Highlight ein Claim ist (/scheidungsmediation) – optisch unverändert.
    */
   titleHighlightInH1?: boolean;
+  /** "technisch": Leistungen, Vertiefung, Vertrauen und FAQ als Raster mit
+   * Haarlinien und Nummern (ui/TechnikRaster) statt als Karten. Nur auf
+   * /about; Standard bleibt überall sonst unverändert. */
+  optik?: "karten" | "technisch";
 };
 
 function SectionLead({
@@ -238,8 +243,10 @@ export function MarketingPageTemplate({
   einordnung = false,
   einordnungPreis,
   titleHighlightInH1 = true,
+  optik = "karten",
 }: MarketingPageTemplateProps) {
   const t = useTranslations("marketingTemplate");
+  const technisch = optik === "technisch";
   const primaryFinalCta = finalPrimaryCta ?? { label: t("start"), href: REGISTRIEREN_URL };
 
   return (
@@ -361,16 +368,20 @@ export function MarketingPageTemplate({
               text={featuresIntro}
             />
 
-            <div className="grid gap-6 md:grid-cols-2">
-              {features.map((feature) => (
-                <Card key={feature.title}>
-                  <h3 className="heading-3">{feature.title}</h3>
-                  <p className="mt-4 leading-7 text-neutral-700">
-                    {feature.text}
-                  </p>
-                </Card>
-              ))}
-            </div>
+            {technisch ? (
+              <TechnikRaster items={features} spalten={2} kennung="E" />
+            ) : (
+              <div className="grid gap-6 md:grid-cols-2">
+                {features.map((feature) => (
+                  <Card key={feature.title}>
+                    <h3 className="heading-3">{feature.title}</h3>
+                    <p className="mt-4 leading-7 text-neutral-700">
+                      {feature.text}
+                    </p>
+                  </Card>
+                ))}
+              </div>
+            )}
           </div>
         </section>
 
@@ -383,17 +394,25 @@ export function MarketingPageTemplate({
                 text={deepDive.intro}
               />
 
-              <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                {deepDive.items.map((item) => (
-                  <Card key={item.title}>
-                    <h3 className="heading-3">{item.title}</h3>
-                    <p className="mt-4 leading-7 text-neutral-700">{item.text}</p>
-                  </Card>
-                ))}
-              </div>
+              {technisch ? (
+                <TechnikRaster items={deepDive.items} kennung="S" />
+              ) : (
+                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                  {deepDive.items.map((item) => (
+                    <Card key={item.title}>
+                      <h3 className="heading-3">{item.title}</h3>
+                      <p className="mt-4 leading-7 text-neutral-700">{item.text}</p>
+                    </Card>
+                  ))}
+                </div>
+              )}
 
               {deepDive.bullets && deepDive.bullets.length > 0 && (
-                <div className="mt-12 grid gap-8 rounded-[2rem] border border-neutral-200 bg-white p-8 shadow-sm lg:grid-cols-[0.9fr_1.1fr]">
+                <div
+                  className={`mt-12 grid gap-8 border border-neutral-200 bg-white p-8 lg:grid-cols-[0.9fr_1.1fr] ${
+                    technisch ? "rounded-xl" : "rounded-[2rem] shadow-sm"
+                  }`}
+                >
                   <h3 className="heading-3 text-neutral-900">
                     {deepDive.bulletsTitle ?? t("bullets")}
                   </h3>
@@ -554,6 +573,8 @@ export function MarketingPageTemplate({
                     ))}
                   </div>
                 </div>
+              ) : technisch ? (
+                <TechnikRaster items={trustPoints} kennung="P" />
               ) : (
                 <div className="grid gap-6 md:grid-cols-3">
                   {trustPoints.map((point) => (
@@ -577,16 +598,30 @@ export function MarketingPageTemplate({
             <div className="container max-w-4xl">
               <SectionLead title={faqTitle ?? t("faq")} center />
 
-              <div className="space-y-4">
-                {faqs.map((faq) => (
-                  <Card key={faq.question}>
-                    <h3 className="heading-3">{faq.question}</h3>
-                    <p className="mt-4 leading-7 text-neutral-700">
-                      {faq.answer}
-                    </p>
-                  </Card>
-                ))}
-              </div>
+              {technisch ? (
+                <div className="divide-y divide-neutral-200 border-y border-neutral-200">
+                  {faqs.map((faq) => (
+                    <div
+                      key={faq.question}
+                      className="grid gap-3 py-7 md:grid-cols-[0.8fr_1.2fr] md:gap-10"
+                    >
+                      <h3 className="heading-3">{faq.question}</h3>
+                      <p className="leading-7 text-neutral-700">{faq.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="space-y-4">
+                  {faqs.map((faq) => (
+                    <Card key={faq.question}>
+                      <h3 className="heading-3">{faq.question}</h3>
+                      <p className="mt-4 leading-7 text-neutral-700">
+                        {faq.answer}
+                      </p>
+                    </Card>
+                  ))}
+                </div>
+              )}
             </div>
           </section>
         )}

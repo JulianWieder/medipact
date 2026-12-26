@@ -25,15 +25,15 @@ export function AboutGrundsaetzeSection({
           </h2>
           <p className="mt-5 text-lg leading-8 text-neutral-700">{grundsaetze.text}</p>
         </div>
-        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid gap-px overflow-hidden rounded-xl border border-neutral-200 bg-neutral-200 sm:grid-cols-2 lg:grid-cols-4">
           {grundsaetze.items.map((item) => (
             <li
               key={item.letter}
-              className="flex items-center gap-4 rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm"
+              className="flex items-center gap-4 bg-white p-6"
             >
               <span
                 aria-hidden="true"
-                className="text-4xl font-black leading-none tracking-tight text-accent-700"
+                className="font-mono text-4xl leading-none text-accent-700"
               >
                 {item.letter}
               </span>

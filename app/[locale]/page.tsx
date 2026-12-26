@@ -63,7 +63,8 @@ export async function generateMetadata({
     // Analyse-Wort und zieht die Seite genau in die Ecke, aus der wir sie
     // herausholen wollen — Wissen ueber Mediation statt Mediation selbst.
     // Stattdessen tragen ein Handlungsverb ("Konflikt loesen") und die
-    // menschliche Begleitung ("zertifizierte Mediatoren") den Intent.
+    // menschliche Begleitung ("Mediatoren"; "zertifiziert" seit 26.12.2026
+    // bewusst nicht mehr, siehe mediatorFindenPage.ts) den Intent.
     //
     // Das Wort "KI" faellt seit 30.10.2026 auf der Startseite gar nicht mehr
     // (Entscheidung Julian, gleiche Linie wie /about): Wer im Streit steckt,
@@ -112,7 +113,7 @@ const serviceSchema = {
   serviceType: "Online-Mediation",
   provider: { "@id": "https://medipact.de/#organization" },
   description:
-    "Strukturiertes Mediationsverfahren in sechs Schritten, das vollständig online durchgeführt wird: strukturierte Fallanalyse, gemeinsamer Fall-Workspace und Begleitung durch zertifizierte Mediatorinnen und Mediatoren — bei Trennung, Scheidung, Nachbarschaftsstreit, Erbschaft sowie Team- und Organisationskonflikten.",
+    "Strukturiertes Mediationsverfahren in sechs Schritten, das vollständig online durchgeführt wird: strukturierte Fallanalyse, gemeinsamer Fall-Workspace und Begleitung durch Mediatorinnen und Mediatoren — bei Trennung, Scheidung, Nachbarschaftsstreit, Erbschaft sowie Team- und Organisationskonflikten.",
   areaServed: {
     "@type": "Country",
     name: "Germany",
@@ -179,13 +180,13 @@ const webApplicationSchema = {
   inLanguage: "de",
   provider: { "@id": "https://medipact.de/#organization" },
   description:
-    "Digitaler Workspace für geführte Online-Mediation: strukturierte Fallanalyse, strukturiertes Verfahren in sechs Schritten und Begleitung durch zertifizierte Mediatorinnen und Mediatoren.",
+    "Digitaler Workspace für geführte Online-Mediation: strukturierte Fallanalyse, strukturiertes Verfahren in sechs Schritten und Begleitung durch Mediatorinnen und Mediatoren.",
   // Nur Funktionen, die es wirklich gibt — jede Zeile ist im Produkt belegbar.
   featureList: [
     "Strukturierte Fallanalyse",
     "Strukturiertes Mediationsverfahren in sechs Schritten",
     "Gemeinsamer Fall-Workspace für beide Parteien",
-    "Begleitung durch zertifizierte Mediatorinnen und Mediatoren",
+    "Begleitung durch Mediatorinnen und Mediatoren",
     "Konflikt-Logbuch zur Dokumentation",
     "Schriftliche Abschlussvereinbarung",
   ],
@@ -226,7 +227,7 @@ const webPageSchema = {
   "@type": "WebPage",
   "@id": "https://medipact.de/#webpage",
   url: "https://medipact.de",
-  name: "Online-Mediation: Konflikt lösen mit zertifizierten Mediatoren | medipact",
+  name: "Online-Mediation: Konflikt lösen mit Mediatoren | medipact",
   inLanguage: "de",
   isPartOf: { "@id": "https://medipact.de/#organization" },
   // Der entscheidende Satz fuer die Einordnung: Hauptgegenstand dieser Seite

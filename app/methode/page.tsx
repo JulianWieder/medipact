@@ -131,7 +131,7 @@ const mediatorTasks = [
   },
   {
     title: "Persönliche Gespräche",
-    text: "Im Starterpaket lernen Sie Mediator:innen in Kennenlerngesprächen persönlich kennen. In Hybrid und Vollservice führt ein zertifizierter Mediator die entscheidenden Sitzungen – per Video, zu zweit oder zu dritt.",
+    text: "Im Starterpaket lernen Sie Mediator:innen in Kennenlerngesprächen persönlich kennen. In Hybrid und Vollservice führt ein Mediator die entscheidenden Sitzungen – per Video, zu zweit oder zu dritt.",
   },
   {
     title: "Eingreifen bei Eskalation",
@@ -163,7 +163,7 @@ const variants = [
     priceNote: "Zwei Sitzungen à 60 Minuten inklusive",
     availability: "Nur bei Trennung & Scheidung",
     text: "Das Verfahren bereitet alles vor, der Mediator klärt mit Ihnen die strittigen Punkte – per Video, zu zweit oder zu dritt. Die Entscheidung bleibt bei Ihnen.",
-    facts: ["Zertifizierter Mediator in der Sitzung", "Dauer: 2–8 Wochen", "Spezialisten bei Bedarf zubuchbar"],
+    facts: ["Mediator in der Sitzung", "Dauer: 2–8 Wochen", "Spezialisten bei Bedarf zubuchbar"],
     highlight: true,
   },
   {
@@ -410,7 +410,7 @@ const serviceSchema = {
   },
   serviceType: "Mediation",
   description:
-    "Strukturiertes Mediationsverfahren: Beide Parteien werden getrennt und zeitversetzt durch einen geführten Ablauf gebracht, auf Wunsch klärt ein zertifizierter Mediator die strittigen Punkte mit ihnen in Videositzungen. Einstieg über das Starterpaket mit Kennenlerngesprächen möglich. Für Trennung und Scheidung, Nachbarschaft, Erbschaft, Verbraucher- und Geschäftskonflikte (ODR). Nach dem Harvard-Prinzip, ergänzt um Shuttle-, transformative und evaluative Mediation.",
+    "Strukturiertes Mediationsverfahren: Beide Parteien werden getrennt und zeitversetzt durch einen geführten Ablauf gebracht, auf Wunsch klärt ein Mediator die strittigen Punkte mit ihnen in Videositzungen. Einstieg über das Starterpaket mit Kennenlerngesprächen möglich. Für Trennung und Scheidung, Nachbarschaft, Erbschaft, Verbraucher- und Geschäftskonflikte (ODR). Nach dem Harvard-Prinzip, ergänzt um Shuttle-, transformative und evaluative Mediation.",
   areaServed: {
     "@type": "Country",
     name: "Germany",

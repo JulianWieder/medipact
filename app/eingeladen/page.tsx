@@ -160,7 +160,7 @@ export default function EingeladenPage() {
             <p className="eyebrow mb-4 justify-center">Zur Einordnung</p>
             <h2 className="heading-2 text-neutral-900">Was medipact nicht ist</h2>
             <p className="mt-5 text-lg leading-8 text-neutral-600">
-              medipact ist eine Plattform für Online-Mediation mit zertifizierten
+              medipact ist eine Plattform für Online-Mediation mit
               Mediatorinnen und Mediatoren. Damit klar ist, worauf Sie sich einlassen:
             </p>
           </div>

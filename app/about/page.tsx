@@ -6,6 +6,7 @@ import { AboutGrundsaetzeSection } from "@/app/components/AboutGrundsaetzeSectio
 import { FounderSection } from "@/app/components/FounderSection";
 import { JsonLd } from "@/app/components/JsonLd";
 import aboutPhoto from "@/fotos/medi_about.jpg";
+import julianFoto from "@/fotos/julian-wieder.jpg";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -38,6 +39,7 @@ const aboutSchema = {
       "@type": "Person",
       name: "Julian Wieder",
       jobTitle: "Gründer",
+      image: `${SITE_URL}${julianFoto.src}`,
     },
   },
 };
@@ -63,6 +65,7 @@ export default function AboutPage() {
           es zwei Orte, an denen über den Seiteninhalt entschieden wird. */}
       <MarketingPageTemplate
         {...aboutPageContent}
+        optik="technisch"
         heroImage={{
           src: aboutPhoto,
           alt: "medipact – strukturierte Online-Mediation für private und geschäftliche Konflikte",
@@ -74,8 +77,8 @@ export default function AboutPage() {
             <AboutGrundsaetzeSection grundsaetze={aboutGrundsaetze} />
           </>
         }
+        beforeCta={<FounderSection />}
       />
-      <FounderSection />
     </>
   );
 }

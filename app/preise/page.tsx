@@ -445,8 +445,8 @@ export default function Preise() {
                   <span className="block text-accent-600">Unterstützt</span>
                 </h2>
                 <p className="text-neutral-600 mb-4">
-                  Das Verfahren bereitet alles vor – ein zertifizierter Mediator
-                  entscheidet mit Ihnen die strittigen Punkte, per Video.
+                  Das Verfahren bereitet alles vor – ein Mediator
+                  klärt mit Ihnen die strittigen Punkte, per Video.
                 </p>
                 <p className="text-xs text-neutral-500 mb-8 italic">
                   Passt, wenn Sie vieles schon selbst klären können, aber zwei,
@@ -492,7 +492,7 @@ export default function Preise() {
                     </span>
                   </div>
                   <p className="text-xs text-neutral-600 -mt-3">
-                    <Icon name="arrow-right" size={12} color="currentColor" /> Mit zertifiziertem Mediator, Termine Mo–Fr
+                    <Icon name="arrow-right" size={12} color="currentColor" /> Mit Mediator, Termine Mo–Fr
                   </p>
 
                   <div className="flex justify-between items-center mt-4">
@@ -556,7 +556,8 @@ export default function Preise() {
                   <div className="flex gap-3">
                     <span className="text-accent-600 font-bold">✓</span>
                     <span className="text-sm text-neutral-700">
-                      <strong>Profi-Mediator</strong> – Erfahren & zertifiziert
+                      <strong>Eigener Mediator</strong> – neutral und für beide
+                      Seiten da
                     </span>
                   </div>
                   <div className="flex gap-3">
@@ -978,7 +979,7 @@ export default function Preise() {
                   </p>
                   <p>
                     <span className="font-bold text-accent-400">✓</span>{" "}
-                    Zertifizierte Mediator:innen inklusive – live per Video
+                    Mediator:innen inklusive – live per Video
                   </p>
                   <p>
                     <span className="font-bold text-accent-400">✓</span> Feste

@@ -158,7 +158,7 @@ export const article: RatgeberArticle = {
         "Jeder erzählt zuerst für sich: Beide Seiten schildern ihre Sicht getrennt und schriftlich, im eigenen Tempo, auch abends nach der Werkstatt oder der Probe.",
         "Eine Einladung statt eines Anwaltsbriefs: medipact lädt die andere Seite neutral und wertschätzend ein. Aus der Forderung wird ein Gesprächsangebot.",
         "Ein klarer Weg in fünf Phasen: Sie wissen jederzeit, wo Sie stehen und was als Nächstes kommt.",
-        "Zertifizierte Mediatoren: Eine neutrale Person führt durch das Gespräch und achtet darauf, dass beide Seiten gehört werden.",
+        "Mediatorinnen und Mediatoren: Eine neutrale Person führt durch das Gespräch und achtet darauf, dass beide Seiten gehört werden.",
         "Vertraulich: Was Sie besprechen, bleibt zwischen Ihnen.",
         "Schriftliches Ergebnis: Ihre Vereinbarung wird konkret festgehalten, damit beide sich darauf verlassen können.",
         "Planbare Kosten: Sie kennen den Preis, bevor Sie starten.",

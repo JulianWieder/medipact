@@ -61,6 +61,10 @@ instead of hand-rolling the same markup per call-site:
   homepage "Einstieg" section (steps come from `home.einstieg.steps` in
   `messages/*.json`); reuse for "So funktioniert es" sections elsewhere.
 
+- **`TechnikRaster.tsx`** — technische Variante der Karten-Raster (Haarlinien,
+  Nummern in Monospace). Nur `/about`, im `MarketingPageTemplate` per
+  `optik="technisch"`; Eintragszahl durch die Spaltenzahl teilbar halten.
+
 - **`StepExplorer.tsx`** — klickbare Variante von `NumberedSteps`
   (Schrittleiste mit Fortschrittslinie, darunter der gewählte Schritt).
   Genutzt auf `/ablauf`. Alle Texte bleiben im HTML (SEO), kein

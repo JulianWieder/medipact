@@ -26,7 +26,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Konflikt lösen: das passende Verfahren finden | medipact",
   description:
-    "Wählen Sie Ihre Konfliktart und starten Sie ein strukturiertes Mediationsverfahren mit zertifizierten Mediatoren – online, zum Festpreis ab 49 €.",
+    "Wählen Sie Ihre Konfliktart und starten Sie ein strukturiertes Mediationsverfahren mit Mediatorinnen und Mediatoren – online, zum Festpreis ab 49 €.",
   path: "/konflikte",
 });
 
@@ -46,7 +46,7 @@ const serviceSchema = {
   },
   serviceType: "Mediation",
   description:
-    "Strukturierte Online-Mediation bei privaten und geschäftlichen Konflikten – Trennung, Nachbarschaft, Mietverhältnis, Verbraucher, Arbeitsplatz, Erbe und Business – begleitet von zertifizierten Mediatorinnen und Mediatoren.",
+    "Strukturierte Online-Mediation bei privaten und geschäftlichen Konflikten – Trennung, Nachbarschaft, Mietverhältnis, Verbraucher, Arbeitsplatz, Erbe und Business – begleitet von Mediatorinnen und Mediatoren.",
   areaServed: { "@type": "Country", name: "Germany" },
   availableLanguage: "German",
   url: "https://medipact.de/konflikte",
