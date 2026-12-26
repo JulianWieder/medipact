@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const ZIELE = [
-  { href: "/konflikte", label: "Konfliktarten im Überblick" },
+  { href: "/konflikte", label: "Konfliktthemen im Überblick" },
   { href: "/scheidungsmediation", label: "Trennung und Scheidung" },
   { href: "/methode", label: "So läuft das Verfahren ab" },
   { href: "/preise", label: "Preise" },

@@ -32,4 +32,4 @@ Wir haben mit medipact eine Plattform dafür gebaut – Einzelfälle ab 1.200 �
 
 *Wie geht Ihr Unternehmen mit internen Konflikten um? Ich freue mich über Perspektiven in den Kommentaren.*
 
-→ https://medipact.de/konflikte/geschaeft
+→ https://medipact.de/konflikte/odr

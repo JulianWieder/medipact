@@ -52,7 +52,7 @@ const KONFLIKT_SEITE: Record<string, string> = {
   erbschaft: "/konflikte/erbschaft",
   familie: "/konflikte/erbschaft",
   nachbarschaft: "/konflikte/nachbarschaft",
-  miete: "/konflikte/mietverhaeltnis",
+  miete: "/konflikte/nachbarschaft",
   geschaeft: "/konflikte/arbeitsplatz",
   wirtschaft: "/konflikte/odr",
 };

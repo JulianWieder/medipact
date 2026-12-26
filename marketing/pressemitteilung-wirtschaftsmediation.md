@@ -21,7 +21,7 @@ Die Plattform kombiniert erfahrene Mediatoren mit KI-gestützter Prozessführung
 Neben der Einzelfall-Mediation (1.900 € bei Gesellschafter-, Nachfolge- und Teamkonflikten, 1.200 € beim B2B-Vertragsstreit) bietet medipact Unternehmen drei Business-Tarife: Business Light (1.000 € pro Monat, bis zu 10 Mediationen), Business (5.000 € pro Monat, bis zu 50 Mediationen) und Business Premium als Full-Service-Paket mit individuellem Kontingent – interessant für Mittelständler und Konzerne, die Konfliktmanagement als festen HR-Baustein etablieren wollen. Firmenkunden erhalten eigene Zugänge, über die Personalabteilungen Fälle anlegen und begleiten können.
 
 **Über medipact**
-medipact ist eine Plattform für Online-Mediation – von Trennungs- und Erbkonflikten bis zur Wirtschaftsmediation. Mehr unter https://medipact.de/konflikte/geschaeft
+medipact ist eine Plattform für Online-Mediation – von Trennungs- und Erbkonflikten bis zur Wirtschaftsmediation. Mehr unter https://medipact.de/konflikte/odr
 
 **Pressekontakt**
 Julian von Wieder · julianvwieder@gmail.com · https://medipact.de

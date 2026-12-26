@@ -36,7 +36,7 @@
     "konflikteArbeitsplatzDesc": "Team, Führung, Trennung",
     "konflikteErbschaftDesc": "Testament, Immobilie, Pflichtteil",
     "konflikteGeschaeftDesc": "Gesellschafter, Team, B2B",
-    "konflikteAlle": "Alle Konfliktarten im Überblick",
+    "konflikteAlle": "Alle Konfliktthemen im Überblick",
     "konflikteCheck": "Unsicher? Schnell-Check",
     "methodeGruppeAblauf": "Ablauf",
     "methodeGruppeEinigung": "Der Einigungsprozess",
@@ -103,7 +103,7 @@
     "conflictsNeighbour": "Nachbarschaftsstreit",
     "conflictsInheritance": "Erbstreit",
     "conflictsBusiness": "Wirtschaftsmediation",
-    "conflictsAll": "Alle Konfliktarten"
+    "conflictsAll": "Alle Konfliktthemen"
   },
   "cookieConsent": {
     "ariaLabel": "Cookie-Einstellungen",

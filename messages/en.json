@@ -36,7 +36,7 @@
     "konflikteArbeitsplatzDesc": "Team, management, exit",
     "konflikteErbschaftDesc": "Wills, property, forced share",
     "konflikteGeschaeftDesc": "Shareholders, teams, B2B",
-    "konflikteAlle": "All types of conflict",
+    "konflikteAlle": "All conflict topics",
     "konflikteCheck": "Not sure? Quick check",
     "methodeGruppeAblauf": "The process",
     "methodeGruppeEinigung": "Reaching agreement",
@@ -103,7 +103,7 @@
     "conflictsNeighbour": "Neighbour disputes",
     "conflictsInheritance": "Inheritance disputes",
     "conflictsBusiness": "Business mediation",
-    "conflictsAll": "All conflict types"
+    "conflictsAll": "All conflict topics"
   },
   "cookieConsent": {
     "ariaLabel": "Cookie settings",

@@ -258,7 +258,7 @@ export const aboutPageContent = {
 
   relatedCases: [
     { label: "Fallbeispiele lesen", href: "/cases" },
-    { label: "Konfliktarten im Überblick", href: "/konflikte" },
+    { label: "Konfliktthemen im Überblick", href: "/konflikte" },
     { label: "Ratgeber", href: "/ratgeber" },
     { label: "Für Unternehmen und ODR", href: "/konflikte/odr" },
     { label: "Impressum", href: "/impressum" },
