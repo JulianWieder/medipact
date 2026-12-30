@@ -185,12 +185,13 @@ Kostenloser Kurz-Check nach Glasl, Einstieg in den Paar-Check (kerno, Typ
 zentral in `app/content/eignungscheck.ts`; beworben wird er über
 `EignungscheckTeaser` (/preise, nachbarschaft, verbraucher). Auf der
 Startseite und /konflikte steht stattdessen nur der `QuickCheck` mit Verweis
-auf /eignungscheck; auch dort bei Drohungen/Angst (auch „Unsicher“) kein
-Angebot, nur Hilfetelefone. Bei harten Konflikten OHNE Drohungen/Angst
+auf /eignungscheck; dort bei Drohungen/Angst (auch „Unsicher“) zuerst die
+Hilfetelefone, darunter nur ein Textlink zur Anwaltssuche von mandexis, kein
+medipact-Angebot. Bei harten Konflikten OHNE Drohungen/Angst
 verlinken beide Checks die Anwaltsvermittlung von mandexis
 (`lib/mandexis.ts`). Antworten bleiben im Browser — kein fetch, kein Storage,
 kein Tracking mit Inhalt; das steht so auf der Seite und in der FAQ. Bei
-Gewalt/Angst nie ein Angebot (nur Hilfetelefone + Alternativen). Bei Rot
+Gewalt/Angst im Eignungscheck nie ein Angebot (nur Hilfetelefone + Alternativen). Bei Rot
 ohne Gewalt/Angst (Stufe 7–8): Alternativen plus Paar-Check als
 zurückhaltender Button, immer mit dem Hinweis, dass er weder Erfolg noch
 Scheitern sicher vorhersagt; kein Starterpaket-Button bei Rot.

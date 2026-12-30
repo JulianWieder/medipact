@@ -33,8 +33,9 @@ const INVERTED_QUESTIONS = new Set([GEFAHR_FRAGE]);
  * den ausführlichen Check (/eignungscheck). Auf diesen Seiten keinen
  * EignungscheckTeaser daneben setzen.
  *
- * Bei Drohungen/Angst gilt dieselbe Regel wie im Eignungscheck: kein
- * Angebot, nur Hilfetelefone. Auch "Unsicher" zählt hier als Warnzeichen.
+ * Bei Drohungen/Angst: zuerst die Hilfetelefone, darunter nur ein
+ * zurückhaltender Textlink zur Anwaltssuche bei mandexis, kein Angebot von
+ * medipact. Auch "Unsicher" zählt hier als Warnzeichen.
  */
 export default function QuickCheck() {
   const t = useTranslations("quickCheck");
@@ -142,6 +143,12 @@ export default function QuickCheck() {
                       </li>
                     ))}
                   </ul>
+                  <p className="mx-auto mt-6 max-w-xl leading-7 text-neutral-700">
+                    {t("danger.lawyer")}
+                  </p>
+                  <ArrowLink href={MANDEXIS_ANWALT_URL} className="mt-2">
+                    {t("lawyer.cta")}
+                  </ArrowLink>
                 </motion.div>
               ) : done ? (
                 <motion.p
