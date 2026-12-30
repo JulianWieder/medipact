@@ -2,34 +2,100 @@
 
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import { useState } from "react";
+import {
+  EINLADUNGSVORLAGEN,
+  einladungsAbsaetze,
+  type EmpfaengerAnrede,
+  type VorlagenArt,
+} from "@/lib/einladungsvorlagen";
 import Link from "next/link";
 
-// ── Gegenseite-Einladungs-Assistent ─────────────────────────────────────────
+// ── Einladungs-Helfer ────────────────────────────────────────────────────────
 //
 // Löst den größten Pain-Point beim Start einer Mediation: "Wie bringe ich meinen
 // Konfliktpartner dazu mitzumachen?" Zwei Hebel:
-//  1. Eine vorwurfsfreie, lösungsorientierte E-Mail-Vorlage zum Kopieren.
-//  2. Der Hinweis, dass die Einladung neutral über medipact läuft — keine
-//     unangenehme Konfrontation.
+//  1. Eine vorwurfsfreie Nachricht, aus festen Bausteinen zusammengeklickt
+//     (lib/einladungsvorlagen.ts, dieselbe Datei wie in kerno).
+//  2. Der Hinweis, dass die Einladung neutral über medipact laufen kann.
+// Alles bleibt im Browser: kein fetch, kein Storage, kein Tracking der Auswahl.
+// Den Satz aus eigenen Stichworten gibt es nur im angelegten Fall (kerno).
 // Die H2 ist bewusst als W-Frage formuliert (Featured-Snippet / KI-Antworten).
 
-const EMAIL_TEMPLATE = `Betreff: Vorschlag, unsere Situation gemeinsam zu klären
+const ARTEN: VorlagenArt[] = ["trennung", "nachbarschaft", "erbschaft", "geschaeft"];
 
-Hallo [Name],
+type Kanal = "mail" | "kurz";
 
-ich würde unsere offene Situation gern lösen – fair und ohne Streit. Ich bin auf medipact gestoßen, eine Online-Plattform, die beide Seiten strukturiert und neutral durch ein klärendes Gespräch führt. Das Ganze ist unverbindlich und vertraulich.
-
-Wärst du bereit, dir das gemeinsam mit mir anzusehen? Mir ist wichtig, dass wir beide gehört werden und am Ende eine Lösung finden, mit der wir beide gut leben können.
-
-Viele Grüße
-[Dein Name]`;
+function Auswahl<T extends string>({
+  titel,
+  optionen,
+  aktiv,
+  onWahl,
+}: {
+  titel: string;
+  optionen: { wert: T; label: string }[];
+  aktiv: T[];
+  onWahl: (wert: T) => void;
+}) {
+  return (
+    <fieldset>
+      <legend className="text-sm font-semibold text-neutral-900">{titel}</legend>
+      <div className="mt-2 flex flex-wrap gap-2">
+        {optionen.map(({ wert, label }) => (
+          <button
+            key={wert}
+            type="button"
+            aria-pressed={aktiv.includes(wert)}
+            onClick={() => onWahl(wert)}
+            className={`min-h-11 rounded-full border px-4 py-2 text-sm font-semibold transition ${
+              aktiv.includes(wert)
+                ? "border-accent-500 bg-accent-50 text-accent-800"
+                : "border-neutral-300 bg-white text-neutral-700 hover:border-accent-300"
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
 
 export function EinladungsAssistent() {
+  const [art, setArt] = useState<VorlagenArt>("trennung");
+  const [anrede, setAnrede] = useState<EmpfaengerAnrede>("du");
+  const [kanal, setKanal] = useState<Kanal>("mail");
+  const [themen, setThemen] = useState<string[]>([]);
   const [copied, setCopied] = useState(false);
+
+  const vorlage = EINLADUNGSVORLAGEN[art];
+  const absaetze = einladungsAbsaetze({
+    art,
+    anrede,
+    themen: vorlage.themen.filter((t) => themen.includes(t)),
+    ueber: "medipact",
+  });
+  const gruss = anrede === "du" ? "Hallo [Name]," : "Guten Tag [Name],";
+  const text =
+    kanal === "kurz"
+      ? `${gruss} ${absaetze.join(" ")} Mehr dazu: medipact.de/eingeladen`
+      : [
+          `Betreff: ${vorlage.ueberschrift}`,
+          gruss,
+          ...absaetze,
+          "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn wir beide freischalten. Mehr dazu: https://medipact.de/eingeladen",
+          `${anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen"}\n[Eigener Name]`,
+        ].join("\n\n");
+
+  function artWaehlen(neu: VorlagenArt) {
+    setArt(neu);
+    setThemen([]);
+    // Geschäftlich ist Sie üblich; änderbar bleibt es.
+    setAnrede(neu === "geschaeft" ? "sie" : "du");
+  }
 
   async function copy() {
     try {
-      await navigator.clipboard.writeText(EMAIL_TEMPLATE);
+      await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -53,7 +119,7 @@ export function EinladungsAssistent() {
           {/* E-Mail-Vorlage */}
           <div className="flex flex-col rounded-3xl border border-neutral-200 bg-white p-7">
             <div className="flex items-center justify-between gap-4">
-              <h3 className="text-lg font-bold text-neutral-900">Fertige Einladungs-Vorlage</h3>
+              <h3 className="text-lg font-bold text-neutral-900">Einladungs-Helfer</h3>
               <button
                 type="button"
                 onClick={copy}
@@ -63,10 +129,44 @@ export function EinladungsAssistent() {
               </button>
             </div>
             <p className="mt-2 text-sm text-neutral-500">
-              Ohne Vorwürfe, lösungsorientiert formuliert. Kopieren, Namen einsetzen, abschicken.
+              Auswählen, kopieren, Namen einsetzen, abschicken. Ihre Auswahl wird nicht gespeichert.
             </p>
+            <div className="mt-5 space-y-5">
+              <Auswahl
+                titel="Worum geht es?"
+                optionen={ARTEN.map((a) => ({ wert: a, label: EINLADUNGSVORLAGEN[a].label }))}
+                aktiv={[art]}
+                onWahl={artWaehlen}
+              />
+              <Auswahl
+                titel="Was möchten Sie besprechen? (optional)"
+                optionen={vorlage.themen.map((t) => ({ wert: t, label: t }))}
+                aktiv={themen}
+                onWahl={(t) => setThemen(themen.includes(t) ? themen.filter((x) => x !== t) : [...themen, t])}
+              />
+              <div className="flex flex-wrap gap-x-8 gap-y-5">
+                <Auswahl
+                  titel="Anrede"
+                  optionen={[
+                    { wert: "du", label: "Du" },
+                    { wert: "sie", label: "Sie" },
+                  ]}
+                  aktiv={[anrede]}
+                  onWahl={setAnrede}
+                />
+                <Auswahl
+                  titel="Versand per"
+                  optionen={[
+                    { wert: "mail", label: "E-Mail" },
+                    { wert: "kurz", label: "Kurznachricht" },
+                  ]}
+                  aktiv={[kanal]}
+                  onWahl={setKanal}
+                />
+              </div>
+            </div>
             <pre className="mt-4 flex-1 whitespace-pre-wrap rounded-2xl bg-neutral-50 p-5 font-sans text-sm leading-relaxed text-neutral-700">
-              {EMAIL_TEMPLATE}
+              {text}
             </pre>
           </div>
 
@@ -79,6 +179,10 @@ export function EinladungsAssistent() {
               Sie müssen das unangenehme Gespräch nicht selbst führen. Wenn Sie Ihren Fall
               angelegt haben, wird die andere Seite über medipact eingeladen – sachlich und
               neutral, nicht als Konfrontation, sondern als Angebot zur gemeinsamen Klärung.
+            </p>
+            <p className="mt-3 leading-7 text-neutral-600">
+              Den Einladungs-Helfer finden Sie auch dort. Im Fall können Sie sich zusätzlich aus
+              eigenen Stichworten einen passenden Satz vorschlagen lassen.
             </p>
             <ul className="mt-5 space-y-3 text-sm text-neutral-700">
               <li className="flex gap-3">

@@ -179,6 +179,13 @@ Startseite. Das Starterpaket steht dort nur als `StarterpaketTeaser`,
 ausführlich auf `/methode`. `/andere-seite-einladen` und `/eingeladen` müssen bei Kosten und
 Freiwilligkeit dasselbe sagen. Button-Texte im Ratgeber höchstens ~45 Zeichen.
 
+## Einladungs-Helfer (/andere-seite-einladen)
+
+`EinladungsAssistent.tsx` setzt die Nachricht aus festen Texten zusammen
+(`lib/einladungsvorlagen.ts`, dieselbe Datei liegt in mandexis: immer beide
+ändern). Hier ohne KI, ohne fetch, ohne Storage. Den einen KI-Satz aus
+Stichworten gibt es nur im Fall (kerno, `EinladungsHelfer.tsx`).
+
 ## Eignungscheck (/eignungscheck)
 
 Kostenloser Kurz-Check nach Glasl, Einstieg in den Paar-Check (kerno, Typ
