@@ -72,7 +72,14 @@
     "methodeEinladen": "Andere Seite einladen",
     "methodeEinladenDesc": "Vorlage und Tipps für den ersten Satz",
     "methodeWarum": "Warum Mediation",
-    "methodeWarumDesc": "Haltung, Hintergründe und Fakten"
+    "methodeWarumDesc": "Haltung, Hintergründe und Fakten",
+    "tools": "Tools",
+    "toolsGruppe": "Kostenlose Tools",
+    "kostenrechnerDesc": "Gericht und Mediation im Vergleich",
+    "toolsLogbuch": "Konflikt-Logbuch",
+    "toolsLogbuchDesc": "Vorfälle und Gespräche privat festhalten",
+    "toolsEignungscheck": "Eignungscheck",
+    "toolsEignungscheckDesc": "Passt Mediation zu Ihrem Konflikt?"
   },
   "footer": {
     "ctaEyebrow": "Sie entscheiden. Nicht das Gericht. Nicht die Eskalation.",

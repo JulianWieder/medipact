@@ -289,7 +289,38 @@ export default function Header() {
         { label: t("beispieleAlle"), href: "/cases" },
       ],
     },
-    { label: t("kostenrechner"), href: "/kostenrechner" },
+    {
+      // 30.12.2026: Das Logbuch stand nur in der Fussleiste von "Konflikte"
+      // (mobil gar nicht). Die kostenlosen Werkzeuge teilen sich jetzt den
+      // Platz, den vorher der Kostenrechner allein hatte.
+      label: t("tools"),
+      href: "/kostenrechner",
+      groups: [
+        {
+          title: t("toolsGruppe"),
+          items: [
+            {
+              label: t("kostenrechner"),
+              href: "/kostenrechner",
+              desc: t("kostenrechnerDesc"),
+              icon: "scale",
+            },
+            {
+              label: t("toolsLogbuch"),
+              href: "/konflikt-logbuch",
+              desc: t("toolsLogbuchDesc"),
+              icon: "notebook",
+            },
+            {
+              label: t("toolsEignungscheck"),
+              href: "/eignungscheck",
+              desc: t("toolsEignungscheckDesc"),
+              icon: "checkbox",
+            },
+          ],
+        },
+      ],
+    },
   ];
 
   return (

@@ -72,7 +72,14 @@
     "methodeEinladen": "Inviting the other side",
     "methodeEinladenDesc": "Template and tips for the first sentence (in German)",
     "methodeWarum": "Why mediation",
-    "methodeWarumDesc": "What we believe, background and facts"
+    "methodeWarumDesc": "What we believe, background and facts",
+    "tools": "Tools",
+    "toolsGruppe": "Free tools",
+    "kostenrechnerDesc": "Court and mediation compared (in German)",
+    "toolsLogbuch": "Conflict log",
+    "toolsLogbuchDesc": "Keep a private record of what happened (in German)",
+    "toolsEignungscheck": "Suitability check",
+    "toolsEignungscheckDesc": "Is mediation right for your conflict? (in German)"
   },
   "footer": {
     "ctaEyebrow": "You decide. Not the court. Not the escalation.",
