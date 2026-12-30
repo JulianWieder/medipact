@@ -76,7 +76,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Wenn Sie ein gemeinsames Gespräch wollen" },
     {
       type: "paragraph",
-      text: "Ist der erste Sturm vorbei, stellt sich die Frage, wie Sie die andere Seite überhaupt an einen Tisch bekommen. Mediatoren richten das erste Gespräch mit einer Seite genau darauf aus: nicht den Streit im Detail erzählen, sondern überlegen, wer die andere Seite am besten anspricht und wie. Manchmal sind Sie das selbst, mit einer kurzen Nachricht ohne Vorwürfe. Manchmal ist es eine dritte Person, der beide vertrauen – oder eine neutrale Einladung. Wie Sie den Vorschlag formulieren, steht im [Leitfaden zur Mediation](/ratgeber/mediation-als-konfliktloesung).",
+      text: "Ist der erste Sturm vorbei, stellt sich die Frage, wie Sie die andere Seite überhaupt an einen Tisch bekommen. Mediatoren richten das erste Gespräch mit einer Seite genau darauf aus: nicht den Streit im Detail erzählen, sondern überlegen, wer die andere Seite am besten anspricht und wie. Manchmal sind Sie das selbst, mit einer kurzen Nachricht ohne Vorwürfe. Manchmal ist es eine dritte Person, der beide vertrauen – oder eine neutrale Einladung. Wie Sie den Vorschlag formulieren, mit fertiger Nachricht zum Anpassen, steht unter [Die andere Seite zur Mediation einladen](/andere-seite-einladen).",
     },
     { type: "heading", text: "Wann Sie Hilfe von außen holen sollten" },
     {

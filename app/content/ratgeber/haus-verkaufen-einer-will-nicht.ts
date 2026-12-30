@@ -367,7 +367,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Der Ausweg vor der Versteigerung: Einigung mit Mediation" },
     {
       type: "paragraph",
-      text: "Wenn direkte Gespräche gescheitert sind und keiner die Versteigerung wirklich will, ist eine Mediation oft der letzte Weg, der beiden mehr lässt als das Gericht. Darin werden genau diese Fragen der Reihe nach geklärt: erst die Fakten, dann die Interessen hinter den Positionen, dann die Optionen. Das Ergebnis ist eine schriftliche Vereinbarung – etwa über Übernahme und Auszahlungsbetrag, über den Verkaufszeitpunkt oder über die Aufteilung der laufenden Kosten bis dahin. Geht es um Eigentum am Haus, muss die Übertragung anschließend notariell beurkundet werden; die Mediation liefert den Inhalt, der Notar die Form.",
+      text: "Wenn direkte Gespräche gescheitert sind und keiner die Versteigerung wirklich will, ist eine Mediation oft der letzte Weg, der beiden mehr lässt als das Gericht. Darin werden genau diese Fragen der Reihe nach geklärt: erst die Fakten, dann die Interessen hinter den Positionen, dann die Optionen. Das Ergebnis ist eine schriftliche Vereinbarung – etwa über Übernahme und Auszahlungsbetrag, über den Verkaufszeitpunkt oder über die Aufteilung der laufenden Kosten bis dahin. Geht es um Eigentum am Haus, muss die Übertragung anschließend notariell beurkundet werden; die Mediation liefert den Inhalt, der Notar die Form. Wie Sie den anderen Eigentümer dafür ansprechen, zeigt [Miteigentümer zur Mediation einladen](/andere-seite-einladen).",
     },
     {
       type: "paragraph",

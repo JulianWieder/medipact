@@ -110,7 +110,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Ein Gericht bietet dafür keinen Raum. In einem Mediationsverfahren ist dieser Raum ausdrücklich vorgesehen – und er ist der Grund, warum Erbfälle unter Geschwistern sich hier überdurchschnittlich oft lösen lassen, obwohl sie festgefahren wirken.",
+      text: "Ein Gericht bietet dafür keinen Raum. In einem Mediationsverfahren ist dieser Raum ausdrücklich vorgesehen – und er ist der Grund, warum Erbfälle unter Geschwistern sich hier überdurchschnittlich oft lösen lassen, obwohl sie festgefahren wirken. Wie Sie den Vorschlag machen, ohne neuen Streit auszulösen, steht unter [Geschwister zur Mediation einladen](/andere-seite-einladen).",
     },
     {
       type: "heading",

@@ -130,7 +130,7 @@ export const article: RatgeberArticle = {
       // (Bundesverband Mediation e.V. / BAFM). Sie kursiert vor allem über
       // Sekundärquellen. Im Zweifel den Satz streichen – die folgende
       // Begründung trägt den Abschnitt auch ohne Prozentangabe.
-      text: "Mediation hat einen Ruf, der nicht recht zu ihrem Preis passt: Erhebungen von Mediationsverbänden berichten für Familien- und Scheidungsmediation regelmäßig Einigungsquoten im Bereich von rund 80 Prozent. Das klingt hoch – hat aber nachvollziehbare Gründe und gilt unter einer klaren Bedingung: Beide Seiten müssen sich freiwillig darauf einlassen.",
+      text: "Mediation hat einen Ruf, der nicht recht zu ihrem Preis passt: Erhebungen von Mediationsverbänden berichten für Familien- und Scheidungsmediation regelmäßig Einigungsquoten im Bereich von rund 80 Prozent. Das klingt hoch – hat aber nachvollziehbare Gründe und gilt unter einer klaren Bedingung: Beide Seiten müssen sich freiwillig darauf einlassen. Zögert Ihr Partner oder Ihre Partnerin noch, lesen Sie, [wie Sie den Partner für eine Mediation gewinnen](/andere-seite-einladen).",
     },
     {
       type: "list",

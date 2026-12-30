@@ -175,7 +175,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Bei medipact kostet die Erbschaftsmediation pauschal 399 € für den gesamten Fall. Anders als bei anderen Konfliktarten zahlt nur die Partei, die den Fall anlegt – für die übrigen Erben entstehen keine Kosten. Das ist bewusst so gebaut: In Erbstreitigkeiten scheitert der erste Schritt oft daran, dass niemand ihn machen und dafür auch noch zahlen will.",
+      text: "Bei medipact kostet die Erbschaftsmediation pauschal 399 € für den gesamten Fall. Anders als bei anderen Konfliktarten zahlt nur die Partei, die den Fall anlegt – für die übrigen Erben entstehen keine Kosten. Das ist bewusst so gebaut: In Erbstreitigkeiten scheitert der erste Schritt oft daran, dass niemand ihn machen und dafür auch noch zahlen will. Für die erste Nachricht an die anderen Erben gibt es eine Vorlage: [Miterben zur Mediation einladen](/andere-seite-einladen).",
     },
     {
       type: "paragraph",
