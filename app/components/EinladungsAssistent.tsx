@@ -60,11 +60,43 @@ function Auswahl<T extends string>({
   );
 }
 
+function NamensFeld({
+  label,
+  wert,
+  onWert,
+  platzhalter,
+  autoComplete = "off",
+}: {
+  label: string;
+  wert: string;
+  onWert: (wert: string) => void;
+  platzhalter?: string;
+  autoComplete?: string;
+}) {
+  return (
+    <label className="block text-sm font-semibold text-neutral-900">
+      {label}
+      <input
+        type="text"
+        value={wert}
+        onChange={(e) => onWert(e.target.value)}
+        placeholder={platzhalter}
+        autoComplete={autoComplete}
+        maxLength={80}
+        className="mt-2 block min-h-11 w-full rounded-xl border border-neutral-300 bg-white px-4 py-2 text-base font-normal text-neutral-900 placeholder:text-neutral-400 focus:border-accent-500 focus:outline-none focus:ring-2 focus:ring-accent-200"
+      />
+    </label>
+  );
+}
+
 export function EinladungsAssistent() {
   const [art, setArt] = useState<VorlagenArt>("trennung");
   const [anrede, setAnrede] = useState<EmpfaengerAnrede>("du");
   const [kanal, setKanal] = useState<Kanal>("mail");
   const [themen, setThemen] = useState<string[]>([]);
+  const [vorname, setVorname] = useState("");
+  const [nachname, setNachname] = useState("");
+  const [empfaenger, setEmpfaenger] = useState("");
   const [copied, setCopied] = useState(false);
 
   const vorlage = EINLADUNGSVORLAGEN[art];
@@ -72,18 +104,21 @@ export function EinladungsAssistent() {
     art,
     anrede,
     themen: vorlage.themen.filter((t) => themen.includes(t)),
-    ueber: "medipact",
+    // In der Kurznachricht steht die Adresse schon am Ende.
+    ueber: kanal === "mail" ? "medipact (https://medipact.de)" : "medipact",
   });
-  const gruss = anrede === "du" ? "Hallo [Name]," : "Guten Tag [Name],";
+  const eigenerName = [vorname.trim(), nachname.trim()].filter(Boolean).join(" ");
+  const gruss = `${anrede === "du" ? "Hallo" : "Guten Tag"} ${empfaenger.trim() || "[Name]"},`;
+  const abschied = anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen";
   const text =
     kanal === "kurz"
-      ? `${gruss} ${absaetze.join(" ")} Mehr dazu: medipact.de/eingeladen`
+      ? `${gruss} ${absaetze.join(" ")} Mehr dazu: https://medipact.de/eingeladen\n\n${abschied}\n${eigenerName || "[Eigener Name]"}`
       : [
           `Betreff: ${vorlage.ueberschrift}`,
           gruss,
           ...absaetze,
           "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn wir beide freischalten. Mehr dazu: https://medipact.de/eingeladen",
-          `${anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen"}\n[Eigener Name]`,
+          `${abschied}\n${eigenerName || "[Eigener Name]"}`,
         ].join("\n\n");
 
   function artWaehlen(neu: VorlagenArt) {
@@ -129,7 +164,8 @@ export function EinladungsAssistent() {
               </button>
             </div>
             <p className="mt-2 text-sm text-neutral-500">
-              Auswählen, kopieren, Namen einsetzen, abschicken. Ihre Auswahl wird nicht gespeichert.
+              Auswählen, Namen eintragen, kopieren, abschicken. Ihre Angaben bleiben in Ihrem
+              Browser und werden nicht gespeichert.
             </p>
             <div className="mt-5 space-y-5">
               <Auswahl
@@ -164,8 +200,20 @@ export function EinladungsAssistent() {
                   onWahl={setKanal}
                 />
               </div>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <NamensFeld label="Ihr Vorname" wert={vorname} onWert={setVorname} autoComplete="given-name" />
+                <NamensFeld label="Ihr Nachname" wert={nachname} onWert={setNachname} autoComplete="family-name" />
+                <div className="sm:col-span-2">
+                  <NamensFeld
+                    label="Name der anderen Seite (optional)"
+                    wert={empfaenger}
+                    onWert={setEmpfaenger}
+                    platzhalter={anrede === "du" ? "z. B. Alex" : "z. B. Frau Muster"}
+                  />
+                </div>
+              </div>
             </div>
-            <pre className="mt-4 flex-1 whitespace-pre-wrap rounded-2xl bg-neutral-50 p-5 font-sans text-sm leading-relaxed text-neutral-700">
+            <pre className="mt-4 flex-1 whitespace-pre-wrap break-words rounded-2xl bg-neutral-50 p-5 font-sans text-sm leading-relaxed text-neutral-700">
               {text}
             </pre>
           </div>
