@@ -85,7 +85,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Für jemanden wie Karin heißt das konkret: Sie muss nicht die perfekte Rede am Küchentisch halten und nicht allein gegen 15 Jahre gemeinsame Geschichte anreden. Sie kann den Prozess beginnen - geschützt, strukturiert und begleitet. Und ihr Mann bekommt keinen Anwaltsbrief, der nach Krieg klingt, sondern eine Einladung, die Trennung gemeinsam und fair zu gestalten. Wie so eine Nachricht klingen kann, zeigt [Den Partner zur Mediation einladen](/andere-seite-einladen). Das ist der Unterschied zwischen einem Ende mit Schrecken und einem Übergang in zwei neue Leben.",
+      text: "Für jemanden wie Karin heißt das konkret: Sie muss nicht die perfekte Rede am Küchentisch halten und nicht allein gegen 15 Jahre gemeinsame Geschichte anreden. Sie kann den Prozess beginnen - geschützt, strukturiert und begleitet. Und ihr Mann bekommt keinen Anwaltsbrief, der nach Krieg klingt, sondern eine Einladung, die Trennung gemeinsam und fair zu gestalten. Das ist der Unterschied zwischen einem Ende mit Schrecken und einem Übergang in zwei neue Leben. Wie so eine Einladung klingen kann, zeigt [Den Partner zur Mediation einladen](/andere-seite-einladen).",
     },
     { type: "heading", text: "Ehrlichkeit zum Schluss: Was dieser Weg nicht ist" },
     {
