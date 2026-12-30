@@ -61,6 +61,8 @@ import { article as trennungsvereinbarung } from "./trennungsvereinbarung";
 import { article as werMussAusDerWohnung } from "./wer-muss-aus-der-wohnung";
 import { article as trennungsjahrNachweisen } from "./trennungsjahr-nachweisen";
 import { article as geschwisterStreitenUmsErbe } from "./geschwister-streiten-ums-erbe";
+// 30.12.2026 – Fallgeschichte + Weg hinaus (Keywordplan E3).
+import { article as erbengemeinschaftAufloesen } from "./erbengemeinschaft-aufloesen";
 import { article as heckeNachbarHoehe } from "./hecke-nachbar-hoehe";
 import { article as kaminNachbarRauch } from "./kamin-nachbar-rauch";
 
@@ -109,6 +111,7 @@ export const ratgeberArticles: RatgeberArticle[] = [
   ichWillMichTrennen,
   trennungVonEinemNarzissten,
   geschwisterStreitenUmsErbe,
+  erbengemeinschaftAufloesen,
   erbstreitLoesenOhneGericht,
   pflichtteilEinfordern,
   heckeNachbarHoehe,

@@ -104,6 +104,7 @@ export const erbschaftPageContent = {
     links: [
       { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
       { label: "Ratgeber: Geschwister streiten ums Erbe – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },
+      { label: "Ratgeber: Erbengemeinschaft auflösen, ohne die Familie zu verlieren", href: "/ratgeber/erbengemeinschaft-aufloesen" },
       { label: "Ratgeber: Erbengemeinschaft – Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
       { label: "Ratgeber: Pflichtteil per Mediation einfordern", href: "/ratgeber/pflichtteil-einfordern" },
       { label: "Ratgeber: Die 5 Phasen der Mediation", href: "/ratgeber/5-phasen-der-mediation" },

@@ -181,6 +181,7 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Erbstreit lösen ohne Gericht", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
+    { label: "Erbengemeinschaft auflösen, ohne die Familie zu verlieren", href: "/ratgeber/erbengemeinschaft-aufloesen" },
     { label: "Erbengemeinschaft: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
     { label: "Pflichtteil einfordern", href: "/ratgeber/pflichtteil-einfordern" },
     { label: "Erbschaft & Familie: Mediation im Überblick", href: "/konflikte/erbschaft" },

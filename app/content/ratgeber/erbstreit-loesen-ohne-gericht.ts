@@ -290,6 +290,7 @@ export const article: RatgeberArticle = {
   ],
   related: [
     { label: "Geschwister streiten ums Erbe – was tun?", href: "/ratgeber/geschwister-streiten-ums-erbe" },
+    { label: "Erbengemeinschaft auflösen, ohne die Familie zu verlieren", href: "/ratgeber/erbengemeinschaft-aufloesen" },
     { label: "Kostenrechner: Gericht oder Mediation?", href: "/kostenrechner" },
     { label: "Erbschaft & Familie: Mediation im Überblick", href: "/konflikte/erbschaft" },
     { label: "Pflichtteil: streiten oder verhandeln?", href: "/ratgeber/pflichtteil-einfordern" },
