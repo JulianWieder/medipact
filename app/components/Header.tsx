@@ -321,6 +321,12 @@ export default function Header() {
               desc: t("appsEignungscheckDesc"),
               icon: "checkbox",
             },
+            {
+              label: t("appsEinladung"),
+              href: "/andere-seite-einladen#gegenseite-einladen",
+              desc: t("appsEinladungDesc"),
+              icon: "mail",
+            },
           ],
         },
         {
