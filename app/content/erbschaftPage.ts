@@ -156,6 +156,7 @@ export const erbschaftPageContent = {
       question: "Wie läuft eine Mediation ab, wenn die Erben nicht mehr miteinander sprechen?",
       answer:
         "Genau dafür ist das Online-Verfahren gemacht. Jede Seite schildert ihre Sicht zunächst getrennt und schriftlich – niemand muss dem anderen gegenübersitzen, solange das nicht geht. Erst wenn die Positionen und die dahinterliegenden Interessen erfasst sind, wird zusammengeführt. Bei stark eskalierten Fällen bleibt das Verfahren als Shuttle-Mediation durchgehend getrennt.",
+      link: { label: "So laden Sie Ihre Miterben zur Mediation ein", href: "/andere-seite-einladen" },
     },
     {
       question: "Kann Mediation eine Erbengemeinschaft auflösen?",

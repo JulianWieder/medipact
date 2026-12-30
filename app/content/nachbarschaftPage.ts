@@ -166,6 +166,7 @@ export const nachbarschaftPageContent = {
       question: "Was, wenn mein Nachbar nicht mitmachen will?",
       answer:
         "Mediation ist freiwillig – ohne die Gegenseite geht es nicht. Erfahrungsgemäß hilft ein sachlicher, schriftlicher Vorschlag ohne Vorwürfe mehr als ein Gespräch über den Zaun: Er nimmt den Druck, sofort reagieren zu müssen. Lehnt der Nachbar ab, haben Sie den Einigungsversuch dokumentiert und können den formalen Weg gehen.",
+      link: { label: "Vorlage: Nachbarn zur Mediation einladen", href: "/andere-seite-einladen" },
     },
     {
       question: "Wie lange dauert eine Nachbarschaftsmediation?",

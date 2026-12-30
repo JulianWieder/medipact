@@ -2,6 +2,7 @@
 
 import { MobileCtaLeiste } from "@/app/components/ui/MobileCtaLeiste";
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
+import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { Button } from "@/app/components/ui/Button";
 import { Card } from "@/app/components/ui/Card";
 import { ReactNode } from "react";
@@ -27,19 +28,27 @@ type PageImage = {
   alt: string;
 };
 
+type TextLink = { label: string; href: string };
+
 type Feature = {
   title: string;
   text: string;
+  /** Optionaler Textlink direkt unter dem Absatz. */
+  link?: TextLink;
 };
 
 type Step = {
   title: string;
   text: string;
+  /** Optionaler Textlink direkt unter dem Absatz. */
+  link?: TextLink;
 };
 
 type Faq = {
   question: string;
   answer: string;
+  /** Optionaler Textlink direkt unter dem Absatz. */
+  link?: TextLink;
 };
 
 type DeepDive = {
@@ -378,6 +387,11 @@ export function MarketingPageTemplate({
                     <p className="mt-4 leading-7 text-neutral-700">
                       {feature.text}
                     </p>
+                    {feature.link && (
+                      <ArrowLink href={feature.link.href} className="mt-4">
+                        {feature.link.label}
+                      </ArrowLink>
+                    )}
                   </Card>
                 ))}
               </div>
@@ -469,6 +483,11 @@ export function MarketingPageTemplate({
                   <Card className="min-w-0 flex-1">
                     <h3 className="heading-3">{step.title}</h3>
                     <p className="mt-3 leading-7 text-neutral-700">{step.text}</p>
+                    {step.link && (
+                      <ArrowLink href={step.link.href} className="mt-3">
+                        {step.link.label}
+                      </ArrowLink>
+                    )}
                   </Card>
                 </li>
               ))}
@@ -618,6 +637,11 @@ export function MarketingPageTemplate({
                       <p className="mt-4 leading-7 text-neutral-700">
                         {faq.answer}
                       </p>
+                      {faq.link && (
+                        <ArrowLink href={faq.link.href} className="mt-4">
+                          {faq.link.label}
+                        </ArrowLink>
+                      )}
                     </Card>
                   ))}
                 </div>

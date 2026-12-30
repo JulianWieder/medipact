@@ -43,6 +43,7 @@ export const einigungOhneMediatorPageContent = {
     {
       title: "Die Gegenseite einladen",
       text: "Die Einladung wird sachlich formuliert, ohne Vorwürfe und ohne Druck. Das ist regelmäßig der Schritt, an dem Betroffene allein scheitern: Eine selbst geschriebene Nachricht eskaliert die Lage öfter, als sie sie öffnet.",
+      link: { label: "Die andere Seite einladen: Vorlage und Tipps", href: "/andere-seite-einladen" },
     },
     {
       title: "Themen sammeln und sortieren",

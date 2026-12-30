@@ -147,6 +147,7 @@ export const trennungPageContent = {
     {
       title: "Die andere Seite einladen",
       text: "Ihr Partner oder Ihre Partnerin bekommt eine Einladung und entscheidet selbst, ob er oder sie mitmacht. Mediation ist freiwillig – das Verfahren beginnt erst, wenn beide zugestimmt haben.",
+      link: { label: "So laden Sie Ihren Partner oder Ihre Partnerin ein", href: "/andere-seite-einladen" },
     },
     {
       title: "Getrennte Fallaufnahme",
