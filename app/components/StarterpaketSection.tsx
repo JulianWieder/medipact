@@ -6,10 +6,10 @@ import { STARTERPAKET_URL } from "@/lib/mediatorVermittlung";
 
 /**
  * Das digitale Starterpaket als eigener Weg neben dem Online-Verfahren
- * (Modell: lib/mediatorVermittlung.ts). Startseite und /preise.
+ * (Modell: lib/mediatorVermittlung.ts). Ausführlich auf /methode,
+ * `kompakt` auf /preise, `StarterpaketTeaser` auf der Startseite.
  *
- * Auf der Startseite seit 29.10.2026 direkt unter dem Hero: Das Paket ist
- * der Einstieg für alle, die erst verstehen wollen, wie Mediation arbeitet,
+ * Das Paket ist der Einstieg für alle, die erst verstehen wollen, wie Mediation arbeitet,
  * und mehrere Mediator:innen kennenlernen möchten. Die drei `zweck`-Karten
  * sagen genau das, bevor Phasen und Preis kommen – inklusive der Grenze:
  * Das Paket klärt, ob eine Lösung erreichbar ist, eine Einigung entsteht
@@ -17,7 +17,7 @@ import { STARTERPAKET_URL } from "@/lib/mediatorVermittlung";
  *
  * `kompakt` (seit 03.11.2026, /preise): nur Einleitung und Preiskarte, dazu
  * ein Link auf /methode#starterpaket. Zweck, Phasen und Gesprächsleitfaden
- * stehen ausführlich auf /methode und der Startseite.
+ * stehen ausführlich auf /methode.
  */
 export function StarterpaketSection({
   inhalt,
@@ -160,6 +160,56 @@ export function StarterpaketSection({
           </div>
 
           <Preiskarte inhalt={inhalt} />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/**
+ * Startseite (seit 30.12.2026): ein kurzer Block statt der ganzen Sektion.
+ * Phasen, Gesprächsleitfaden und Zahlungsdetails stehen auf /methode.
+ */
+export function StarterpaketTeaser({ inhalt }: { inhalt: StarterpaketInhalt }) {
+  return (
+    <section
+      id="starterpaket"
+      className="scroll-mt-20 border-y border-neutral-200 bg-neutral-50 py-12 sm:py-16"
+    >
+      <div className="mx-auto grid max-w-5xl gap-8 px-6 md:grid-cols-[1fr_auto] md:items-center md:gap-12 lg:px-8">
+        <div>
+          <h2 className="text-2xl font-black tracking-tight text-neutral-900 sm:text-3xl">
+            {inhalt.name}
+          </h2>
+          <p className="mt-3 text-base leading-7 text-neutral-700">
+            {inhalt.kurz}
+          </p>
+          <ul className="mt-5 space-y-2 text-sm leading-6 text-neutral-700">
+            {[...inhalt.zweck.map((z) => z.title), inhalt.fallanalyse.title].map(
+              (punkt) => (
+                <li key={punkt} className="flex gap-2">
+                  <span aria-hidden className="font-bold text-accent-600">✓</span>
+                  <span>{punkt}</span>
+                </li>
+              ),
+            )}
+          </ul>
+        </div>
+        <div className="md:w-64">
+          <div className="text-4xl font-black tracking-tight text-neutral-900">
+            {inhalt.preis}
+          </div>
+          <p className="mt-2 text-sm leading-6 text-neutral-600">
+            {inhalt.preisHinweis}
+          </p>
+          <Button href={STARTERPAKET_URL} className="mt-5 w-full">
+            {inhalt.cta}
+          </Button>
+          <div className="mt-4 text-center">
+            <ArrowLink href="/methode#starterpaket" className="text-sm">
+              {inhalt.ctaMehr}
+            </ArrowLink>
+          </div>
         </div>
       </div>
     </section>

@@ -84,8 +84,9 @@ export default async function AblaufPage({
             <ArrowLink href="/einigung" className="text-base">
               {t("processLinkEinigung")}
             </ArrowLink>
-            {/* Zweiter Weg: das Starterpaket (Sektion unter dem Hero). */}
-            <ArrowLink href={locale === routing.defaultLocale ? "/#starterpaket" : `/${locale}#starterpaket`} tone="muted" className="text-base">
+            {/* Zweiter Weg: das Starterpaket. Ausführlich auf /methode (nur
+                Deutsch), andere Sprachen zum Teaser der Startseite. */}
+            <ArrowLink href={locale === routing.defaultLocale ? "/methode#starterpaket" : `/${locale}#starterpaket`} tone="muted" className="text-base">
               {t("processLinkPersoenlich")}
             </ArrowLink>
           </div>

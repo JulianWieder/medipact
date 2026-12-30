@@ -23,6 +23,8 @@ export type StarterpaketInhalt = {
   title: string;
   titleHighlight: string;
   text: string;
+  /** Kurzfassung für den Teaser der Startseite. */
+  kurz: string;
   /** Wozu das Paket dient – drei Karten über den Phasen. */
   zweck: { title: string; text: string }[];
   phasen: { title: string; text: string }[];
@@ -38,6 +40,8 @@ export type StarterpaketInhalt = {
   fallanalyse: { title: string; text: string };
   danach: string;
   cta: string;
+  /** Link vom Teaser zur ausführlichen Fassung auf /methode. */
+  ctaMehr: string;
   ctaProfile: string;
 };
 
@@ -46,6 +50,7 @@ export const starterpaketInhaltDe: StarterpaketInhalt = {
   title: "Erst verstehen, wie Mediation arbeitet.",
   titleHighlight: "Dann die Mediatorin wählen, die zu Ihnen passt.",
   text: "Sie wissen noch nicht, welcher Weg zu Ihrem Konflikt passt – oder mit wem Sie ihn gehen wollen? Das Starterpaket ist genau dafür da: Sie erleben die ersten Schritte einer Mediation digital mit der anderen Seite und lernen danach mehrere Mediator:innen persönlich kennen, bevor Sie sich festlegen.",
+  kurz: `Sie gehen die ersten Schritte digital mit der anderen Seite und lernen danach bis zu ${KENNENLERN_ANZAHL} Mediator:innen kennen. Eine Einigung entsteht hier noch nicht, die erarbeiten Sie danach.`,
   zweck: [
     {
       title: "Die Methoden verstehen",
@@ -85,5 +90,6 @@ export const starterpaketInhaltDe: StarterpaketInhalt = {
   },
   danach: STARTPAKET_DANACH,
   cta: "Starterpaket buchen",
+  ctaMehr: "Wie das Starterpaket abläuft",
   ctaProfile: "Mediator:innen ansehen und vormerken",
 };

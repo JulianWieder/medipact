@@ -73,13 +73,17 @@
     "methodeEinladenDesc": "Template and tips for the first sentence (in German)",
     "methodeWarum": "Why mediation",
     "methodeWarumDesc": "What we believe, background and facts",
-    "tools": "Tools",
-    "toolsGruppe": "Free tools",
+    "apps": "Apps",
+    "appsGruppe": "Free",
     "kostenrechnerDesc": "Court and mediation compared (in German)",
-    "toolsLogbuch": "Conflict log",
-    "toolsLogbuchDesc": "Keep a private record of what happened (in German)",
-    "toolsEignungscheck": "Suitability check",
-    "toolsEignungscheckDesc": "Is mediation right for your conflict? (in German)"
+    "appsLogbuch": "Conflict log",
+    "appsLogbuchDesc": "Keep a private record of what happened (in German)",
+    "appsEignungscheck": "Suitability check",
+    "appsEignungscheckDesc": "Is mediation right for your conflict? (in German)",
+    "appsBezahltGruppe": "Paid",
+    "appsPaarcheck": "Couple check",
+    "appsPaarcheckDesc": "Suitability check for both sides, compared, €20 (in German)",
+    "appsStarterDesc": "Clarify issues, meet mediators, €189 per case (in German)"
   },
   "footer": {
     "ctaEyebrow": "You decide. Not the court. Not the escalation.",
@@ -235,7 +239,7 @@
         {
           "tag": "Business",
           "satz": "My co-founder blocks everything",
-          "title": "Resolve conflicts before they cost you business.",
+          "title": "Get back to making business decisions together.",
           "text": "Shareholder disputes, team conflicts, B2B – commercial mediation for companies.",
           "href": "/konflikte/odr",
           "anlass": "geschaeft",
@@ -648,6 +652,8 @@
         "text": "At the start, both sides answer the suitability check (based on Glasl) separately and then see the comparison. Plus a brief assessment of whether mediation is basically an option in your case – using the same framework as for every case. Both go to your mediator when you hand over."
       },
       "danach": "Afterwards you decide: continue via medipact, with sessions at the hourly rate shown in the profile split between you – or directly with your mediator, who bills you directly and receives only your results from us. Or you pause. Further costs only arise if you continue.",
+      "kurz": "You go through the first steps online with the other side, then meet up to 3 mediators in person or by video. No agreement is reached at this stage – you work that out afterwards.",
+      "ctaMehr": "How it works (in German)",
       "cta": "Book the starter package",
       "ctaProfile": "Browse and shortlist mediators"
     },
@@ -847,6 +853,7 @@
     "danger": {
       "title": "Your safety comes first",
       "text": "Where there are threats or fear, mediation is not the right path. These services in Germany help immediately and confidentially:",
+      "lawyer": "Once you are safe, a lawyer can advise you, for example on court protection orders. You can find law firms through mandexis, our sister service (in German).",
       "phones": {
         "110": {
           "label": "Police emergency",
@@ -854,7 +861,6 @@
         },
         "116016": {
           "label": "Violence against women helpline",
-      "lawyer": "Once you are safe, a lawyer can advise you, for example on court protection orders. You can find law firms through mandexis, our sister service (in German).",
           "text": "around the clock, free, anonymous"
         },
         "08001239900": {

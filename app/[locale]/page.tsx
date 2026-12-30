@@ -10,7 +10,7 @@ import QuickCheck from "@/app/components/QuickCheck";
 import { ThemenBuehne } from "@/app/components/ThemenBuehne";
 import { MehrErfahren } from "@/app/components/MehrErfahren";
 import OutcomeWand from "@/app/components/OutcomeWand";
-import { StarterpaketSection } from "@/app/components/StarterpaketSection";
+import { StarterpaketTeaser } from "@/app/components/StarterpaketSection";
 import { starterpaketInhaltDe, type StarterpaketInhalt } from "@/app/content/starterpaket";
 import { FootnoteList, FootnoteRef, type FootnoteItem } from "@/app/components/ui/Footnote";
 import type { Metadata } from "next";
@@ -341,12 +341,10 @@ export default async function MedipactLanding({
           </div>
         </section>
 
-        {/* Starterpaket direkt unter dem Hero (29.10.2026): der Einstieg für
-            alle, die erst verstehen wollen, wie Mediation arbeitet, und
-            mehrere Mediator:innen kennenlernen möchten, bevor sie sich
-            festlegen (lib/mediatorVermittlung.ts). Hero verlinkt hierher. */}
+        {/* Starterpaket nur als kurzer Teaser (30.12.2026), ausführlich auf
+            /methode#starterpaket. Hero verlinkt hierher. */}
         <div data-abschnitt="starterpaket">
-          <StarterpaketSection inhalt={starterpaket} />
+          <StarterpaketTeaser inhalt={starterpaket} />
         </div>
 
         {/* Einziger Check der Startseite (23.12.2026): der Schnell-Check zum

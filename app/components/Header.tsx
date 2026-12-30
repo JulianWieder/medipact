@@ -13,6 +13,8 @@ import {
   type NavPanelGroup,
   type NavPanelFooterLink,
 } from "@/app/components/layout/NavMegaPanel";
+import { PAARCHECK_PREIS, PAARCHECK_URL } from "@/app/content/eignungscheck";
+import { STARTPAKET_PREIS } from "@/lib/mediatorVermittlung";
 import logo from "@/fotos/medi logo.png";
 
 /**
@@ -291,13 +293,15 @@ export default function Header() {
     },
     {
       // 30.12.2026: Das Logbuch stand nur in der Fussleiste von "Konflikte"
-      // (mobil gar nicht). Die kostenlosen Werkzeuge teilen sich jetzt den
-      // Platz, den vorher der Kostenrechner allein hatte.
-      label: t("tools"),
+      // (mobil gar nicht). Links die kostenlosen Apps, rechts die
+      // kostenpflichtigen: Paar-Check direkt in kerno, Starterpaket erst zur
+      // Preiskarte mit Buchen-Button.
+      label: t("apps"),
       href: "/kostenrechner",
+      wide: true,
       groups: [
         {
-          title: t("toolsGruppe"),
+          title: t("appsGruppe"),
           items: [
             {
               label: t("kostenrechner"),
@@ -306,16 +310,33 @@ export default function Header() {
               icon: "scale",
             },
             {
-              label: t("toolsLogbuch"),
+              label: t("appsLogbuch"),
               href: "/konflikt-logbuch",
-              desc: t("toolsLogbuchDesc"),
+              desc: t("appsLogbuchDesc"),
               icon: "notebook",
             },
             {
-              label: t("toolsEignungscheck"),
+              label: t("appsEignungscheck"),
               href: "/eignungscheck",
-              desc: t("toolsEignungscheckDesc"),
+              desc: t("appsEignungscheckDesc"),
               icon: "checkbox",
+            },
+          ],
+        },
+        {
+          title: t("appsBezahltGruppe"),
+          items: [
+            {
+              label: t("appsPaarcheck"),
+              href: PAARCHECK_URL,
+              desc: t("appsPaarcheckDesc", { preis: PAARCHECK_PREIS }),
+              icon: "users",
+            },
+            {
+              label: t("methodeStarter"),
+              href: "/preise#starterpaket",
+              desc: t("appsStarterDesc", { preis: STARTPAKET_PREIS }),
+              icon: "clipboard",
             },
           ],
         },

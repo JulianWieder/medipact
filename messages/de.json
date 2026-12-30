@@ -73,13 +73,17 @@
     "methodeEinladenDesc": "Vorlage und Tipps für den ersten Satz",
     "methodeWarum": "Warum Mediation",
     "methodeWarumDesc": "Haltung, Hintergründe und Fakten",
-    "tools": "Tools",
-    "toolsGruppe": "Kostenlose Tools",
+    "apps": "Apps",
+    "appsGruppe": "Kostenlos",
     "kostenrechnerDesc": "Gericht und Mediation im Vergleich",
-    "toolsLogbuch": "Konflikt-Logbuch",
-    "toolsLogbuchDesc": "Vorfälle und Gespräche privat festhalten",
-    "toolsEignungscheck": "Eignungscheck",
-    "toolsEignungscheckDesc": "Passt Mediation zu Ihrem Konflikt?"
+    "appsLogbuch": "Konflikt-Logbuch",
+    "appsLogbuchDesc": "Vorfälle und Gespräche privat festhalten",
+    "appsEignungscheck": "Eignungscheck",
+    "appsEignungscheckDesc": "Passt Mediation zu Ihrem Konflikt?",
+    "appsBezahltGruppe": "Kostenpflichtig",
+    "appsPaarcheck": "Paar-Check",
+    "appsPaarcheckDesc": "Eignungscheck für beide Seiten mit Abgleich, {preis}",
+    "appsStarterDesc": "Themen klären, Mediator:innen kennenlernen, {preis} pro Fall"
   },
   "footer": {
     "ctaEyebrow": "Sie entscheiden. Nicht das Gericht. Nicht die Eskalation.",
@@ -235,7 +239,7 @@
         {
           "tag": "Wirtschaft",
           "satz": "Mein Mitgründer blockiert alles",
-          "title": "Konflikte lösen, bevor sie das Geschäft kosten.",
+          "title": "Im Unternehmen wieder gemeinsam entscheiden.",
           "text": "Gesellschafterstreit, Teamkonflikte, B2B – Wirtschaftsmediation für Unternehmen.",
           "href": "/konflikte/odr",
           "anlass": "geschaeft",
@@ -623,6 +627,7 @@
     "danger": {
       "title": "Zuerst geht es um Ihre Sicherheit",
       "text": "Bei Drohungen oder Angst ist Mediation nicht der richtige Weg. Diese Stellen helfen sofort und vertraulich:",
+      "lawyer": "Wenn Sie in Sicherheit sind, kann anwaltlicher Rat helfen, zum Beispiel zu Schutzanordnungen des Gerichts. Kanzleien finden Sie über mandexis, unser Schwesterangebot.",
       "phones": {
         "110": {
           "label": "Notruf",
@@ -630,7 +635,6 @@
         },
         "116016": {
           "label": "Hilfetelefon Gewalt gegen Frauen",
-      "lawyer": "Wenn Sie in Sicherheit sind, kann anwaltlicher Rat helfen, zum Beispiel zu Schutzanordnungen des Gerichts. Kanzleien finden Sie über mandexis, unser Schwesterangebot.",
           "text": "rund um die Uhr, kostenlos, anonym"
         },
         "08001239900": {

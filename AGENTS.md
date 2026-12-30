@@ -175,7 +175,8 @@ Seit 25.12.2026 führt die Startseite nur noch zum Handeln. Erklärendes steht
 auf `/ablauf` (en `/how-it-works`), `/warum-mediation` (en `/why-mediation`)
 und `/andere-seite-einladen` (nur Deutsch), alle auf `VertiefungTemplate`;
 `MehrErfahren` verlinkt dorthin. Neues Erklärstück: dorthin, nicht auf die
-Startseite. `/andere-seite-einladen` und `/eingeladen` müssen bei Kosten und
+Startseite. Das Starterpaket steht dort nur als `StarterpaketTeaser`,
+ausführlich auf `/methode`. `/andere-seite-einladen` und `/eingeladen` müssen bei Kosten und
 Freiwilligkeit dasselbe sagen. Button-Texte im Ratgeber höchstens ~45 Zeichen.
 
 ## Eignungscheck (/eignungscheck)
