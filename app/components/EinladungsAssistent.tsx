@@ -23,6 +23,9 @@ import Link from "next/link";
 
 const ARTEN: VorlagenArt[] = ["trennung", "nachbarschaft", "erbschaft", "geschaeft"];
 
+// Erster Eindruck für die andere Seite: die Methode, nicht /eingeladen.
+const INFO_URL = "https://medipact.de/methode";
+
 type Kanal = "mail" | "kurz";
 
 function Auswahl<T extends string>({
@@ -108,17 +111,21 @@ export function EinladungsAssistent() {
     ueber: kanal === "mail" ? "medipact (https://medipact.de)" : "medipact",
   });
   const eigenerName = [vorname.trim(), nachname.trim()].filter(Boolean).join(" ");
-  const gruss = `${anrede === "du" ? "Hallo" : "Guten Tag"} ${empfaenger.trim() || "[Name]"},`;
-  const abschied = anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen";
+  // Ohne Eingabe bleibt der Name weg: nie einen Platzhalter mitkopieren.
+  const gruss = `${[anrede === "du" ? "Hallo" : "Guten Tag", empfaenger.trim()].filter(Boolean).join(" ")},`;
+  const abschied = [anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen", eigenerName]
+    .filter(Boolean)
+    .join("\n");
   const text =
     kanal === "kurz"
-      ? `${gruss} ${absaetze.join(" ")} Mehr dazu: https://medipact.de/eingeladen\n\n${abschied}\n${eigenerName || "[Eigener Name]"}`
+      ? `${gruss} ${absaetze.join(" ")} So läuft es ab: ${INFO_URL}\n\n${abschied}`
       : [
           `Betreff: ${vorlage.ueberschrift}`,
           gruss,
           ...absaetze,
-          "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn wir beide freischalten. Mehr dazu: https://medipact.de/eingeladen",
-          `${abschied}\n${eigenerName || "[Eigener Name]"}`,
+          `So läuft eine Mediation dort ab: ${INFO_URL}`,
+          "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn wir beide freischalten.",
+          abschied,
         ].join("\n\n");
 
   function artWaehlen(neu: VorlagenArt) {
@@ -164,10 +171,22 @@ export function EinladungsAssistent() {
               </button>
             </div>
             <p className="mt-2 text-sm text-neutral-500">
-              Auswählen, Namen eintragen, kopieren, abschicken. Ihre Angaben bleiben in Ihrem
+              Namen eintragen, auswählen, kopieren, abschicken. Ihre Angaben bleiben in Ihrem
               Browser und werden nicht gespeichert.
             </p>
             <div className="mt-5 space-y-5">
+              <div className="grid gap-4 sm:grid-cols-2">
+                <div className="sm:col-span-2">
+                  <NamensFeld
+                    label="Wen laden Sie ein?"
+                    wert={empfaenger}
+                    onWert={setEmpfaenger}
+                    platzhalter={anrede === "du" ? "Name, z. B. Alex" : "Name, z. B. Frau Muster"}
+                  />
+                </div>
+                <NamensFeld label="Ihr Vorname" wert={vorname} onWert={setVorname} autoComplete="given-name" />
+                <NamensFeld label="Ihr Nachname" wert={nachname} onWert={setNachname} autoComplete="family-name" />
+              </div>
               <Auswahl
                 titel="Worum geht es?"
                 optionen={ARTEN.map((a) => ({ wert: a, label: EINLADUNGSVORLAGEN[a].label }))}
@@ -199,18 +218,6 @@ export function EinladungsAssistent() {
                   aktiv={[kanal]}
                   onWahl={setKanal}
                 />
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2">
-                <NamensFeld label="Ihr Vorname" wert={vorname} onWert={setVorname} autoComplete="given-name" />
-                <NamensFeld label="Ihr Nachname" wert={nachname} onWert={setNachname} autoComplete="family-name" />
-                <div className="sm:col-span-2">
-                  <NamensFeld
-                    label="Name der anderen Seite (optional)"
-                    wert={empfaenger}
-                    onWert={setEmpfaenger}
-                    platzhalter={anrede === "du" ? "z. B. Alex" : "z. B. Frau Muster"}
-                  />
-                </div>
               </div>
             </div>
             <pre className="mt-4 flex-1 whitespace-pre-wrap break-words rounded-2xl bg-neutral-50 p-5 font-sans text-sm leading-relaxed text-neutral-700">
