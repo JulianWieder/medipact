@@ -110,8 +110,8 @@ export const article: RatgeberArticle = {
         "Schreiben statt eskalieren: Ihr antwortet, wenn ihr ruhig seid - nicht um 23 Uhr im Affekt. Was ihr schreibt, könnt ihr überdenken, bevor es die andere Seite liest.",
         "Ein Verfahren, das den Ton entschärft: Eingaben werden strukturiert, Phasen zusammengefasst, Schärfe in Klarheit übersetzt. Ein erfahrener Mediator begleitet und behält die Balance im Blick.",
         "Ein neutraler erster Schritt: medipact lädt die andere Seite wertschätzend ein. Der Anfang ist ein Angebot, keine Kampfansage.",
-        "Struktur statt Chaos: Die fünf Phasen der Mediation führen euch von den Themen über die Interessen bis zur Lösung, Punkt für Punkt statt von Streit zu Streit.",
-        "Ein Ergebnis, das euch gehört: eine gemeinsam erarbeitete Abschlussvereinbarung zu Betreuung, Wohnung, Hausrat und Finanzen.",
+        "Struktur statt Chaos: Die [fünf Phasen der Mediation](/ratgeber/5-phasen-der-mediation) führen euch von den Themen über die Interessen bis zur Lösung, Punkt für Punkt statt von Streit zu Streit.",
+        "Ein Ergebnis, das euch gehört: eine gemeinsam erarbeitete [Abschlussvereinbarung zu Betreuung, Wohnung, Hausrat und Finanzen](/ratgeber/trennungsvereinbarung).",
         "Planbare Kosten: Ihr kennt den Preis, bevor ihr startet.",
       ],
     },
@@ -122,7 +122,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Die Scheidung selbst spricht in Deutschland das Familiengericht aus, und für den Scheidungsantrag besteht Anwaltszwang. Das nimmt euch keine Mediation ab. Der Unterschied ist trotzdem groß: Kommt ihr mit einer fertigen Vereinbarung ins Verfahren, wird aus der Kampfscheidung eine einvernehmliche Scheidung - in aller Regel schneller, günstiger und leiser. Einzelne Punkte, etwa zu Immobilien oder Versorgungsausgleich, gehören zusätzlich notariell oder gerichtlich abgesichert. Und wichtig: Bei Gewalt, Bedrohung oder einem starken Machtgefälle ist Mediation nicht der richtige Rahmen; dann braucht es zuerst Schutz und rechtlichen Beistand. Wie du dich gegen ein manipulatives Gegenüber behauptest, steht im Ratgeber [Trennung von einem Narzissten](/ratgeber/trennung-von-einem-narzissten). Dieser Artikel ersetzt keine Rechtsberatung.",
+      text: "Die Scheidung selbst spricht in Deutschland das Familiengericht aus, und für den Scheidungsantrag besteht Anwaltszwang. Das nimmt euch keine Mediation ab. Der Unterschied ist trotzdem groß: Kommt ihr mit einer fertigen Vereinbarung ins Verfahren, wird aus der Kampfscheidung eine einvernehmliche Scheidung - in aller Regel schneller, günstiger und leiser. Einzelne Punkte, etwa zu Immobilien oder [Versorgungsausgleich](/ratgeber/was-steht-mir-bei-der-scheidung-zu), gehören zusätzlich notariell oder gerichtlich abgesichert. Und wichtig: Bei Gewalt, Bedrohung oder einem starken Machtgefälle ist Mediation nicht der richtige Rahmen; dann braucht es zuerst Schutz und rechtlichen Beistand. Wie du dich gegen ein manipulatives Gegenüber behauptest, steht im Ratgeber [Trennung von einem Narzissten](/ratgeber/trennung-von-einem-narzissten). Dieser Artikel ersetzt keine Rechtsberatung.",
     },
     {
       type: "cta",

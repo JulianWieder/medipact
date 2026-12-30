@@ -50,7 +50,7 @@ export const article: RatgeberArticle = {
         "Sanierung und Instandhaltung: Ob, wann, wie teuer – und wer davon überhaupt profitiert.",
         "Kostenverteilung: Aufzug, Balkone, Tiefgarage, Heizung – der Schlüssel wirkt für einen Teil immer ungerecht.",
         "Bauliche Veränderungen: Wallbox, Balkonkraftwerk, Markise, Dachfenster, Barrierefreiheit.",
-        "Sondernutzung: Gartenanteile, Stellplätze, Kellerräume, Fahrradabstellplätze.",
+        "Sondernutzung: [Gartenanteile](/ratgeber/hecke-nachbar-hoehe), Stellplätze, Kellerräume, Fahrradabstellplätze.",
         "Nutzung und Hausordnung: Kurzzeitvermietung, Gewerbe in der Wohnung, Lärm, Tierhaltung.",
         "Verwaltung: Abrechnungen, Erreichbarkeit, Vergabe von Aufträgen, Vertrauensverlust.",
       ],
@@ -117,7 +117,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Mediation ersetzt keine Rechtsberatung. Ob ein Beschluss ordnungsgemäßer Verwaltung entspricht, welche Mehrheit erforderlich ist und welche Fristen laufen, ist eine juristische Frage – gerade bei Anfechtungen sind die Fristen kurz. Klären Sie das parallel anwaltlich.",
+      text: "Mediation ersetzt keine Rechtsberatung. Ob ein Beschluss ordnungsgemäßer Verwaltung entspricht, welche Mehrheit erforderlich ist und welche Fristen laufen, ist eine juristische Frage – gerade bei Anfechtungen sind die Fristen kurz. Klären Sie das parallel anwaltlich. Ob sich Ihr Konflikt für eine Mediation eignet, zeigt vorab der kostenlose [Eignungscheck](/eignungscheck).",
     },
     {
       type: "heading",

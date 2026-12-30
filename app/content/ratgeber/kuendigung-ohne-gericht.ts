@@ -30,7 +30,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Der klassische Weg: Kündigungsschutzklage – und ihr Preis" },
     {
       type: "paragraph",
-      text: "Der übliche Ablauf nach einer Kündigung ist ritualisiert: Klage beim Arbeitsgericht, Gütetermin, oft ein Vergleich mit Abfindung. Was dabei leicht übersehen wird: Ein Gerichtsverfahren zwingt beide Seiten in Rollen. Aus Kollegen werden Parteien, aus Meinungsverschiedenheiten werden Schriftsätze, aus einer vielleicht lösbaren Störung wird ein Rechtsstreit über Formalien. Monatelang bleibt alles in der Schwebe – emotional wie finanziell. Und selbst wer gewinnt, kehrt selten in ein intaktes Arbeitsverhältnis zurück.",
+      text: "Der übliche Ablauf nach einer Kündigung ist ritualisiert: Klage beim Arbeitsgericht, Gütetermin, oft ein Vergleich mit Abfindung. Was dabei leicht übersehen wird: Ein [Gerichtsverfahren](/ratgeber/gericht-oder-mediation) zwingt beide Seiten in Rollen. Aus Kollegen werden Parteien, aus Meinungsverschiedenheiten werden Schriftsätze, aus einer vielleicht lösbaren Störung wird ein Rechtsstreit über Formalien. Monatelang bleibt alles in der Schwebe – emotional wie finanziell. Und selbst wer gewinnt, kehrt selten in ein intaktes Arbeitsverhältnis zurück.",
     },
     {
       type: "paragraph",
@@ -60,13 +60,13 @@ export const article: RatgeberArticle = {
         "Fairness als Signal: Das verbleibende Team beurteilt das Unternehmen daran, wie Trennungen ablaufen – eine respektvolle Klärung zahlt direkt auf Vertrauen und Bindung ein.",
         "Kalkulierbarkeit: Eine Einigung in der Mediation schafft in Wochen Klarheit, wo ein Verfahren Monate offen bleiben kann.",
         "Gesichtswahrung: Beide Seiten können den Abschied so gestalten, dass niemand als Verlierer geht – wichtig für Referenzen, Netzwerke und künftige Begegnungen in der Branche.",
-        "Prävention: Wer Trennungskonflikte strukturiert klärt, erkennt Muster – und kann die Konflikte dahinter früher angehen, bevor die nächste Kündigung die einzige Option scheint.",
+        "Prävention: Wer Trennungskonflikte strukturiert klärt, [erkennt Muster](/ratgeber/schwelender-konflikt) – und kann die Konflikte dahinter früher angehen, bevor die nächste Kündigung die einzige Option scheint.",
       ],
     },
     { type: "heading", text: "Kündigungskonflikte online klären – Schritt für Schritt" },
     {
       type: "paragraph",
-      text: "Gerade nach einer Kündigung fällt es schwer, sich an einen Tisch zu setzen – zu frisch ist die Kränkung, zu groß das Machtgefälle im Raum. medipact führt beide Seiten schriftlich und in klaren Phasen durch die Klärung: erst die eigene Sicht sortieren, dann die Themen sammeln, dann Optionen entwickeln – jeder in seinem Tempo, begleitet von einem Mediator. Das schriftliche Format nimmt Tempo aus der Eskalation und gibt der Achterbahnfahrt etwas, das sie dringend braucht: Struktur.",
+      text: "Gerade nach einer Kündigung fällt es schwer, sich an einen Tisch zu setzen – zu frisch ist die Kränkung, zu groß das Machtgefälle im Raum. medipact führt beide Seiten schriftlich und in [klaren Phasen](/ratgeber/5-phasen-der-mediation) durch die Klärung: erst die eigene Sicht sortieren, dann die Themen sammeln, dann Optionen entwickeln – jeder in seinem Tempo, begleitet von einem Mediator. Das schriftliche Format nimmt Tempo aus der Eskalation und gibt der Achterbahnfahrt etwas, das sie dringend braucht: Struktur.",
     },
     {
       type: "cta",

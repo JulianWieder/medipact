@@ -23,6 +23,9 @@ export default function Page() {
       relatedCases={[
         { label: "Jens & Katarina", href: "/cases/internationale-trennung" },
         { label: "Maria & Thomas", href: "/scheidungsmediation" },
+        { label: "Ratgeber: Was steht mir bei der Scheidung zu?", href: "/ratgeber/was-steht-mir-bei-der-scheidung-zu" },
+        { label: "Ratgeber: Scheidungsfolgenvereinbarung", href: "/ratgeber/scheidungsfolgenvereinbarung" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=trennung" },
       ]}
       faq={[
         {

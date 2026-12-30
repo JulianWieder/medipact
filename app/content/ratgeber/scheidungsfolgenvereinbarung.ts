@@ -54,7 +54,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Die drei werden ständig verwechselt, obwohl der Unterschied nur im Zeitpunkt liegt. Inhaltlich überschneiden sie sich stark, und eine Trennungsvereinbarung kann ausdrücklich bestimmen, dass ihre Regelungen auch nach der Scheidung weitergelten sollen.",
+      text: "Die drei werden ständig verwechselt, obwohl der Unterschied nur im Zeitpunkt liegt. Inhaltlich überschneiden sie sich stark, und eine [Trennungsvereinbarung](/ratgeber/trennungsvereinbarung) kann ausdrücklich bestimmen, dass ihre Regelungen auch nach der Scheidung weitergelten sollen.",
     },
     {
       type: "table",
@@ -90,12 +90,12 @@ export const article: RatgeberArticle = {
     {
       type: "list",
       items: [
-        "Zugewinnausgleich: Wie wird der in der Ehe entstandene Vermögenszuwachs ausgeglichen – oder verzichten Sie wechselseitig darauf?",
+        "[Zugewinnausgleich](/ratgeber/was-steht-mir-bei-der-scheidung-zu): Wie wird der in der Ehe entstandene Vermögenszuwachs ausgeglichen – oder verzichten Sie wechselseitig darauf?",
         "Versorgungsausgleich: Werden die Rentenanwartschaften geteilt, ausgeschlossen oder abweichend geregelt?",
         "Nachehelicher Unterhalt: Wer zahlt wie viel, wie lange, und unter welchen Bedingungen ändert sich das?",
         "Kindesunterhalt: Höhe, Fälligkeit, Anpassung – meist entlang der Düsseldorfer Tabelle, aber mit klarer Regelung für Sonderbedarf.",
         "Immobilie, Hausrat und Schulden: Wer übernimmt was, wer wird aus welchem Darlehen entlassen, wie wird ein Erlös verteilt? Will einer verkaufen und der andere nicht: [Haus verkaufen, wenn einer nicht will](/ratgeber/haus-verkaufen-einer-will-nicht).",
-        "Sorge und Umgang: Wo leben die Kinder, wie ist der Umgang geregelt, wie werden Entscheidungen getroffen?",
+        "[Sorge und Umgang](/ratgeber/sorgerecht-und-umgangsrecht): Wo leben die Kinder, wie ist der Umgang geregelt, wie werden Entscheidungen getroffen?",
       ],
     },
     {

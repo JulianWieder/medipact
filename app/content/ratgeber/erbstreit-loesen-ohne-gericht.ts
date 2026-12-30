@@ -117,7 +117,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "In der Erbengemeinschaft gehört der Nachlass allen gemeinsam. Über die laufende Verwaltung – Reparaturen, Vermietung, Nebenkosten – entscheidet die Mehrheit nach Erbquoten; für die endgültige Aufteilung müssen dagegen alle zustimmen. Genau deshalb kann eine einzige Person die Auseinandersetzung blockieren. Was hinter einer solchen Blockade unter Geschwistern meist steckt, beschreibt [Geschwister streiten ums Erbe](/ratgeber/geschwister-streiten-ums-erbe); geht es um eine Immobilie, lesen Sie [Erbengemeinschaft: Haus verkaufen, wenn einer nicht will](/ratgeber/haus-verkaufen-einer-will-nicht).",
+      text: "In der [Erbengemeinschaft](/ratgeber/erbengemeinschaft-aufloesen) gehört der Nachlass allen gemeinsam. Über die laufende Verwaltung – Reparaturen, Vermietung, Nebenkosten – entscheidet die Mehrheit nach Erbquoten; für die endgültige Aufteilung müssen dagegen alle zustimmen. Genau deshalb kann eine einzige Person die Auseinandersetzung blockieren. Was hinter einer solchen Blockade unter Geschwistern meist steckt, beschreibt [Geschwister streiten ums Erbe](/ratgeber/geschwister-streiten-ums-erbe); geht es um eine Immobilie, lesen Sie [Erbengemeinschaft: Haus verkaufen, wenn einer nicht will](/ratgeber/haus-verkaufen-einer-will-nicht).",
     },
     {
       type: "paragraph",

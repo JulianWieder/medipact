@@ -189,6 +189,11 @@ export default function EingeladenPage() {
               Wie das Verfahren abläuft
             </ArrowLink>
           </p>
+          <p className="mt-3 text-center">
+            <ArrowLink href="/ratgeber/was-ist-mediation" className="text-base">
+              Was ist Mediation? Einfach erklärt
+            </ArrowLink>
+          </p>
         </div>
       </section>
 

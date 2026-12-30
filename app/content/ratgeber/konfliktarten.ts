@@ -47,7 +47,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "1. Sachkonflikt" },
     {
       type: "paragraph",
-      text: "Zwei Seiten bewerten dieselbe Sachlage unterschiedlich – oft, weil Informationen fehlen, unklar oder widersprüchlich sind. Beispiel: Uneinigkeit über den Wert einer Immobilie im Nachlass. Der Lösungsweg ist eine gemeinsame, neutrale Informationsbasis.",
+      text: "Zwei Seiten bewerten dieselbe Sachlage unterschiedlich – oft, weil Informationen fehlen, unklar oder widersprüchlich sind. Beispiel: Uneinigkeit über den [Wert einer Immobilie im Nachlass](/ratgeber/erbstreit-loesen-ohne-gericht). Der Lösungsweg ist eine gemeinsame, neutrale Informationsbasis.",
     },
     { type: "heading", text: "2. Interessenkonflikt" },
     {
@@ -57,7 +57,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "3. Beziehungskonflikt" },
     {
       type: "paragraph",
-      text: "Verletzungen, Misstrauen oder Kränkungen überlagern die Sachebene. Häufig bei Trennung, in Familien – und zwischen langjährigen Kollegen oder Gesellschaftern. Hier hilft strukturierte Kommunikation: Wahrnehmungen aussprechen und Vertrauen schrittweise aufbauen.",
+      text: "Verletzungen, Misstrauen oder Kränkungen überlagern die Sachebene. Häufig bei Trennung, in Familien – und zwischen langjährigen Kollegen oder [Gesellschaftern](/ratgeber/wirtschaftsmediation). Hier hilft strukturierte Kommunikation: Wahrnehmungen aussprechen und Vertrauen schrittweise aufbauen.",
     },
     { type: "heading", text: "4. Wertekonflikt" },
     {
@@ -86,7 +86,7 @@ export const article: RatgeberArticle = {
     {
       type: "list",
       items: [
-        "Heißer Konflikt: offen, laut, emotional. Beide Seiten wollen überzeugen, suchen die Auseinandersetzung und sind überzeugt, im Recht zu sein. Beispiel: Geschwister, die sich bei jedem Treffen über das Elternhaus anschreien.",
+        "Heißer Konflikt: offen, laut, emotional. Beide Seiten wollen überzeugen, suchen die Auseinandersetzung und sind überzeugt, im Recht zu sein. Beispiel: [Geschwister, die sich bei jedem Treffen](/ratgeber/geschwister-streiten-ums-erbe) über das Elternhaus anschreien.",
         "Kalter Konflikt: still, verhärtet, enttäuscht. Man meidet sich, kommuniziert nur noch schriftlich oder gar nicht, und die Abwertung läuft über Schweigen und Dienst nach Vorschrift. Beispiel: Kollegen, die seit Monaten nur noch per E-Mail miteinander verkehren.",
         "Schwelender Konflikt: noch nicht offen ausgebrochen, aber spürbar unter der Oberfläche – oft die Vorstufe eines heißen oder der Anfang eines kalten Konflikts.",
       ],
@@ -103,7 +103,7 @@ export const article: RatgeberArticle = {
     {
       type: "list",
       items: [
-        "Zielkonflikt: Die Beteiligten wollen Unterschiedliches erreichen (der eine will das Haus verkaufen, der andere behalten).",
+        "Zielkonflikt: Die Beteiligten wollen Unterschiedliches erreichen (der eine will [das Haus verkaufen, der andere behalten](/ratgeber/haus-verkaufen-einer-will-nicht)).",
         "Beurteilungskonflikt: Das Ziel ist gleich, aber man schätzt den Weg oder die Fakten unterschiedlich ein (beide wollen verkaufen, sind sich aber über den Wert uneinig).",
         "Verteilungskonflikt: Es geht darum, wer wie viel von etwas Knappem bekommt – Geld, Zeit, Raum, Anerkennung.",
         "Beziehungskonflikt: Die Störung liegt zwischen den Personen selbst – Kränkung, Misstrauen, fehlender Respekt.",

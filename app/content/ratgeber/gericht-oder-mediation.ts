@@ -142,7 +142,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Warum medipact?" },
     {
       type: "paragraph",
-      text: "medipact ist Online-Mediation als geführtes Verfahren. Du beschreibst deinen Konflikt, medipact lädt die andere Seite ein – neutral und wertschätzend, damit aus der Einladung kein neuer Streit wird. Danach führt dich die Plattform Schritt für Schritt durch die fünf Phasen der Mediation: vom Auftakt über die Themen und Interessen bis zur Vereinbarung, die am Ende beide Seiten tragen.",
+      text: "medipact ist Online-Mediation als geführtes Verfahren. Du beschreibst deinen Konflikt, medipact lädt die andere Seite ein – neutral und wertschätzend, damit aus der Einladung kein neuer Streit wird. Danach führt dich die Plattform Schritt für Schritt durch die [fünf Phasen der Mediation](/ratgeber/5-phasen-der-mediation): vom Auftakt über die Themen und Interessen bis zur Vereinbarung, die am Ende beide Seiten tragen.",
     },
     {
       type: "list",
@@ -150,8 +150,8 @@ export const article: RatgeberArticle = {
         "Der Mensch im Mittelpunkt: Ein erfahrener Mediator begleitet dein Verfahren; ein strukturierter, digitaler Prozess ordnet Eingaben, fasst Phasen zusammen und bereitet Optionen vor. Die Entscheidungen trefft ihr.",
         "Bewährte Methoden: medipact arbeitet mit anerkannten Mediationsansätzen wie dem Harvard-Konzept oder der Shuttle-Mediation – passend zum Konflikt, nicht nach Schema F.",
         "In deinem Tempo: Du antwortest, wann du klar denken kannst – abends, am Wochenende, nach dem ersten Ärger. Nicht dann, wenn ein Termin es diktiert.",
-        "Transparenter Preis: Du kennst die Kosten, bevor du startest. Keine offene Stundenuhr, kein Streitwert-Risiko.",
-        "Für die Konflikte, die wirklich wehtun: Trennung, Erbschaft, Nachbarschaft und geschäftliche Konflikte.",
+        "Transparenter [Preis](/ratgeber/mediation-kosten): Du kennst die Kosten, bevor du startest. Keine offene Stundenuhr, kein Streitwert-Risiko.",
+        "Für die Konflikte, die wirklich wehtun: [Trennung](/scheidungsmediation), [Erbschaft](/konflikte/erbschaft), [Nachbarschaft](/konflikte/nachbarschaft) und [geschäftliche Konflikte](/ratgeber/wirtschaftsmediation).",
         "Alles dokumentiert: Jeder Schritt ist festgehalten – bis zur Abschlussvereinbarung, die ihr gemeinsam formuliert.",
       ],
     },

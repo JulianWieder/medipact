@@ -245,6 +245,12 @@ Rechtsaussagen am Gesetzestext prüfen und in allen Artikeln gleich halten
 unbeantwortete Einladung nicht). `kurz` („Kurz gesagt“) fasst nur zusammen,
 was im Artikel steht: bei Änderungen mitpflegen. `updated` nur bei inhaltlicher Änderung.
 
+Werkzeuge ↔ Artikel: `app/content/werkzeugArtikel.ts` legt fest, welche Artikel
+unter Kostenrechner, Logbuch, Eignungscheck und `/andere-seite-einladen` stehen
+(`RatgeberLinks.tsx`). Neuer Artikel: dort eintragen, wo er passt. Umgekehrt
+zeigt das Artikel-Template die Werkzeuge selbst als Karten und lässt sie dafür
+unter „Weiterlesen“ weg; bei Machtgefälle/Angst ohne Einladungs-Helfer.
+
 ## Seitenaufrufe (eigenes Log, ohne Cookies)
 
 Neben GA4 (nur mit Einwilligung, `Analytics.tsx`) zählt die Website jeden

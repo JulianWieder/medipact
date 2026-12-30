@@ -7,6 +7,7 @@ import type { RatgeberArticle } from "@/app/content/ratgeberArtikel";
 import { EignungscheckTeaser } from "@/app/components/EignungscheckTeaser";
 import { abschnitte, buttonMitte, leseMinuten, type Abschnitt } from "@/app/content/ratgeber/lesehilfe";
 import { PAARCHECK_URL, paarcheckTeaserDe } from "@/app/content/eignungscheck";
+import { werkzeugeFuer } from "@/app/content/werkzeugArtikel";
 
 const BASE_URL = "https://medipact.de";
 
@@ -126,6 +127,10 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
   const idZuBlock = new Map(kapitel.map((k) => [k.index, k.id]));
   const mitte = buttonMitte(article);
   const zeigeInhalt = kapitel.length >= INHALT_AB;
+  // Die Werkzeuge haben unten eigene Karten, "Weiterlesen" zeigt den Rest.
+  const werkzeuge = werkzeugeFuer(article);
+  const werkzeugPfade = new Set(werkzeuge.map((w) => w.href.split(/[?#]/)[0]));
+  const weiterlesen = article.related.filter((r) => !werkzeugPfade.has(r.href.split(/[?#]/)[0]));
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -361,14 +366,14 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
         )}
 
         {/* Weiterlesen */}
-        {article.related.length > 0 && (
+        {weiterlesen.length > 0 && (
           <section className="section section-base border-t border-neutral-100">
             <div className="container max-w-3xl">
               <div className="mb-8 text-center">
                 <h2 className="heading-2">Weiterlesen</h2>
               </div>
               <div className="flex flex-wrap justify-center gap-4">
-                {article.related.map((item) => (
+                {weiterlesen.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
@@ -381,6 +386,26 @@ export function RatgeberArtikelTemplate({ article }: { article: RatgeberArticle 
             </div>
           </section>
         )}
+
+        {/* Kostenlose Werkzeuge (app/content/werkzeugArtikel.ts) */}
+        <section className="section section-muted border-t border-neutral-200">
+          <div className="container max-w-5xl">
+            <h2 className="heading-2 text-center">Kostenlose Werkzeuge für Ihren Konflikt</h2>
+            <ul className={`mt-10 grid gap-4 sm:grid-cols-2 ${werkzeuge.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
+              {werkzeuge.map((w) => (
+                <li key={w.href}>
+                  <Link
+                    href={w.href}
+                    className="block h-full rounded-2xl border border-neutral-200 bg-white p-6 transition hover:border-accent-300"
+                  >
+                    <span className="font-semibold text-accent-700">{w.titel} →</span>
+                    <span className="mt-2 block text-sm leading-6 text-neutral-600">{w.text}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
 
         {/* WORUM ES HIER GEHT + CTA
             Steht bewusst am Ende JEDES Ratgeber-Artikels und ist deshalb

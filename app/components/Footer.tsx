@@ -153,6 +153,11 @@ export default function Footer({
                 </FooterLink>
               </li>
               <li>
+                <FooterLink href="/ratgeber" className="transition hover:text-white">
+                  {t("productGuides")}
+                </FooterLink>
+              </li>
+              <li>
                 <FooterLink href="/kostenrechner" className="transition hover:text-white">
                   {t("productCalculator")}
                 </FooterLink>
@@ -160,6 +165,16 @@ export default function Footer({
               <li>
                 <FooterLink href="/konflikt-logbuch" className="transition hover:text-white">
                   {t("productLogbook")}
+                </FooterLink>
+              </li>
+              <li>
+                <FooterLink href="/eignungscheck" className="transition hover:text-white">
+                  {t("productCheck")}
+                </FooterLink>
+              </li>
+              <li>
+                <FooterLink href="/andere-seite-einladen" className="transition hover:text-white">
+                  {t("productInvite")}
                 </FooterLink>
               </li>
               <li>

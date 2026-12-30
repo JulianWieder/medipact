@@ -161,7 +161,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Erbengemeinschaft: Haus verkaufen, wenn einer nicht will" },
     {
       type: "paragraph",
-      text: "Erben mehrere Geschwister das Elternhaus, gehört es ihnen als Erbengemeinschaft gemeinsam – nicht jedem ein bestimmter Teil des Hauses, sondern allen zusammen das Ganze. Über die laufende Verwaltung (Reparaturen, Vermietung, Nebenkosten) entscheidet die Mehrheit nach Erbquoten. Für den Verkauf müssen dagegen alle zustimmen. Ein einzelner Erbe kann den Verkauf also blockieren, aber nicht verhindern, dass die Erbengemeinschaft irgendwann aufgelöst wird.",
+      text: "Erben mehrere Geschwister das Elternhaus, gehört es ihnen als [Erbengemeinschaft](/ratgeber/erbengemeinschaft-aufloesen) gemeinsam – nicht jedem ein bestimmter Teil des Hauses, sondern allen zusammen das Ganze. Über die laufende Verwaltung (Reparaturen, Vermietung, Nebenkosten) entscheidet die Mehrheit nach Erbquoten. Für den Verkauf müssen dagegen alle zustimmen. Ein einzelner Erbe kann den Verkauf also blockieren, aber nicht verhindern, dass die Erbengemeinschaft irgendwann aufgelöst wird.",
     },
     {
       type: "list",
@@ -203,7 +203,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Bis dahin gilt: Die Lasten des Hauses – Kredit, Grundsteuer, Versicherung, notwendige Reparaturen – tragen die Miteigentümer nach ihren Anteilen. Nutzt einer das Haus allein, kann der andere eine Neuregelung der Nutzung verlangen, die oft auf eine Nutzungsentschädigung hinausläuft. Beides sollte man ab dem ersten Streit dokumentieren; es fließt später in jede Auszahlung ein.",
+      text: "Bis dahin gilt: Die Lasten des Hauses – Kredit, Grundsteuer, Versicherung, notwendige Reparaturen – tragen die Miteigentümer nach ihren Anteilen. Nutzt einer das Haus allein, kann der andere eine Neuregelung der Nutzung verlangen, die oft auf eine Nutzungsentschädigung hinausläuft. Beides sollte man ab dem ersten Streit [dokumentieren](/ratgeber/konflikt-dokumentieren); es fließt später in jede Auszahlung ein.",
     },
     {
       type: "paragraph",

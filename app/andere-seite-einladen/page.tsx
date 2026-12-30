@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { EinladungsAssistent } from "@/app/components/EinladungsAssistent";
 import { SatzTausch } from "@/app/components/ui/InhaltsBilder";
 import { JsonLd } from "@/app/components/JsonLd";
+import { RatgeberLinks } from "@/app/components/RatgeberLinks";
+import { einladungArtikel } from "@/app/content/werkzeugArtikel";
 import { VertiefungTemplate } from "@/app/components/templates/VertiefungTemplate";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { hilfetelefone } from "@/app/content/eignungscheck";
@@ -182,6 +184,8 @@ export default function AndereSeiteEinladenPage() {
             </aside>
           </div>
         </section>
+
+        <RatgeberLinks gruppen={einladungArtikel} />
       </VertiefungTemplate>
     </>
   );

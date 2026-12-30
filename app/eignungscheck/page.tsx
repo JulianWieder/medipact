@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/app/components/JsonLd";
+import { RatgeberLinks } from "@/app/components/RatgeberLinks";
+import { eignungscheckArtikel } from "@/app/content/werkzeugArtikel";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
 import { pageMetadata } from "@/lib/seo";
 import { EignungsCheck } from "./EignungsCheck";
@@ -165,9 +167,12 @@ export default function EignungscheckPage() {
             </div>
           </div>
 
-          <div className="mt-10">
+          <div className="mt-10 flex flex-col items-start gap-x-8 gap-y-3 sm:flex-row sm:flex-wrap">
             <ArrowLink href="/ratgeber/konfliktarten">
               Konfliktarten und Eskalationsstufen im Ratgeber
+            </ArrowLink>
+            <ArrowLink href="/andere-seite-einladen">
+              Die andere Seite zur Mediation einladen
             </ArrowLink>
           </div>
         </div>
@@ -221,8 +226,10 @@ export default function EignungscheckPage() {
         </div>
       </section>
 
+      <RatgeberLinks gruppen={eignungscheckArtikel} />
+
       {/* FAQ */}
-      <section id="faq" className="section section-base">
+      <section id="faq" className="section section-muted border-t border-neutral-200">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="mb-12 text-center">
             <div className="eyebrow mb-4 justify-center">FAQ</div>

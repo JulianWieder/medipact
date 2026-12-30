@@ -22,6 +22,9 @@ export default function Page() {
       ]}
       relatedCases={[
         { label: "Nächtlicher Lärm", href: "/konflikte/nachbarschaft" },
+        { label: "Ratgeber: Wie hoch darf die Hecke sein?", href: "/ratgeber/hecke-nachbar-hoehe" },
+        { label: "Ratgeber: Streit um Kaminrauch", href: "/ratgeber/kamin-nachbar-rauch" },
+        { label: "Konflikt-Logbuch (kostenlos)", href: "/konflikt-logbuch" },
       ]}
       faq={[
         {

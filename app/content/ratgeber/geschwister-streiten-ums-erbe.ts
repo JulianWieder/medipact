@@ -64,7 +64,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Das ist der Grund, warum ein einzelner Blockierer eine ganze Familie über Jahre lahmlegen kann. Und es ist der Grund, warum sich der Konflikt nicht aussitzen lässt: Die Gemeinschaft löst sich nicht von selbst auf. Sie besteht weiter, bis jemand sie beendet – im Zweifel über ein Gericht.",
+      text: "Das ist der Grund, warum ein einzelner Blockierer eine ganze Familie über Jahre lahmlegen kann. Und es ist der Grund, warum sich der Konflikt nicht aussitzen lässt: Die Gemeinschaft löst sich nicht von selbst auf. Sie besteht weiter, [bis jemand sie beendet](/ratgeber/erbengemeinschaft-aufloesen) – im Zweifel über ein Gericht.",
     },
     {
       type: "heading",

@@ -170,7 +170,7 @@ export const article: RatgeberArticle = {
     // Verweis macht die Zuständigkeit für Leser und Crawler eindeutig.
     {
       type: "callout",
-      text: "Sie stehen vor einer Trennung oder Scheidung? Dort gelten eigene Preismodelle und ein anderer Vergleichsmaßstab (Anwalt statt Gericht). Die Details stehen im Ratgeber „Scheidung mit Mediator: Was kostet das?“ – dieser Artikel bleibt beim allgemeinen Überblick.",
+      text: "Sie stehen vor einer Trennung oder Scheidung? Dort gelten eigene Preismodelle und ein anderer Vergleichsmaßstab (Anwalt statt Gericht). Die Details stehen im Ratgeber „[Scheidung mit Mediator: Was kostet das?](/ratgeber/scheidung-mediator-kosten)“ – dieser Artikel bleibt beim allgemeinen Überblick.",
     },
     {
       type: "cta",
@@ -196,7 +196,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Mediationskosten im Vergleich: Gericht, klassische Mediation oder medipact" },
     {
       type: "paragraph",
-      text: "Am teuersten ist fast immer der Weg vor Gericht. Gerichts- und Anwaltskosten richten sich nach dem Streitwert und summieren sich schnell auf mehrere Tausend Euro – bei hohen Streitwerten deutlich mehr. Dazu kommen eine Verfahrensdauer, die sich über Jahre ziehen kann, und ein öffentliches Verfahren, das die Beziehung der Beteiligten oft endgültig zerrüttet. Gerade bei Familien, Nachbarn oder Geschäftspartnern, die sich weiter begegnen, wiegt das schwer.",
+      text: "Am teuersten ist fast immer der [Weg vor Gericht](/ratgeber/gericht-oder-mediation). Gerichts- und Anwaltskosten richten sich nach dem Streitwert und summieren sich schnell auf mehrere Tausend Euro – bei hohen Streitwerten deutlich mehr. Dazu kommen eine Verfahrensdauer, die sich über Jahre ziehen kann, und ein öffentliches Verfahren, das die Beziehung der Beteiligten oft endgültig zerrüttet. Gerade bei Familien, Nachbarn oder Geschäftspartnern, die sich weiter begegnen, wiegt das schwer.",
     },
     {
       type: "paragraph",

@@ -72,7 +72,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Wenn Sie ausziehen, aber die Wohnung nicht aufgeben wollen, erklären Sie Ihre Rückkehrabsicht schriftlich und nachweisbar gegenüber Ihrem Ehepartner – am besten innerhalb weniger Wochen. Ein Auszug „auf Zeit“, den niemand dokumentiert hat, wird später zu einem endgültigen.",
+      text: "Wenn Sie ausziehen, aber die Wohnung nicht aufgeben wollen, erklären Sie Ihre Rückkehrabsicht schriftlich und nachweisbar gegenüber Ihrem Ehepartner – am besten innerhalb weniger Wochen. Ein Auszug „auf Zeit“, den niemand dokumentiert hat, wird später zu einem endgültigen. Wie Sie Absprachen schriftlich regeln, steht unter [Trennungsvereinbarung](/ratgeber/trennungsvereinbarung).",
     },
     {
       type: "paragraph",
@@ -105,7 +105,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Wer das tut, sollte den Beginn der Trennung festhalten – etwa in einer kurzen gemeinsamen schriftlichen Erklärung. Er ist der Startpunkt für das Trennungsjahr und damit für den gesamten weiteren Zeitplan.",
+      text: "Wer das tut, sollte den Beginn der Trennung festhalten – etwa in einer kurzen gemeinsamen schriftlichen Erklärung. Er ist der Startpunkt für das [Trennungsjahr](/ratgeber/trennungsjahr-nachweisen) und damit für den gesamten weiteren Zeitplan.",
     },
     {
       type: "heading",

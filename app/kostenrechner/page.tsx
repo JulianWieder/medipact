@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { JsonLd } from "@/app/components/JsonLd";
+import { RatgeberLinks } from "@/app/components/RatgeberLinks";
+import { kostenrechnerArtikel } from "@/app/content/werkzeugArtikel";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
 import { KOSTENRECHT_STAND } from "@/lib/kostenrecht";
@@ -406,41 +407,11 @@ export default async function Kostenrechner({
               ))}
             </dl>
 
-            <h2 className="mt-12 font-display text-2xl font-medium text-neutral-900">
-              Weiterlesen
-            </h2>
-            <ul className="mt-4 space-y-2 text-accent-700">
-              <li>
-                <Link href="/ratgeber/gericht-oder-mediation" className="underline">
-                  Gericht oder Mediation — was passt zu Ihrem Fall?
-                </Link>
-              </li>
-              <li>
-                <Link href="/ratgeber/mediation-kosten" className="underline">
-                  Was kostet eine Mediation?
-                </Link>
-              </li>
-              <li>
-                <Link href="/ratgeber/scheidung-mediator-kosten" className="underline">
-                  Scheidung mit Mediator: Kosten im Detail
-                </Link>
-              </li>
-              <li>
-                <Link href="/ratgeber/scheidungsfolgenvereinbarung" className="underline">
-                  Scheidungsfolgenvereinbarung: Inhalt und Kosten
-                </Link>
-              </li>
-              <li>
-                <Link href="/scheidungsmediation" className="underline">
-                  Scheidung ohne Anwalt: was das wirklich spart
-                </Link>
-              </li>
-              <li>
-                <Link href="/preise" className="underline">
-                  Preise bei medipact
-                </Link>
-              </li>
-            </ul>
+            <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+              <ArrowLink href="/preise">Preise bei medipact</ArrowLink>
+              <ArrowLink href="/scheidungsmediation">Scheidungsmediation: Ablauf und Kosten</ArrowLink>
+              <ArrowLink href="/eignungscheck">Passt Mediation zu Ihrem Konflikt?</ArrowLink>
+            </div>
 
             <p className="mt-10 text-xs leading-6 text-neutral-500">
               Rechtsgrundlagen: Anlage 2 und § 34 Gerichtskostengesetz, §§ 28,
@@ -456,6 +427,8 @@ export default async function Kostenrechner({
             </p>
           </div>
         </section>
+
+        <RatgeberLinks gruppen={kostenrechnerArtikel} className="section-muted border-y border-neutral-200" />
 
         <KostenrechnerEinbetten />
       </main>

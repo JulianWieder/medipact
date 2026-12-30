@@ -37,9 +37,9 @@ export const article: RatgeberArticle = {
         "Gesellschafterstreit: unterschiedliche Vorstellungen über Strategie, Gewinnverwendung oder Rollen in der Geschäftsführung.",
         "B2B-Streitigkeiten: Streit mit Kunden oder Lieferanten über Leistungen, Qualität, Termine oder Zahlungen – etwa wenn ein [Auftrag schiefgelaufen](/ratgeber/auftrag-schiefgelaufen-anzahlung) und die Anzahlung ausgegeben ist.",
         "Projektkonflikte: Ein Projekt läuft aus dem Ruder, und beide Seiten geben einander die Schuld an Verzug und Mehrkosten.",
-        "Nachfolge und Übergabe: Konflikte bei der Unternehmensnachfolge, gerade in Familienunternehmen.",
+        "Nachfolge und Übergabe: Konflikte bei der [Unternehmensnachfolge](/cases/unternehmen-geerbt), gerade in Familienunternehmen.",
         "Vertragsverhandlungen: festgefahrene Verhandlungen, die neu strukturiert werden müssen.",
-        "Konflikte im Team: Spannungen zwischen Mitarbeitenden oder zwischen Führungskraft und Team – dazu gibt es einen eigenen Ratgeber zur Mediation im Unternehmen.",
+        "Konflikte im Team: [Spannungen zwischen Mitarbeitenden](/konflikte/arbeitsplatz) oder zwischen Führungskraft und Team – dazu gibt es einen eigenen Ratgeber zur Mediation im Unternehmen.",
       ],
     },
     { type: "heading", text: "Warum Geschäftskonflikte selten nur geschäftlich sind" },
@@ -58,7 +58,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Warum Mediation statt Gericht?" },
     {
       type: "paragraph",
-      text: "Ein Gerichtsverfahren zwischen Geschäftspartnern hat fast immer einen hohen Preis, der über die reinen Verfahrenskosten hinausgeht: Es dauert oft Jahre, bindet Führungszeit, ist öffentlich – und am Ende ist die Geschäftsbeziehung in der Regel zerstört. Für laufende Verträge, gemeinsame Gesellschaften oder wichtige Lieferbeziehungen ist das oft der teuerste Ausgang.",
+      text: "Ein [Gerichtsverfahren](/ratgeber/gericht-oder-mediation) zwischen Geschäftspartnern hat fast immer einen hohen Preis, der über die reinen Verfahrenskosten hinausgeht: Es dauert oft Jahre, bindet Führungszeit, ist öffentlich – und am Ende ist die Geschäftsbeziehung in der Regel zerstört. Für laufende Verträge, gemeinsame Gesellschaften oder wichtige Lieferbeziehungen ist das oft der teuerste Ausgang.",
     },
     {
       type: "list",

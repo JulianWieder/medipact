@@ -48,7 +48,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Warum das Aussprechen so schwer ist" },
     {
       type: "paragraph",
-      text: "Allein der Gedanke, den Satz laut zu sagen - „Ich will mich trennen“ - fühlt sich für viele an, als würde sich die Kehle zuschnüren. Als würde man mit einem einzigen Satz alles zerstören: die Familie, das gemeinsame Haus, das Bild, das andere von einem haben. Dazu kommt die Sorge um die Kinder, die finanzielle Unsicherheit und die Frage, wie der Partner oder die Partnerin reagieren wird - mit Wut? Mit Zusammenbruch? Mit Krieg?",
+      text: "Allein der Gedanke, den Satz laut zu sagen - „Ich will mich trennen“ - fühlt sich für viele an, als würde sich die Kehle zuschnüren. Als würde man mit einem einzigen Satz alles zerstören: die Familie, das [gemeinsame Haus](/ratgeber/haus-verkaufen-einer-will-nicht), das Bild, das andere von einem haben. Dazu kommt die Sorge um die Kinder, die finanzielle Unsicherheit und die Frage, wie der Partner oder die Partnerin reagieren wird - mit Wut? Mit Zusammenbruch? Mit Krieg?",
     },
     {
       type: "paragraph",
@@ -78,7 +78,7 @@ export const article: RatgeberArticle = {
         "Du musst den ersten Schritt nicht allein gehen: medipact lädt deinen Partner oder deine Partnerin neutral und wertschätzend zur Mediation ein. Aus dem gefürchteten Paukenschlag wird ein Angebot, die Dinge fair und gemeinsam zu regeln.",
         "Schreiben statt konfrontieren: Ihr müsst euch nicht sofort gegenübersitzen. Ihr arbeitet online, jeder von seinem Ort aus, jeder in seinem Tempo - gerade am Anfang, wenn die Emotionen am größten sind, entschärft das enorm.",
         "Worte finden, wenn dir die Worte fehlen: Ein strukturierter Prozess hilft, Gedanken zu ordnen und Verletzung in Klarheit zu übersetzen - aus Vorwürfen und Schuldgefühlen werden benennbare Themen und Bedürfnisse. Ein erfahrener Mediator begleitet das Verfahren und achtet darauf, dass beide gehört werden.",
-        "Struktur gegen die Überforderung: Kinder, Wohnung, Finanzen, Hausrat - die fünf Phasen der Mediation führen euch Punkt für Punkt durch alles, was geregelt werden muss. Du musst nicht alles auf einmal lösen.",
+        "Struktur gegen die Überforderung: Kinder, [Wohnung](/ratgeber/wer-muss-aus-der-wohnung), Finanzen, Hausrat - die [fünf Phasen der Mediation](/ratgeber/5-phasen-der-mediation) führen euch Punkt für Punkt durch alles, was geregelt werden muss. Du musst nicht alles auf einmal lösen.",
         "Ein Ergebnis, hinter dem beide stehen: Am Ende steht eine gemeinsam erarbeitete Abschlussvereinbarung statt eines Urteils - eine Lösung, die beide unterschreiben, weil sie für beide funktioniert.",
         "Planbare Kosten: Du kennst den Preis, bevor du startest. Keine Kostenspirale, die zur zusätzlichen Angst wird.",
       ],

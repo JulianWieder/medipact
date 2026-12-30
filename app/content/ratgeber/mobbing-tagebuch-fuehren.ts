@@ -31,7 +31,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Das gilt nicht erst vor Gericht. Auch Betriebsrat, Personalabteilung, Beschwerdestelle oder Ihre Ärztin können nur mit dem arbeiten, was Sie konkret schildern. „Die mobben mich seit Monaten“ ist schwer greifbar. „Am 12. März hat mich mein Teamleiter vor sechs Kollegen als unfähig bezeichnet – zum dritten Mal in vier Wochen“ ist es nicht.",
+      text: "Das gilt nicht erst [vor Gericht](/ratgeber/gericht-oder-mediation). Auch Betriebsrat, Personalabteilung, Beschwerdestelle oder Ihre Ärztin können nur mit dem arbeiten, was Sie konkret schildern. „Die mobben mich seit Monaten“ ist schwer greifbar. „Am 12. März hat mich mein Teamleiter vor sechs Kollegen als unfähig bezeichnet – zum dritten Mal in vier Wochen“ ist es nicht.",
     },
     {
       // 19.12.2026: Logbuch-Verweis auch oben, nicht erst am Ende (Logbuch-
@@ -106,7 +106,7 @@ export const article: RatgeberArticle = {
         "Die Beschwerde: Beschäftigte können sich bei der zuständigen Stelle im Betrieb beschweren, wenn sie sich benachteiligt oder ungerecht behandelt fühlen (§ 84 BetrVG). Geht es um Benachteiligung etwa wegen Geschlecht, ethnischer Herkunft oder Alter, gibt es zusätzlich die Beschwerdestelle nach dem AGG. Ein Betriebsrat kann Sie dabei unterstützen.",
         "Ärztliche und psychologische Hilfe: Ihr Tagebuch hilft auch Ihrer Ärztin oder Ihrem Therapeuten, die Belastung einzuordnen.",
         "Anwaltliche Beratung, wenn Sie über Ansprüche oder eine Trennung vom Arbeitgeber nachdenken. Achten Sie auf Ausschlussfristen in Arbeits- und Tarifverträgen – Ansprüche können schon nach wenigen Monaten verfallen. Steht eine Kündigung im Raum, lesen Sie [Kündigung ohne Gericht klären](/ratgeber/kuendigung-ohne-gericht).",
-        "Eine Mediation, wenn beide Seiten weiter zusammenarbeiten wollen und kein starkes Machtgefälle besteht.",
+        "Eine [Mediation](/ratgeber/was-ist-mediation), wenn beide Seiten weiter zusammenarbeiten wollen und kein starkes Machtgefälle besteht.",
       ],
     },
     { type: "heading", text: "Wann Mediation passt – und wann nicht" },

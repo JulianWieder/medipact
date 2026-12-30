@@ -24,6 +24,9 @@ export default function Page() {
         { label: "Marie & Sophie", href: "/cases/streit-ums-testament" },
         { label: "Familie Weber", href: "/cases/unternehmen-geerbt" },
         { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
+        { label: "Ratgeber: Erbengemeinschaft auflösen", href: "/ratgeber/erbengemeinschaft-aufloesen" },
+        { label: "Ratgeber: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=erbschaft" },
       ]}
       faq={[
         {

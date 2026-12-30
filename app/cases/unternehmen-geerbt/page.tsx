@@ -24,6 +24,8 @@ export default function Page() {
         { label: "Anna & Klaus", href: "/cases/erbstreit-haus-geschwister" },
         { label: "Marie & Sophie", href: "/cases/streit-ums-testament" },
         { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
+        { label: "Ratgeber: Wirtschaftsmediation", href: "/ratgeber/wirtschaftsmediation" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=erbschaft" },
       ]}
       faq={[
         {

@@ -23,6 +23,9 @@ export default function Page() {
       relatedCases={[
         { label: "Maria & Thomas", href: "/scheidungsmediation" },
         { label: "Carla & Marco", href: "/cases/trennung-gemeinsame-firma" },
+        { label: "Ratgeber: Sorgerecht und Umgang regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
+        { label: "Ratgeber: Trennung in Würde", href: "/ratgeber/trennung-in-wuerde" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=trennung" },
       ]}
       faq={[
         {

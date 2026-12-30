@@ -45,7 +45,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Auskunft: Ist das Verzeichnis vollständig, wurden Schenkungen der letzten Jahre berücksichtigt?",
-        "Bewertung: Eine Immobilie oder ein Unternehmensanteil im Nachlass lässt Spielraum – und damit Streit.",
+        "Bewertung: Eine [Immobilie](/ratgeber/haus-verkaufen-einer-will-nicht) oder ein Unternehmensanteil im Nachlass lässt Spielraum – und damit Streit.",
         "Liquidität: Der Anspruch ist ein Geldanspruch, das Vermögen steckt aber in einer Immobilie.",
         "Pflege und Vorempfänge: Beide Seiten rechnen Leistungen gegen, die nie schriftlich geregelt wurden.",
         "Der eigentliche Punkt: Warum wurde ich übergangen – und war das gerechtfertigt?",
@@ -61,7 +61,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Hinzu kommt der wirtschaftliche Aspekt. Anwalts- und Gerichtskosten richten sich nach dem Wert des Anspruchs, Bewertungsgutachten kommen hinzu, und Auskunfts- sowie Zahlungsstufe werden häufig nacheinander geführt. Das Verfahren zieht sich, und beide Seiten finanzieren es aus demselben Nachlass, um den gestritten wird.",
+      text: "Hinzu kommt der wirtschaftliche Aspekt. [Anwalts- und Gerichtskosten](/kostenrechner?art=erbschaft) richten sich nach dem Wert des Anspruchs, Bewertungsgutachten kommen hinzu, und Auskunfts- sowie Zahlungsstufe werden häufig nacheinander geführt. Das Verfahren zieht sich, und beide Seiten finanzieren es aus demselben Nachlass, um den gestritten wird.",
     },
     {
       type: "heading",
@@ -84,7 +84,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Der letzte Punkt wird regelmäßig unterschätzt. In vielen Fällen sinkt die Härte der Forderung deutlich, sobald die enterbte Person überhaupt einmal eine Erklärung gehört hat – nicht als Rechtfertigung, sondern als Anerkennung, dass die Entscheidung sie getroffen hat.",
+      text: "Der letzte Punkt wird regelmäßig unterschätzt. In vielen Fällen sinkt die Härte der Forderung deutlich, sobald die enterbte Person überhaupt einmal eine Erklärung gehört hat – nicht als Rechtfertigung, sondern als Anerkennung, dass die Entscheidung sie getroffen hat. Wie Sie die andere Seite dafür ansprechen, zeigt die [Vorlage für die Einladung zur Mediation](/andere-seite-einladen).",
     },
     {
       type: "heading",

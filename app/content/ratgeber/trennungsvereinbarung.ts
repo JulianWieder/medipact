@@ -47,12 +47,12 @@ export const article: RatgeberArticle = {
     {
       type: "list",
       items: [
-        "Der Trennungszeitpunkt: das Datum, ab dem Sie getrennt leben. Daran hängt das Trennungsjahr und damit der frühestmögliche Scheidungsantrag.",
-        "Ehewohnung: Wer bleibt, wer zieht aus, bis wann – und wer zahlt in der Zwischenzeit Miete oder Rate.",
+        "Der Trennungszeitpunkt: das Datum, ab dem Sie getrennt leben. Daran hängt das [Trennungsjahr](/ratgeber/trennungsjahr-nachweisen) und damit der frühestmögliche Scheidungsantrag.",
+        "Ehewohnung: [Wer bleibt, wer zieht aus](/ratgeber/wer-muss-aus-der-wohnung), bis wann – und wer zahlt in der Zwischenzeit Miete oder Rate.",
         "Hausrat: Wer nimmt was mit. Klingt kleinlich, ist erfahrungsgemäß der häufigste Auslöser für Eskalation nach dem Auszug.",
         "Trennungsunterhalt: Höhe, Fälligkeit, Zahlungsweg – und ab wann.",
         "Kindesunterhalt: meist entlang der Düsseldorfer Tabelle, mit klarer Regelung für Sonderbedarf wie Klassenfahrt oder Zahnspange.",
-        "Betreuung und Umgang: Wo leben die Kinder, wie ist der Wechsel geregelt, wie werden Ferien aufgeteilt.",
+        "[Betreuung und Umgang](/ratgeber/sorgerecht-und-umgangsrecht): Wo leben die Kinder, wie ist der Wechsel geregelt, wie werden Ferien aufgeteilt.",
         "Konten, Karten und Schulden: Auflösung von Gemeinschaftskonten, Umgang mit Dispo und laufenden Krediten, Kündigung gemeinsamer Verträge.",
         "Steuerliches: Wechsel der Steuerklassen zum Jahreswechsel, gemeinsame Veranlagung für das Trennungsjahr, Ausgleich eines dadurch entstehenden Nachteils.",
       ],
@@ -87,7 +87,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Zum Notar müssen Sie, sobald Sie über die Trennungszeit hinausgreifen: bei der Übertragung von Grundeigentum, bei Regelungen zum Zugewinnausgleich oder zum Versorgungsausgleich und beim nachehelichen Unterhalt, solange die Scheidung nicht rechtskräftig ist. Wer solche Punkte in die Trennungsvereinbarung aufnimmt, schreibt in Wahrheit bereits eine Scheidungsfolgenvereinbarung – und dann gelten deren Formvorschriften.",
+      text: "Zum Notar müssen Sie, sobald Sie über die Trennungszeit hinausgreifen: bei der Übertragung von Grundeigentum, bei Regelungen zum [Zugewinnausgleich](/ratgeber/was-steht-mir-bei-der-scheidung-zu) oder zum Versorgungsausgleich und beim nachehelichen Unterhalt, solange die Scheidung nicht rechtskräftig ist. Wer solche Punkte in die Trennungsvereinbarung aufnimmt, schreibt in Wahrheit bereits eine [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung) – und dann gelten deren Formvorschriften.",
     },
     {
       type: "table",

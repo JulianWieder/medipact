@@ -86,6 +86,8 @@ export default function NachbarschaftPage() {
       relatedCases={[
         { label: "Ratgeber: Wie hoch darf die Hecke sein?", href: "/ratgeber/hecke-nachbar-hoehe" },
         { label: "Ratgeber: WEG-Streit per Mediation lösen", href: "/ratgeber/weg-streit-mediation" },
+        { label: "Ratgeber: Streit um Kaminrauch", href: "/ratgeber/kamin-nachbar-rauch" },
+        { label: "Ratgeber: Konflikt dokumentieren", href: "/ratgeber/konflikt-dokumentieren" },
         { label: "Zaun auf der Grenze", href: "/cases/nachbarschaft-zaun" },
       ]}
       />

@@ -76,10 +76,11 @@ export default function ArbeitsplatzPage() {
         mediatorHinweis
         einordnung
         relatedCases={[
-          { label: "Ratgeber: Mediation am Arbeitsplatz", href: "/ratgeber/wirtschaftsmediation" },
+          { label: "Ratgeber: Wirtschaftsmediation", href: "/ratgeber/wirtschaftsmediation" },
           { label: "Ratgeber: Kündigung – wie es ohne Gericht weitergeht", href: "/ratgeber/kuendigung-ohne-gericht" },
           { label: "Ratgeber: Gericht oder Mediation?", href: "/ratgeber/gericht-oder-mediation" },
           { label: "Ratgeber: Schwelender Konflikt", href: "/ratgeber/schwelender-konflikt" },
+          { label: "Ratgeber: Mobbing-Tagebuch führen", href: "/ratgeber/mobbing-tagebuch-fuehren" },
           { label: "Business & ODR", href: "/konflikte/odr" },
         ]}
       />

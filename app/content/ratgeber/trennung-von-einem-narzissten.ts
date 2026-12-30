@@ -59,7 +59,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Wenn es vor Gericht geht: So bereitest du dich vor" },
     {
       type: "paragraph",
-      text: "Manchmal lässt sich ein Gerichtsverfahren nicht vermeiden - etwa wenn die Gegenseite jede Einigung verweigert. Dann gilt: Erscheine persönlich. Richter und Verfahrensbeteiligte haben selten spezifisches Wissen über narzisstische Dynamiken; die subtilen Manipulationen erkennt oft nur, wer sie selbst erlebt hat. Deine Anwesenheit gibt dir die Möglichkeit, deine Situation authentisch darzustellen - und dem Gericht die Chance, die Dynamik zwischen euch mit eigenen Augen zu sehen, statt sie nur aus Schriftsätzen zu erahnen.",
+      text: "Manchmal lässt sich ein [Gerichtsverfahren](/ratgeber/gericht-oder-mediation) nicht vermeiden - etwa wenn die Gegenseite jede Einigung verweigert. Dann gilt: Erscheine persönlich. Richter und Verfahrensbeteiligte haben selten spezifisches Wissen über narzisstische Dynamiken; die subtilen Manipulationen erkennt oft nur, wer sie selbst erlebt hat. Deine Anwesenheit gibt dir die Möglichkeit, deine Situation authentisch darzustellen - und dem Gericht die Chance, die Dynamik zwischen euch mit eigenen Augen zu sehen, statt sie nur aus Schriftsätzen zu erahnen.",
     },
     {
       type: "list",
@@ -70,7 +70,7 @@ export const article: RatgeberArticle = {
         "Organisiere emotionale Unterstützung: Ein Mensch, der dich zum Termin begleitet oder danach auffängt - Freundin, Familie, Therapeut. Du musst das nicht allein verarbeiten.",
         "Übe, was du sagen willst: Sachlich, fokussiert, bei deinen Punkten bleibend. Überlege dir vorab, wie du auf die wahrscheinlichsten Angriffe reagierst - und wann du sie bewusst ignorierst.",
         "Bleib ruhig, egal was kommt: Die Provokation ist kein Ausrutscher, sie ist die Strategie. Jede ruhige Antwort ist ein verlorener Punkt für die Gegenseite.",
-        "Dokumentiere alles: Halte schriftlich fest, was besprochen und vereinbart wurde. Wenn Abmachungen später „nie so gemeint“ waren, hast du es schwarz auf weiß.",
+        "[Dokumentiere alles](/ratgeber/konflikt-dokumentieren): Halte schriftlich fest, was besprochen und vereinbart wurde. Wenn Abmachungen später „nie so gemeint“ waren, hast du es schwarz auf weiß.",
       ],
     },
     {
@@ -102,7 +102,7 @@ export const article: RatgeberArticle = {
         "Kein Live-Schlagabtausch: Ihr sitzt euch nicht gegenüber. Unterbrechen, Anschreien, Blicke, Drohgebärden - all das existiert im Verfahren schlicht nicht. Du antwortest, wenn du ruhig bist, nicht wenn er oder sie es erzwingt.",
         "Zeit statt Druck: Auf jede Eingabe kannst du in deinem Tempo reagieren. Die klassische Zermürbungstaktik - dich so lange bearbeiten, bis du nachgibst - läuft ins Leere.",
         "Alles ist dokumentiert: Jede Aussage, jede Zusage, jeder Zwischenstand ist festgehalten. „Das habe ich nie gesagt“ funktioniert nicht mehr - der Verlauf ist für beide Seiten und den Mediator sichtbar.",
-        "Struktur statt Nebenschauplätze: Die fünf Phasen der Mediation zwingen zur Sache. Wer vom Thema Kinderbetreuung auf deine angeblichen Verfehlungen umlenken will, wird vom Verfahren selbst zurückgeholt - Punkt für Punkt, Thema für Thema.",
+        "Struktur statt Nebenschauplätze: Die fünf Phasen der Mediation zwingen zur Sache. Wer vom Thema [Kinderbetreuung](/ratgeber/sorgerecht-und-umgangsrecht) auf deine angeblichen Verfehlungen umlenken will, wird vom Verfahren selbst zurückgeholt - Punkt für Punkt, Thema für Thema.",
         "Der strukturierte Prozess übersetzt Schärfe in Sache: Eingaben werden geordnet und auf die verhandelbaren Kerne reduziert. Rhetorik, Dramatisierung und Schuldzuweisungen verlieren ihre Wirkung, wenn am Ende nüchtern dasteht, worum es eigentlich geht.",
         "Ein Mediator, der die Balance hält: Ein erfahrener, neutraler Mediator begleitet das Verfahren und achtet auf das Machtgefälle. Charme wirkt auf ein strukturiertes Verfahren deutlich weniger als auf ein Publikum.",
         "Ein Ergebnis mit Verbindlichkeit: Am Ende steht eine schriftliche Abschlussvereinbarung - die Grundlage, auf der sich spätere „so war das nicht gemeint“-Manöver sauber kontern lassen.",

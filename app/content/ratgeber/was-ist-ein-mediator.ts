@@ -73,7 +73,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Ein Beispiel: Ein Paar streitet seit Wochen darüber, wer in der gemeinsamen Wohnung bleibt. Im Gespräch fällt immer wieder derselbe Satz: „Du hast doch längst entschieden.“ Ein Mediator hakt an dieser Stelle nicht bei der Wohnung nach, sondern bei dem Satz. Was genau wurde entschieden, und wann hat der andere das Gefühl bekommen, nicht mehr gefragt zu werden? Oft löst sich die Sachfrage erst, wenn diese zweite Ebene einmal ausgesprochen ist.",
+      text: "Ein Beispiel: Ein Paar streitet seit Wochen darüber, [wer in der gemeinsamen Wohnung bleibt](/ratgeber/wer-muss-aus-der-wohnung). Im Gespräch fällt immer wieder derselbe Satz: „Du hast doch längst entschieden.“ Ein Mediator hakt an dieser Stelle nicht bei der Wohnung nach, sondern bei dem Satz. Was genau wurde entschieden, und wann hat der andere das Gefühl bekommen, nicht mehr gefragt zu werden? Oft löst sich die Sachfrage erst, wenn diese zweite Ebene einmal ausgesprochen ist.",
     },
     { type: "heading", text: "Wozu das Gesetz einen Mediator verpflichtet" },
     {
@@ -131,7 +131,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Mediatoren kommen aus sehr unterschiedlichen Berufen: Juristinnen, Psychologen, Pädagoginnen, Steuerberater, Führungskräfte. Der Grundberuf sagt nichts über die Qualität, aber einiges über den Blickwinkel. Bei einer Trennung mit Kindern kann ein psychologischer oder pädagogischer Hintergrund helfen, bei einem Gesellschafterstreit wirtschaftliches Verständnis. Wichtiger als der Titel ist, ob die Person Erfahrung mit Konflikten wie Ihrem hat.",
+      text: "Mediatoren kommen aus sehr unterschiedlichen Berufen: Juristinnen, Psychologen, Pädagoginnen, Steuerberater, Führungskräfte. Der Grundberuf sagt nichts über die Qualität, aber einiges über den Blickwinkel. Bei einer Trennung mit Kindern kann ein psychologischer oder pädagogischer Hintergrund helfen, bei einem [Gesellschafterstreit](/cases/gesellschafter-streit) wirtschaftliches Verständnis. Wichtiger als der Titel ist, ob die Person Erfahrung mit Konflikten wie Ihrem hat.",
     },
     { type: "heading", text: "Woran erkennt man einen guten Mediator?" },
     {

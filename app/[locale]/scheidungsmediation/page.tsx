@@ -92,6 +92,9 @@ const relatedCasesDe = [
   { label: "Ratgeber: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
   { label: "Ratgeber: Sorgerecht und Umgang regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
   { label: "Ratgeber: Scheidungsfolgenvereinbarung", href: "/ratgeber/scheidungsfolgenvereinbarung" },
+  { label: "Ratgeber: Trennungsvereinbarung", href: "/ratgeber/trennungsvereinbarung" },
+  { label: "Ratgeber: Trennung in Würde", href: "/ratgeber/trennung-in-wuerde" },
+  { label: "Ratgeber: „Ich will mich trennen“", href: "/ratgeber/ich-will-mich-trennen" },
   { label: "Ratgeber: Sorgerecht verloren – was tun?", href: "/ratgeber/sorgerecht-verloren-was-tun" },
 ];
 

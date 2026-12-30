@@ -23,6 +23,9 @@ export default function Page() {
       relatedCases={[
         { label: "Alexa & David", href: "/cases/trennung-patchwork-familie" },
         { label: "Rolf & Helga", href: "/scheidungsmediation" },
+        { label: "Ratgeber: Sorgerecht und Umgang regeln", href: "/ratgeber/sorgerecht-und-umgangsrecht" },
+        { label: "Ratgeber: Trennungsvereinbarung", href: "/ratgeber/trennungsvereinbarung" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=trennung" },
       ]}
       faq={[
         {

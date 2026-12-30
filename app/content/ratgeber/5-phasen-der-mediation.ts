@@ -85,7 +85,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Phase 1: Vorbereitung und Arbeitsbündnis" },
     {
       type: "paragraph",
-      text: "Noch vor dem eigentlichen Gespräch steht die Vorbereitung. Es wird geklärt, ob Mediation für den Konflikt überhaupt geeignet ist und ob alle Beteiligten freiwillig mitmachen. Der Mediator nimmt Kontakt zu beiden Seiten auf und schafft den organisatorischen Rahmen – erst wenn alle an Bord sind, kann die Mediation beginnen. Wer dafür eine neutrale Begleitung sucht, kann über medipact einen [Mediator finden](/mediator-finden). Muss die andere Seite erst noch zustimmen, hilft unsere [Vorlage für die Einladung zur Mediation](/andere-seite-einladen).",
+      text: "Noch vor dem eigentlichen Gespräch steht die Vorbereitung. Es wird geklärt, ob [Mediation für den Konflikt überhaupt geeignet](/eignungscheck) ist und ob alle Beteiligten freiwillig mitmachen. Der Mediator nimmt Kontakt zu beiden Seiten auf und schafft den organisatorischen Rahmen – erst wenn alle an Bord sind, kann die Mediation beginnen. Wer dafür eine neutrale Begleitung sucht, kann über medipact einen [Mediator finden](/mediator-finden). Muss die andere Seite erst noch zustimmen, hilft unsere [Vorlage für die Einladung zur Mediation](/andere-seite-einladen).",
     },
     {
       type: "paragraph",
@@ -99,7 +99,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Erstkontakt und Auftragsklärung: Meist meldet sich zuerst eine Seite. Geklärt werden nur Rahmendaten – worum es grob geht, wer beteiligt ist, was bisher versucht wurde. Details zum Streit bespricht der Mediator bewusst noch nicht, damit kein Auftrag nur einer Seite entsteht. Im Mittelpunkt steht die Frage, wie die andere Seite für ein gemeinsames Gespräch gewonnen werden kann.",
-        "Vorbereitung durch den Mediator: Er verschafft sich ein Bild davon, wer beteiligt ist und wie die Personen zueinander stehen – in der Familienmediation etwa als Genogramm, im Unternehmen als Organigramm – und plant daraus den Einstieg.",
+        "Vorbereitung durch den Mediator: Er verschafft sich ein Bild davon, wer beteiligt ist und wie die Personen zueinander stehen – in der Familienmediation etwa als Genogramm, im [Unternehmen](/ratgeber/wirtschaftsmediation) als Organigramm – und plant daraus den Einstieg.",
         "Erste gemeinsame Sitzung: Der Mediator erklärt Rolle und Arbeitsweise, alle schildern ihre Erwartungen und Bedenken. Am Ende entscheiden die Beteiligten, ob und mit wem sie weiterarbeiten wollen.",
       ],
     },

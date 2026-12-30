@@ -96,6 +96,11 @@ export default async function MediatorFindenPage({ searchParams }: Props) {
           { label: "Nachbarschaft", href: "/konflikte/nachbarschaft" },
           { label: "Team & Organisation", href: "/konflikte/odr" },
           { label: "Das Online-Verfahren", href: "/methode" },
+          { label: "Ratgeber: Was macht ein Mediator?", href: "/ratgeber/was-ist-ein-mediator" },
+          { label: "Ratgeber: Was kostet ein Mediator?", href: "/ratgeber/mediation-kosten" },
+          { label: "Ratgeber: Scheidung mit Mediator", href: "/ratgeber/scheidung-mediator-kosten" },
+          { label: "Kostenloser Eignungscheck", href: "/eignungscheck" },
+          { label: "Die andere Seite einladen", href: "/andere-seite-einladen" },
         ]}
       />
     </>

@@ -56,7 +56,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Warum ein Anwalt hier zu spät käme" },
     {
       type: "paragraph",
-      text: "Auf den ersten Blick ist das ein Fall fürs Gericht: Geld gezahlt, Leistung mangelhaft. Doch so einfach ist es selten. Wer hat wie viel Nachbesserung geschuldet? Was ist mit dem Stoff, der längst gekauft ist? Und wer trägt das Risiko einer Krankheit?",
+      text: "Auf den ersten Blick ist das ein [Fall fürs Gericht](/ratgeber/gericht-oder-mediation): Geld gezahlt, Leistung mangelhaft. Doch so einfach ist es selten. Wer hat wie viel Nachbesserung geschuldet? Was ist mit dem Stoff, der längst gekauft ist? Und wer trägt das Risiko einer Krankheit?",
     },
     {
       type: "paragraph",
@@ -142,7 +142,7 @@ export const article: RatgeberArticle = {
         "Sprechen Sie Probleme früh an: Wer schweigt, lässt den anderen mit seinen Befürchtungen allein.",
         "Trennen Sie Sache und Person: Ein misslungener Auftrag macht niemanden zum schlechten Menschen.",
         "Fragen Sie nach dem Warum: Hinter „Ich will mein Geld“ steckt fast immer ein anderes Bedürfnis.",
-        "Halten Sie Absprachen schriftlich fest: Termine, Abnahmen und Zahlungen geben beiden Seiten Sicherheit.",
+        "Halten Sie Absprachen [schriftlich fest](/ratgeber/konflikt-dokumentieren): Termine, Abnahmen und Zahlungen geben beiden Seiten Sicherheit.",
         "Denken Sie an morgen: Wollen Sie weiter zusammenarbeiten, oder sich wenigstens noch in die Augen sehen können?",
         "Holen Sie früh eine neutrale dritte Person dazu: bevor Mahnungen und Anwaltsbriefe den Weg verbauen.",
       ],
@@ -156,12 +156,12 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Jeder erzählt zuerst für sich: Beide Seiten schildern ihre Sicht getrennt und schriftlich, im eigenen Tempo, auch abends nach der Werkstatt oder der Probe.",
-        "Eine Einladung statt eines Anwaltsbriefs: medipact lädt die andere Seite neutral und wertschätzend ein. Aus der Forderung wird ein Gesprächsangebot.",
+        "[Eine Einladung statt eines Anwaltsbriefs](/andere-seite-einladen): medipact lädt die andere Seite neutral und wertschätzend ein. Aus der Forderung wird ein Gesprächsangebot.",
         "Ein klarer Weg in fünf Phasen: Sie wissen jederzeit, wo Sie stehen und was als Nächstes kommt.",
         "Mediatorinnen und Mediatoren: Eine neutrale Person führt durch das Gespräch und achtet darauf, dass beide Seiten gehört werden.",
         "Vertraulich: Was Sie besprechen, bleibt zwischen Ihnen.",
         "Schriftliches Ergebnis: Ihre Vereinbarung wird konkret festgehalten, damit beide sich darauf verlassen können.",
-        "Planbare Kosten: Sie kennen den Preis, bevor Sie starten.",
+        "[Planbare Kosten](/ratgeber/mediation-kosten): Sie kennen den Preis, bevor Sie starten.",
       ],
     },
     { type: "heading", text: "Ehrlichkeit zum Schluss" },

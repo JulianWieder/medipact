@@ -31,7 +31,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "1. Online-Mediation: Die Parteien finden die Lösung selbst" },
     {
       type: "paragraph",
-      text: "Die Online-Mediation überträgt das klassische Mediationsverfahren ins Digitale. Eine allparteiliche Mediator:in strukturiert den Prozess, die Lösung erarbeiten die Parteien selbst – nach den bewährten Phasen von der Themensammlung über die Interessenklärung bis zur Abschlussvereinbarung. Der digitale Rahmen hat dabei handfeste Vorteile: Die Fallaufnahme läuft asynchron (kein Terminfindungs-Marathon), jede Seite kann in Ruhe formulieren statt im Affekt zu reagieren, und alle Zwischenstände sind dokumentiert. Bei medipact unterstützt zusätzlich ein strukturierter, digitaler Prozess: Er ordnet Eingaben, macht Interessen sichtbar und bereitet Optionen vor – die Verantwortung bleibt bei Menschen.",
+      text: "Die Online-Mediation überträgt das klassische Mediationsverfahren ins Digitale. Eine allparteiliche Mediator:in strukturiert den Prozess, die Lösung erarbeiten die Parteien selbst – nach den bewährten [Phasen](/ratgeber/5-phasen-der-mediation) von der Themensammlung über die Interessenklärung bis zur Abschlussvereinbarung. Der digitale Rahmen hat dabei handfeste Vorteile: Die Fallaufnahme läuft asynchron (kein Terminfindungs-Marathon), jede Seite kann in Ruhe formulieren statt im Affekt zu reagieren, und alle Zwischenstände sind dokumentiert. Bei medipact unterstützt zusätzlich ein strukturierter, digitaler Prozess: Er ordnet Eingaben, macht Interessen sichtbar und bereitet Optionen vor – die Verantwortung bleibt bei Menschen.",
     },
     { type: "heading", text: "2. Online-Schlichtung: Ein neutraler Lösungsvorschlag" },
     {
@@ -61,7 +61,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Fall anlegen: Eine Partei beschreibt den Konflikt strukturiert online – Beteiligte, Streitgegenstand, Belege. Ein digitaler Assistent hilft, aus einer kurzen Beschreibung eine saubere Fallaufnahme zu machen.",
-        "Gegenseite einladen: Die andere Partei wird digital eingeladen und durchläuft eine eigene, vertrauliche Fallaufnahme – zeitversetzt und im eigenen Tempo.",
+        "[Gegenseite einladen](/andere-seite-einladen): Die andere Partei wird digital eingeladen und durchläuft eine eigene, vertrauliche Fallaufnahme – zeitversetzt und im eigenen Tempo.",
         "Verfahren wählen: Je nach Konflikt läuft der Fall als Online-Mediation (die Parteien erarbeiten die Lösung) oder Online-Schlichtung (die neutrale Stelle macht einen geprüften Lösungsvorschlag).",
         "Klärung und Verhandlung: Der geführte Prozess strukturiert Themen, Interessen und Optionen; eine erfahrene Mediator:in begleitet und prüft die entscheidenden Schritte.",
         "Verbindliche Vereinbarung: Das Ergebnis wird als Abschlussvereinbarung dokumentiert – auf Wunsch rechtssicher ausgestaltet, mit klaren Zuständigkeiten und Fristen.",
@@ -69,7 +69,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Vor dem ersten Schritt steht bei Konflikten innerhalb eines Unternehmens die Auftragsklärung: Ziel, Beteiligte und Rahmen werden mit der Person geklärt, die für den Konflikt zuständig ist, und diese übergibt die Leitung offiziell an den Mediator. Bei Streit zwischen zwei Unternehmen gehört dazu die Frage, wer für jede Seite verhandeln und entscheiden darf.",
+      text: "Vor dem ersten Schritt steht bei Konflikten innerhalb eines Unternehmens die Auftragsklärung: Ziel, Beteiligte und Rahmen werden mit der Person geklärt, die für den Konflikt zuständig ist, und diese übergibt die Leitung offiziell an den Mediator. Bei Streit zwischen [zwei Unternehmen](/ratgeber/wirtschaftsmediation) gehört dazu die Frage, wer für jede Seite verhandeln und entscheiden darf.",
     },
     { type: "heading", text: "Vorteile und Grenzen der ODR" },
     {
@@ -85,7 +85,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Was kostet Online Dispute Resolution?" },
     {
       type: "paragraph",
-      text: "Bei medipact kostet ein ODR-Verfahren einmalig pro Fall, gestaffelt nach Verfahrensart: 1.900 € bei Gesellschafter-, Nachfolge- und Teamkonflikten, 1.200 € beim B2B-Vertragsstreit, 399 € bei Online-Schlichtung und E-Commerce-Streitigkeiten. Für Unternehmen mit laufendem Bedarf gibt es die Business-Tarife: Business Light (1.000 €/Monat, bis zu 10 Verfahren), Business (5.000 €/Monat, bis zu 50 Verfahren) und Business Premium als Full Service auf Anfrage – das Modell für die digitalisierte Massen-ODR. Zum Vergleich: Schon ein einziger Zivilprozess mit mittlerem Streitwert kostet über Anwälte, Gericht und gebundene Arbeitszeit ein Vielfaches.",
+      text: "Bei medipact kostet ein ODR-Verfahren einmalig pro Fall, gestaffelt nach Verfahrensart: 1.900 € bei Gesellschafter-, Nachfolge- und Teamkonflikten, 1.200 € beim B2B-Vertragsstreit, 399 € bei Online-Schlichtung und E-Commerce-Streitigkeiten. Für Unternehmen mit laufendem Bedarf gibt es die Business-Tarife: Business Light (1.000 €/Monat, bis zu 10 Verfahren), Business (5.000 €/Monat, bis zu 50 Verfahren) und Business Premium als Full Service auf Anfrage – das Modell für die digitalisierte Massen-ODR. Zum Vergleich: Schon ein einziger [Zivilprozess mit mittlerem Streitwert](/kostenrechner?art=b2b) kostet über Anwälte, Gericht und gebundene Arbeitszeit ein Vielfaches.",
     },
     {
       type: "cta",

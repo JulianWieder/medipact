@@ -130,7 +130,7 @@ export const article: RatgeberArticle = {
       items: [
         "Trennungsunterhalt kann ab der Trennung verlangt werden – rückwirkend allerdings nur eingeschränkt. Wer zu lange wartet, verliert Monate.",
         "Die steuerliche Zusammenveranlagung ist letztmalig für das Jahr der Trennung möglich; danach ändert sich die Steuerklasse.",
-        "Der Zugewinnausgleich stellt zwar auf die Zustellung des Scheidungsantrags ab – die Trennung bestimmt aber, wann dieser überhaupt gestellt werden kann.",
+        "Der [Zugewinnausgleich](/ratgeber/was-steht-mir-bei-der-scheidung-zu) stellt zwar auf die Zustellung des Scheidungsantrags ab – die Trennung bestimmt aber, wann dieser überhaupt gestellt werden kann.",
         "Nach einem Jahr Trennung und beiderseitigem Einverständnis kann geschieden werden; ohne Zustimmung wird das Scheitern der Ehe erst nach drei Jahren Trennung unwiderlegbar vermutet (§ 1566 BGB). Vorher muss das Gericht überzeugt sein, dass die Ehe gescheitert ist.",
       ],
     },
@@ -140,7 +140,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Es ist keine Wartezeit, in der nichts zu tun wäre. Im Gegenteil: Es ist die Phase, in der sich fast alles regeln lässt, was später teuer wird – Unterhalt, Immobilie, Hausrat, Umgang mit den Kindern. Paare, die dieses Jahr nutzen, gehen mit einer fertigen Vereinbarung ins Scheidungsverfahren und brauchen dort nur noch einen Anwalt für den Antrag.",
+      text: "Es ist keine Wartezeit, in der nichts zu tun wäre. Im Gegenteil: Es ist die Phase, in der sich fast alles regeln lässt, was später teuer wird – Unterhalt, [Immobilie](/ratgeber/haus-verkaufen-einer-will-nicht), Hausrat, [Umgang mit den Kindern](/ratgeber/sorgerecht-und-umgangsrecht). Paare, die dieses Jahr nutzen, gehen mit einer [fertigen Vereinbarung](/ratgeber/scheidungsfolgenvereinbarung) ins Scheidungsverfahren und brauchen dort nur noch einen Anwalt für den Antrag.",
     },
     {
       type: "paragraph",

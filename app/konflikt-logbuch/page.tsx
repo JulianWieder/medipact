@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ImagePinHero } from "@/app/components/ui/ImagePinHero";
 import { JsonLd } from "@/app/components/JsonLd";
+import { RatgeberLinks } from "@/app/components/RatgeberLinks";
+import { logbuchArtikel } from "@/app/content/werkzeugArtikel";
 import { GedankenOrt } from "@/app/components/ui/InhaltsBilder";
 import { Breadcrumbs } from "@/app/components/ui/Breadcrumbs";
 import { Card } from "@/app/components/ui/Card";
@@ -434,24 +436,17 @@ export default function KonfliktLogbuchPage() {
               ))}
             </div>
             <div className="mt-10 flex flex-wrap justify-center gap-4 text-sm">
-              <Link href="/ratgeber/konflikt-dokumentieren" className="font-semibold text-accent-600 hover:text-accent-700">
-                Ratgeber: Konflikt richtig dokumentieren →
-              </Link>
-              <Link href="/ratgeber/schwelender-konflikt" className="font-semibold text-accent-600 hover:text-accent-700">
-                Ratgeber: Schwelenden Konflikt beobachten →
-              </Link>
-              {/* 15.10.2026: Anleitungen je Konfliktart */}
-              <Link href="/ratgeber/mobbing-tagebuch-fuehren" className="font-semibold text-accent-600 hover:text-accent-700">
-                Mobbing-Tagebuch mit Vorlage →
-              </Link>
               <Link href="/konflikte/nachbarschaft" className="font-semibold text-accent-600 hover:text-accent-700">
                 Lärmprotokoll führen →
               </Link>
-              <Link href="/ratgeber/sorgerecht-und-umgangsrecht" className="font-semibold text-accent-600 hover:text-accent-700">
-                Umgangsprotokoll nach Trennung →
-              </Link>
               <Link href="/konflikte" className="font-semibold text-accent-600 hover:text-accent-700">
                 Alle Konfliktarten →
+              </Link>
+              <Link href="/kostenrechner" className="font-semibold text-accent-600 hover:text-accent-700">
+                Was ein Gerichtsverfahren kostet →
+              </Link>
+              <Link href="/andere-seite-einladen" className="font-semibold text-accent-600 hover:text-accent-700">
+                Die andere Seite einladen →
               </Link>
               <Link href="/preise" className="font-semibold text-accent-600 hover:text-accent-700">
                 Preise der Mediation →
@@ -459,6 +454,8 @@ export default function KonfliktLogbuchPage() {
             </div>
           </div>
         </section>
+
+        <RatgeberLinks gruppen={logbuchArtikel} className="section-base border-t border-neutral-200" />
 
         {/* CTA */}
         <section className="section section-strong text-center">

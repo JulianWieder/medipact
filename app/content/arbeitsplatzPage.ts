@@ -157,7 +157,7 @@ export const arbeitsplatzPageContent = {
     note:
       "Zwei Fristen laufen unabhängig von jeder Mediation weiter: Gegen eine ausgesprochene Kündigung muss die Klage nach § 4 KSchG binnen drei Wochen ab Zugang beim Arbeitsgericht eingehen. Und ein Aufhebungsvertrag kann eine Sperrzeit beim Arbeitslosengeld auslösen (§ 159 SGB III, bis zu zwölf Wochen); wird die ordentliche Kündigungsfrist nicht eingehalten, kann der Anspruch zusätzlich ruhen (§ 158 SGB III). Deshalb endet dieses Verfahren mit einem Eckpunktepapier, das vor der Unterschrift anwaltlich geprüft gehört – nicht mit einem fertigen Vertrag.",
     links: [
-      { label: "Ratgeber: Mediation am Arbeitsplatz", href: "/ratgeber/wirtschaftsmediation" },
+      { label: "Ratgeber: Wirtschaftsmediation", href: "/ratgeber/wirtschaftsmediation" },
       { label: "Ratgeber: Kündigung – wie es ohne Gericht weitergeht", href: "/ratgeber/kuendigung-ohne-gericht" },
       { label: "Ratgeber: Gericht oder Mediation?", href: "/ratgeber/gericht-oder-mediation" },
       { label: "Warum beide Seiten gleich behandelt werden", href: "/einigung" },

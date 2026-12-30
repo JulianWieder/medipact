@@ -52,7 +52,7 @@ export const article: RatgeberArticle = {
     {
       type: "list",
       items: [
-        "Familie: Seit dem Streit über die Pflege der Mutter telefonieren die Geschwister nur noch, wenn es sein muss – und jedes Gespräch endet mit einer Spitze.",
+        "Familie: Seit dem Streit über die Pflege der Mutter telefonieren die [Geschwister](/ratgeber/geschwister-streiten-ums-erbe) nur noch, wenn es sein muss – und jedes Gespräch endet mit einer Spitze.",
         "Arbeit: Eine Kollegin wird nicht mehr zu Besprechungen eingeladen. Niemand sagt etwas, aber Informationen erreichen sie nur noch über Umwege. Häuft sich das, hilft ein [Mobbing-Tagebuch](/ratgeber/mobbing-tagebuch-fuehren).",
         "Nachbarschaft: Der Nachbar grüßt nicht mehr, seit es um [die Höhe der Hecke](/ratgeber/hecke-nachbar-hoehe) ging. Jetzt steht sein Auto regelmäßig halb vor Ihrer Einfahrt.",
         "Paarbeziehung: Über das Geld wird nicht mehr gestritten, sondern geschwiegen – und jede größere Ausgabe wird still gegeneinander aufgerechnet.",
@@ -69,7 +69,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Das medipact Konflikt-Logbuch ist genau dafür gebaut: kostenlos, privat, unbegrenzt lange nutzbar. Vorkommnisse, Gespräche, E-Mails und Fotos landen in einer Chronologie – und ein privater Journal-Bereich hält fest, was der Konflikt mit Ihnen macht. Eskaliert es doch, wandeln Sie das Logbuch mit einem Klick in eine Mediation um.",
+      text: "Das medipact [Konflikt-Logbuch](/konflikt-logbuch) ist genau dafür gebaut: kostenlos, privat, unbegrenzt lange nutzbar. Vorkommnisse, Gespräche, E-Mails und Fotos landen in einer Chronologie – und ein privater Journal-Bereich hält fest, was der Konflikt mit Ihnen macht. Eskaliert es doch, wandeln Sie das Logbuch mit einem Klick in eine Mediation um.",
     },
     {
       type: "heading",

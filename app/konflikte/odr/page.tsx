@@ -87,9 +87,12 @@ export default function OdrPage() {
         mediatorHinweis
         relatedCases={[
           { label: "Gesellschafter-Patt", href: "/cases/gesellschafter-streit" },
-          { label: "Teamkonflikt im Mittelstand", href: "/ratgeber/wirtschaftsmediation" },
+          { label: "Ratgeber: Wirtschaftsmediation", href: "/ratgeber/wirtschaftsmediation" },
           { label: "B2B-Projektstreit", href: "/cases/b2b-projektstreit" },
           { label: "Ratgeber: Kündigung ohne Gericht", href: "/ratgeber/kuendigung-ohne-gericht" },
+          { label: "Ratgeber: Auftrag schiefgelaufen", href: "/ratgeber/auftrag-schiefgelaufen-anzahlung" },
+          { label: "Ratgeber: Online Dispute Resolution", href: "/ratgeber/online-dispute-resolution" },
+          { label: "Die andere Seite einladen", href: "/andere-seite-einladen" },
           { label: "Preise für Unternehmen", href: "/preise" },
         ]}
       />

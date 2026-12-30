@@ -62,7 +62,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Am Ende stehen schriftliche Kommunikation, ein Ultimatum und eine angedrohte Klage. In der Konfliktforschung nach Friedrich Glasl ist das die Stufe der Drohstrategien. Beide Seiten sind überzeugt, dass nur noch eine gewinnen kann.",
+      text: "Am Ende stehen schriftliche Kommunikation, ein Ultimatum und eine angedrohte Klage. In der Konfliktforschung nach Friedrich Glasl ist das die [Stufe der Drohstrategien](/eignungscheck#eskalationsstufen). Beide Seiten sind überzeugt, dass nur noch eine gewinnen kann.",
     },
     { type: "heading", text: "Was hinter dem Streit steckt" },
     {
@@ -157,7 +157,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "callout",
-      text: "Eine Mediation setzt dort an, wo der Konflikt wirklich sitzt. Sie ist meist schneller und günstiger als ein Gerichtsverfahren. Und sie gibt zurück, was im Streit verloren gegangen ist: das Gefühl, zu Hause sicher zu sein.",
+      text: "Eine Mediation setzt dort an, wo der Konflikt wirklich sitzt. Sie ist meist schneller und günstiger als ein [Gerichtsverfahren](/ratgeber/gericht-oder-mediation). Und sie gibt zurück, was im Streit verloren gegangen ist: das Gefühl, zu Hause sicher zu sein.",
     },
     { type: "heading", text: "Wie medipact den Weg zurück leichter macht" },
     {
@@ -168,7 +168,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Jeder erzählt zuerst für sich: Beide Seiten schildern ihre Sicht getrennt und schriftlich. Frau Hartmann kann ihre Sorge in Ruhe aufschreiben, ohne dass jemand die Augen verdreht.",
-        "Eine Einladung statt eines Anwaltsbriefs: medipact lädt die andere Seite neutral und wertschätzend ein. Aus der Drohung wird ein Angebot.",
+        "[Eine Einladung statt eines Anwaltsbriefs](/andere-seite-einladen): medipact lädt die andere Seite neutral und wertschätzend ein. Aus der Drohung wird ein Angebot.",
         "Struktur statt Themenknäuel: Kamin, Zaun, Büsche, Zufahrt – die fünf Phasen der Mediation geben jedem Thema seinen Platz.",
         "Begleitung durch einen erfahrenen Mediator: Er achtet darauf, dass beide gehört werden und hinter jeder Forderung das eigentliche Bedürfnis sichtbar wird.",
         "Eine Vereinbarung, hinter der alle stehen: wer was bis wann macht, schriftlich und mit einem Termin zur Überprüfung.",

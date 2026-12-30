@@ -226,7 +226,13 @@ export default function Preise() {
               >
                 standardisierte Einigungsprozess
               </NextLink>
-              .
+              . Was Mediation anderswo kostet, steht im Ratgeber{" "}
+              <NextLink
+                href="/ratgeber/mediation-kosten"
+                className="font-semibold text-accent-700 underline"
+              >
+                Was kostet ein Mediator?
+              </NextLink>
             </p>
           </div>
         </section>

@@ -164,7 +164,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Viele zögern, weil sie fürchten, während der Gespräche Fristen zu verlieren. Für die Verjährung gilt: Solange über einen Anspruch verhandelt wird, ist sie nach § 203 BGB gehemmt, und eine Mediation gilt als solche Verhandlung. Für kurze Klagefristen – zum Beispiel die drei Wochen nach einer Kündigung – sollten Sie sich darauf nicht verlassen und rechtzeitig Rechtsrat einholen. Und wenn bereits ein Verfahren läuft, ist es nicht zu spät: Das Gericht kann den Parteien nach § 278a ZPO eine Mediation vorschlagen und das Verfahren so lange ruhen lassen.",
+      text: "Viele zögern, weil sie fürchten, während der Gespräche Fristen zu verlieren. Für die Verjährung gilt: Solange über einen Anspruch verhandelt wird, ist sie nach § 203 BGB gehemmt, und eine Mediation gilt als solche Verhandlung. Für kurze Klagefristen – zum Beispiel die drei Wochen nach einer [Kündigung](/ratgeber/kuendigung-ohne-gericht) – sollten Sie sich darauf nicht verlassen und rechtzeitig Rechtsrat einholen. Und wenn bereits ein Verfahren läuft, ist es nicht zu spät: Das Gericht kann den Parteien nach § 278a ZPO eine Mediation vorschlagen und das Verfahren so lange ruhen lassen.",
     },
     {
       type: "paragraph",

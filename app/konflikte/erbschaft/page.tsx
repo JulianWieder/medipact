@@ -95,6 +95,8 @@ export default function ErbschaftPage() {
           { label: "Ratgeber: Geschwister streiten ums Erbe", href: "/ratgeber/geschwister-streiten-ums-erbe" },
           { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
           { label: "Ratgeber: Pflichtteil per Mediation einfordern", href: "/ratgeber/pflichtteil-einfordern" },
+          { label: "Ratgeber: Erbengemeinschaft auflösen", href: "/ratgeber/erbengemeinschaft-aufloesen" },
+          { label: "Ratgeber: Haus verkaufen, wenn einer nicht will", href: "/ratgeber/haus-verkaufen-einer-will-nicht" },
           { label: "Geschwister-Streit ums Haus", href: "/cases/erbstreit-haus-geschwister" },
           { label: "Testament-Konflikt", href: "/cases/streit-ums-testament" },
           { label: "Unternehmen erben", href: "/cases/unternehmen-geerbt" },

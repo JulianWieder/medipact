@@ -54,7 +54,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Mediatorinnen und Mediatoren rechnen bei Trennung und Scheidung meist nach Stundensatz ab, üblich sind etwa 150 bis 250 Euro pro Stunde. Die Höhe hängt von Qualifikation, Region und Komplexität ab – in Großstädten liegt sie spürbar über dem Niveau ländlicher Regionen. Bezahlt wird die gemeinsame Sitzung, nicht jede Partei einzeln: Anders als beim Anwalt teilen sich die beiden Seiten in der Regel eine Rechnung. Wer sich persönlich begleiten lassen möchte, kann über medipact einen [Mediator finden](/mediator-finden).",
+      text: "Mediatorinnen und Mediatoren rechnen bei Trennung und Scheidung meist nach [Stundensatz](/ratgeber/mediation-kosten) ab, üblich sind etwa 150 bis 250 Euro pro Stunde. Die Höhe hängt von Qualifikation, Region und Komplexität ab – in Großstädten liegt sie spürbar über dem Niveau ländlicher Regionen. Bezahlt wird die gemeinsame Sitzung, nicht jede Partei einzeln: Anders als beim Anwalt teilen sich die beiden Seiten in der Regel eine Rechnung. Wer sich persönlich begleiten lassen möchte, kann über medipact einen [Mediator finden](/mediator-finden).",
     },
     {
       type: "paragraph",
@@ -75,7 +75,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Die Gesamtkosten ergeben sich aus Preismodell mal Umfang. Entscheidend ist, wie viele Streitpunkte offen sind: Geht es nur um die Aufteilung des Hausrats, ist eine Mediation oft in wenigen Sitzungen erledigt. Kommen Kinder, eine gemeinsame Immobilie, Unterhalt und Altersvorsorge zusammen, braucht es mehr Zeit – und die Kosten steigen entsprechend.",
+      text: "Die Gesamtkosten ergeben sich aus Preismodell mal Umfang. Entscheidend ist, wie viele Streitpunkte offen sind: Geht es nur um die Aufteilung des Hausrats, ist eine Mediation oft in wenigen Sitzungen erledigt. Kommen Kinder, eine [gemeinsame Immobilie](/ratgeber/haus-verkaufen-einer-will-nicht), Unterhalt und Altersvorsorge zusammen, braucht es mehr Zeit – und die Kosten steigen entsprechend.",
     },
     {
       type: "paragraph",
@@ -151,11 +151,11 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Der zentrale Kostenunterschied liegt nicht im Stundensatz, sondern in der Struktur. Anwalts- und Gerichtskosten richten sich nach dem Verfahrenswert, der sich vor allem aus Einkommen und Vermögen beider Ehepartner ergibt. Je mehr Streitpunkte Sie zusätzlich gerichtlich klären lassen (Unterhalt, Zugewinn, Sorge- und Umgangsrecht), desto höher der Wert – und desto teurer wird das Verfahren. Die Kosten wachsen also mit dem Streit.",
+      text: "Der zentrale Kostenunterschied liegt nicht im Stundensatz, sondern in der Struktur. Anwalts- und Gerichtskosten richten sich nach dem Verfahrenswert, der sich vor allem aus Einkommen und Vermögen beider Ehepartner ergibt. Je mehr Streitpunkte Sie zusätzlich gerichtlich klären lassen (Unterhalt, [Zugewinn](/ratgeber/was-steht-mir-bei-der-scheidung-zu), [Sorge- und Umgangsrecht](/ratgeber/sorgerecht-und-umgangsrecht)), desto höher der Wert – und desto teurer wird das Verfahren. Die Kosten wachsen also mit dem Streit.",
     },
     {
       type: "paragraph",
-      text: "In der Mediation ist es umgekehrt: Sie erarbeiten eine gemeinsame Regelung, die anschließend als Scheidungsfolgenvereinbarung notariell beurkundet werden kann. Vor Gericht bleibt dann meist nur die Scheidung selbst zu vollziehen – ein deutlich schlankeres Verfahren als ein streitiges. Hinzu kommt: Eine Mediation dauert in der Regel Wochen, ein streitiges Scheidungsverfahren über mehrere Punkte kann sich über Jahre ziehen.",
+      text: "In der Mediation ist es umgekehrt: Sie erarbeiten eine gemeinsame Regelung, die anschließend als [Scheidungsfolgenvereinbarung](/ratgeber/scheidungsfolgenvereinbarung) notariell beurkundet werden kann. Vor Gericht bleibt dann meist nur die Scheidung selbst zu vollziehen – ein deutlich schlankeres Verfahren als ein streitiges. Hinzu kommt: Eine Mediation dauert in der Regel Wochen, ein streitiges Scheidungsverfahren über mehrere Punkte kann sich über Jahre ziehen.",
     },
     {
       type: "list",

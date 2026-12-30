@@ -121,7 +121,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Die Versteigerung beendet den Streit nicht" },
     {
       type: "paragraph",
-      text: "Jens glaubt, mit der Versteigerung wäre es endlich vorbei. Tatsächlich wird dabei nur aus einem gemeinsamen Haus gemeinsames Geld. Können sich die Geschwister danach nicht einigen, wer wie viel davon bekommt, wird der Erlös hinterlegt. Dann liegt das Geld bei der Hinterlegungsstelle, und die drei sitzen wieder an demselben Tisch, nur ohne Haus und ohne ein gutes Wort füreinander.",
+      text: "Jens glaubt, mit der Versteigerung wäre es endlich vorbei. Tatsächlich wird dabei nur aus einem gemeinsamen Haus gemeinsames Geld. Können sich die [Geschwister](/ratgeber/geschwister-streiten-ums-erbe) danach nicht einigen, wer wie viel davon bekommt, wird der Erlös hinterlegt. Dann liegt das Geld bei der Hinterlegungsstelle, und die drei sitzen wieder an demselben Tisch, nur ohne Haus und ohne ein gutes Wort füreinander.",
     },
     {
       type: "paragraph",
@@ -150,7 +150,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Was bei Katrin, Jens und Miriam den Knoten gelöst hat" },
     {
       type: "paragraph",
-      text: "Miriam schlägt eine Mediation vor. Zuerst schreibt jeder für sich auf, worum es ihm geht. Jens schreibt zum ersten Mal, dass er Angst um seine Stelle hat. Katrin schreibt, dass sie gar nicht in das Haus ziehen will. Sie will nur nicht, dass es in vier Wochen leer geräumt ist, als hätte es ihre Mutter nie gegeben. Und Miriam schreibt von dem Ring.",
+      text: "Miriam schlägt eine [Mediation](/ratgeber/was-ist-mediation) vor. Zuerst schreibt jeder für sich auf, worum es ihm geht. Jens schreibt zum ersten Mal, dass er Angst um seine Stelle hat. Katrin schreibt, dass sie gar nicht in das Haus ziehen will. Sie will nur nicht, dass es in vier Wochen leer geräumt ist, als hätte es ihre Mutter nie gegeben. Und Miriam schreibt von dem Ring.",
     },
     {
       type: "paragraph",

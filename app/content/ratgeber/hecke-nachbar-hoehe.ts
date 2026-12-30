@@ -129,7 +129,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Heckenstreitigkeiten haben einen niedrigen Streitwert und eine hohe emotionale Aufladung. Das ist die schlechteste Kombination für ein Gerichtsverfahren: Die Kosten stehen in keinem Verhältnis zum Gegenstand, und am Ende wohnen Sie weiter nebeneinander, mit einem Urteil zwischen sich. Dasselbe gilt, wenn der [Nachbar zu laut](/konflikte/nachbarschaft) ist oder [Rauch aus seinem Kamin](/ratgeber/kamin-nachbar-rauch) herüberzieht.",
+      text: "Heckenstreitigkeiten haben einen niedrigen Streitwert und eine hohe emotionale Aufladung. Das ist die schlechteste Kombination für ein [Gerichtsverfahren](/ratgeber/gericht-oder-mediation): Die Kosten stehen in keinem Verhältnis zum Gegenstand, und am Ende wohnen Sie weiter nebeneinander, mit einem Urteil zwischen sich. Dasselbe gilt, wenn der [Nachbar zu laut](/konflikte/nachbarschaft) ist oder [Rauch aus seinem Kamin](/ratgeber/kamin-nachbar-rauch) herüberzieht.",
     },
     {
       type: "paragraph",

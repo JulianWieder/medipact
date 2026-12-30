@@ -81,7 +81,9 @@ export default function VerbraucherPage() {
         relatedCases={[
           { label: "B2B-Projektstreit", href: "/cases/b2b-projektstreit" },
           { label: "Gesellschafter-Streit", href: "/cases/gesellschafter-streit" },
-          { label: "Team-Konflikt", href: "/ratgeber/wirtschaftsmediation" },
+          { label: "Ratgeber: Auftrag schiefgelaufen", href: "/ratgeber/auftrag-schiefgelaufen-anzahlung" },
+          { label: "Ratgeber: Gericht oder Mediation?", href: "/ratgeber/gericht-oder-mediation" },
+          { label: "Ratgeber: Wirtschaftsmediation", href: "/ratgeber/wirtschaftsmediation" },
         ]}
       />
     </>

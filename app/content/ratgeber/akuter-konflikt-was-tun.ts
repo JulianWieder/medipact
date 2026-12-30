@@ -31,7 +31,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Regel 2: Sofort dokumentieren – solange die Erinnerung frisch ist" },
     {
       type: "paragraph",
-      text: "Was auch immer als Nächstes passiert – ein klärendes Gespräch, eine Mediation oder im schlimmsten Fall ein Gerichtsverfahren – Ihre stärkste Ressource ist eine saubere, zeitnahe Dokumentation. Halten Sie noch am selben Tag fest: Was genau ist passiert, wann, wer war beteiligt, was wurde (möglichst wörtlich) gesagt? Sichern Sie Belege: Screenshots von Nachrichten, E-Mails, Fotos. Erinnerungen verblassen in Tagen; ein Gedächtnisprotokoll vom selben Abend ist Gold wert.",
+      text: "Was auch immer als Nächstes passiert – ein klärendes Gespräch, eine Mediation oder im schlimmsten Fall ein [Gerichtsverfahren](/ratgeber/gericht-oder-mediation) – Ihre stärkste Ressource ist eine saubere, zeitnahe Dokumentation. Halten Sie noch am selben Tag fest: Was genau ist passiert, wann, wer war beteiligt, was wurde (möglichst wörtlich) gesagt? Sichern Sie Belege: Screenshots von Nachrichten, E-Mails, Fotos. Erinnerungen verblassen in Tagen; ein Gedächtnisprotokoll vom selben Abend ist Gold wert.",
     },
     {
       type: "paragraph",
@@ -56,7 +56,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Hilfreich ist eine einfache Unterscheidung. Fristen, Kündigungen, Mahnungen und Anwaltsschreiben beantworten Sie – zeitnah und im Zweifel mit anwaltlicher Hilfe, weil an ihnen echte Rechtsfolgen hängen. Alles andere – Provokationen, Wiederholungen, Nebenschauplätze – halten Sie in Ihrem Logbuch fest, ohne darauf einzugehen. Dokumentiert, aber unbeantwortet.",
+      text: "Hilfreich ist eine einfache Unterscheidung. Fristen, Kündigungen, Mahnungen und Anwaltsschreiben beantworten Sie – zeitnah und im Zweifel mit anwaltlicher Hilfe, weil an ihnen echte Rechtsfolgen hängen. Alles andere – Provokationen, Wiederholungen, Nebenschauplätze – halten Sie in Ihrem [Logbuch](/konflikt-logbuch) fest, ohne darauf einzugehen. Dokumentiert, aber unbeantwortet.",
     },
     {
       type: "callout",
@@ -67,7 +67,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Durchatmen und 24 Stunden nicht reagieren (bei Fristen: nur das Nötigste, sachlich).",
-        "Vorfall dokumentieren: Chronologie, Zitate, Beteiligte, Belege sichern.",
+        "[Vorfall dokumentieren](/ratgeber/konflikt-dokumentieren): Chronologie, Zitate, Beteiligte, Belege sichern.",
         "Gefühle ins private Journal – nicht in die Antwort.",
         "Klären, was Sie eigentlich wollen: Wiedergutmachung? Ruhe? Die Beziehung retten? Ihre Antwort bestimmt den richtigen nächsten Schritt.",
         "Erst dann reagieren: kurz, sachlich, ohne Vorwürfe – oder bewusst ein Gesprächsangebot machen.",

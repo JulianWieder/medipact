@@ -167,7 +167,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "In allen anderen Fällen gilt: Je früher eine Struktur steht, desto weniger Anlass gibt es zu streiten. Die meisten Elternkonflikte nach einer Trennung entstehen nicht aus Bosheit, sondern aus Unklarheit – aus Absprachen, die nie konkret genug waren, um im Alltag zu tragen.",
+      text: "In allen anderen Fällen gilt: Je früher eine Struktur steht, desto weniger Anlass gibt es zu streiten. Die meisten Elternkonflikte nach einer Trennung entstehen nicht aus Bosheit, sondern aus Unklarheit – aus Absprachen, die nie konkret genug waren, um im Alltag zu tragen. Für die übrigen Themen der Trennungszeit hilft eine [Trennungsvereinbarung](/ratgeber/trennungsvereinbarung).",
     },
     {
       type: "cta",

@@ -77,7 +77,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Wie weit ist Ihr Konflikt schon eskaliert?" },
     {
       type: "paragraph",
-      text: "Ob Mediation der richtige Weg ist, hängt weniger vom Thema ab als davon, wie weit der Streit schon fortgeschritten ist. Der Konfliktforscher Friedrich Glasl beschreibt neun Stufen der Eskalation, die sich in drei Abschnitte gliedern. Sie müssen das Modell nicht auswendig kennen – aber es hilft, ehrlich einzuordnen, wo Sie stehen.",
+      text: "Ob Mediation der richtige Weg ist, hängt weniger vom Thema ab als davon, wie weit der Streit schon fortgeschritten ist. Der Konfliktforscher Friedrich Glasl beschreibt [neun Stufen der Eskalation](/ratgeber/konfliktarten), die sich in drei Abschnitte gliedern. Sie müssen das Modell nicht auswendig kennen – aber es hilft, ehrlich einzuordnen, wo Sie stehen.",
     },
     {
       type: "list",
@@ -112,7 +112,7 @@ export const article: RatgeberArticle = {
     },
     {
       type: "paragraph",
-      text: "Eine ausführliche Beschreibung jeder Phase mit Beispielen finden Sie in unserem Artikel zu den Phasen der Mediation – hier im Leitfaden bleibt es beim Überblick, denn entscheidender ist die Frage: Passt Mediation zu Ihrem Konflikt?",
+      text: "Eine ausführliche Beschreibung jeder Phase mit Beispielen finden Sie in unserem Artikel zu den [Phasen der Mediation](/ratgeber/5-phasen-der-mediation) – hier im Leitfaden bleibt es beim Überblick, denn entscheidender ist die Frage: Passt Mediation zu Ihrem Konflikt?",
     },
     { type: "heading", text: "Mediation im Unternehmen und bei Teamkonflikten" },
     {
@@ -128,7 +128,7 @@ export const article: RatgeberArticle = {
     { type: "heading", text: "Familien- und Erbmediation" },
     {
       type: "paragraph",
-      text: "Nirgendwo sind Konflikte so emotional wie in der Familie – und nirgendwo richtet ein Gerichtsverfahren so viel dauerhaften Schaden an. Ob Erbengemeinschaft, Generationenkonflikt oder Streit um Pflege und Nachfolge: Familienmediation löst den Konflikt, ohne die Familie zu zerbrechen.",
+      text: "Nirgendwo sind Konflikte so emotional wie in der Familie – und nirgendwo richtet ein Gerichtsverfahren so viel dauerhaften Schaden an. Ob [Erbengemeinschaft](/ratgeber/erbengemeinschaft-aufloesen), Generationenkonflikt oder Streit um Pflege und Nachfolge: Familienmediation löst den Konflikt, ohne die Familie zu zerbrechen.",
     },
     { type: "cta", text: "Zum Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
     { type: "heading", text: "Weitere Einsatzfelder" },

@@ -22,7 +22,10 @@ export default function Page() {
       ]}
       relatedCases={[
         { label: "Gesellschafterstreit", href: "/cases/gesellschafter-streit" },
-        { label: "Teamkonflikt im Mittelstand", href: "/ratgeber/wirtschaftsmediation" },
+        { label: "Ratgeber: Wirtschaftsmediation", href: "/ratgeber/wirtschaftsmediation" },
+        { label: "Ratgeber: Auftrag schiefgelaufen", href: "/ratgeber/auftrag-schiefgelaufen-anzahlung" },
+        { label: "Ratgeber: Online Dispute Resolution", href: "/ratgeber/online-dispute-resolution" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=b2b" },
       ]}
       faq={[
         {

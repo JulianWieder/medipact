@@ -29,7 +29,7 @@ export const article: RatgeberArticle = {
   blocks: [
     {
       type: "paragraph",
-      text: "Bei einer Scheidung wird nicht „das Vermögen halbiert“. Das ist der häufigste Irrtum. Geregelt werden vier Dinge, die rechtlich nichts miteinander zu tun haben: der Zugewinn, die Rentenanwartschaften, der Unterhalt und die Frage, wer Wohnung und Hausrat bekommt. Jeder dieser Punkte folgt eigenen Regeln.",
+      text: "Bei einer Scheidung wird nicht „das Vermögen halbiert“. Das ist der häufigste Irrtum. Geregelt werden vier Dinge, die rechtlich nichts miteinander zu tun haben: der Zugewinn, die Rentenanwartschaften, der Unterhalt und die Frage, [wer Wohnung und Hausrat bekommt](/ratgeber/wer-muss-aus-der-wohnung). Jeder dieser Punkte folgt eigenen Regeln.",
     },
     {
       type: "heading",
@@ -49,7 +49,7 @@ export const article: RatgeberArticle = {
         "Erbschaften und Schenkungen zählen zum Anfangsvermögen – sie werden nicht geteilt, nur ihre Wertsteigerung fließt in den Zugewinn ein.",
         "Schulden bleiben grundsätzlich bei dem, der sie aufgenommen hat.",
         "Stichtag für das Endvermögen ist die Zustellung des Scheidungsantrags, nicht der Auszug.",
-        "Der Ausgleich ist ein Geldanspruch. Niemand bekommt automatisch „das halbe Haus“.",
+        "Der Ausgleich ist ein Geldanspruch. Niemand bekommt automatisch „[das halbe Haus](/ratgeber/haus-verkaufen-einer-will-nicht)“.",
         "Ein Ehevertrag kann all das abbedingen – dann gilt, was dort steht.",
       ],
     },

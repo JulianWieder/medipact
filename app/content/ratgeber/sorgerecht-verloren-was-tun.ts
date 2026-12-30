@@ -225,7 +225,7 @@ export const article: RatgeberArticle = {
       type: "list",
       items: [
         "Einvernehmliche Regelungen schriftlich fixieren und – wenn ein Verfahren läuft – gerichtlich billigen lassen. Eine gelebte, aber ungeschriebene Absprache hat vor Gericht wenig Gewicht.",
-        "Betreuung dokumentieren, während sie stattfindet: Übernachtungen, Bring- und Holdienste, Arzttermine, Elternabende, Ferien. Rückwirkend rekonstruiert wirkt dasselbe wie Behauptung.",
+        "[Betreuung dokumentieren](/ratgeber/konflikt-dokumentieren), während sie stattfindet: Übernachtungen, Bring- und Holdienste, Arzttermine, Elternabende, Ferien. Rückwirkend rekonstruiert wirkt dasselbe wie Behauptung.",
         "Zeit ernst nehmen. Jeder Monat, in dem ein Zustand läuft, verfestigt ihn – unabhängig davon, wie er zustande gekommen ist. Wer eine Regelung ändern will, sollte das früh und nicht abwartend tun.",
         "Beratungsangebote nicht abbrechen, auch wenn sie sinnlos erscheinen. Ein Abbruch wird im Verfahren regelmäßig einem Elternteil zugerechnet – und ist später kaum aufzuklären.",
       ],

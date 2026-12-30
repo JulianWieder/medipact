@@ -24,6 +24,9 @@ export default function Page() {
         { label: "Anna & Klaus", href: "/cases/erbstreit-haus-geschwister" },
         { label: "Familie Weber", href: "/cases/unternehmen-geerbt" },
         { label: "Ratgeber: Erbstreit ohne Gericht lösen", href: "/ratgeber/erbstreit-loesen-ohne-gericht" },
+        { label: "Ratgeber: Pflichtteil einfordern", href: "/ratgeber/pflichtteil-einfordern" },
+        { label: "Ratgeber: Geschwister streiten ums Erbe", href: "/ratgeber/geschwister-streiten-ums-erbe" },
+        { label: "Prozesskosten berechnen", href: "/kostenrechner?art=erbschaft" },
       ]}
       faq={[
         {
