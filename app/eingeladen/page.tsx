@@ -91,7 +91,7 @@ const fragen = [
   },
   {
     q: "Was kostet mich das?",
-    a: "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn beide Seiten das Verfahren freischalten – zum Festpreis je Partei, kein Stundenhonorar. Den Betrag sehen Sie vorher. Die einladende Seite kann Ihren Anteil freiwillig übernehmen.",
+    a: "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn beide Seiten das Verfahren freischalten – zum Festpreis je Partei, kein Stundenhonorar. Bei Erbschaft und bei geschäftlichen Konflikten zahlt nur, wer den Fall anlegt. Den Betrag sehen Sie vorher. Die einladende Seite kann Ihren Anteil freiwillig übernehmen.",
   },
   {
     q: "Sieht die andere Seite alles, was ich schreibe?",

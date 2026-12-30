@@ -40,7 +40,7 @@ const einwaende = [
   },
   {
     q: "„Das kostet nur Geld.“",
-    a: "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn beide Seiten freischalten, und der Festpreis steht vorher fest. Sie können den Anteil der anderen Seite auch freiwillig übernehmen.",
+    a: "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn beide Seiten freischalten, und der Festpreis steht vorher fest. Bei Erbschaft und bei geschäftlichen Konflikten zahlt nur, wer den Fall anlegt. Sonst können Sie den Anteil der anderen Seite auch freiwillig übernehmen.",
   },
   {
     q: "„Dann bin ich an etwas gebunden.“",

@@ -633,3 +633,43 @@ body:has(#cta) .footer-cta {
     animation: none !important;
   }
 }
+
+/* ---------- Einladung als Brief drucken (EinladungsBrief.tsx) ---------- */
+.druck-brief {
+  display: none;
+}
+@media print {
+  body:has(> .druck-brief) > *:not(.druck-brief) {
+    display: none !important;
+  }
+  .druck-brief {
+    display: block;
+    padding: 12mm;
+    color: #000;
+    background: #fff;
+    font-size: 11.5pt;
+    line-height: 1.6;
+  }
+  .druck-brief p {
+    margin: 0 0 1em;
+  }
+  .druck-brief .druck-brief-datum {
+    margin-bottom: 3em;
+    text-align: right;
+  }
+  .druck-brief .druck-brief-betreff {
+    margin-bottom: 1.5em;
+    font-weight: 700;
+  }
+  /* Platz für die Unterschrift */
+  .druck-brief .druck-brief-name {
+    margin-top: 4em;
+  }
+  .druck-brief .druck-brief-info {
+    display: flex;
+    align-items: center;
+    gap: 6mm;
+    margin-top: 3em;
+    break-inside: avoid;
+  }
+}

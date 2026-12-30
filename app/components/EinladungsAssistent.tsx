@@ -2,12 +2,9 @@
 
 import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import { useState } from "react";
-import {
-  EINLADUNGSVORLAGEN,
-  einladungsAbsaetze,
-  type EmpfaengerAnrede,
-  type VorlagenArt,
-} from "@/lib/einladungsvorlagen";
+import { EINLADUNGSVORLAGEN, type EmpfaengerAnrede, type VorlagenArt } from "@/lib/einladungsvorlagen";
+import { STUFEN, nurEinladendeZahlt, stufenAbsaetze, stufenBetreff, type Stufe } from "@/lib/einladungsStufen";
+import { EinladungsBrief } from "@/app/components/EinladungsBrief";
 import Link from "next/link";
 
 // ── Einladungs-Helfer ────────────────────────────────────────────────────────
@@ -15,7 +12,8 @@ import Link from "next/link";
 // Löst den größten Pain-Point beim Start einer Mediation: "Wie bringe ich meinen
 // Konfliktpartner dazu mitzumachen?" Zwei Hebel:
 //  1. Eine vorwurfsfreie Nachricht, aus festen Bausteinen zusammengeklickt
-//     (lib/einladungsvorlagen.ts, dieselbe Datei wie in kerno).
+//     (lib/einladungsvorlagen.ts, dieselbe Datei wie in kerno). Nachfrage,
+//     Antwort auf ein Nein und Kostenzeile: lib/einladungsStufen.ts.
 //  2. Der Hinweis, dass die Einladung neutral über medipact laufen kann.
 // Alles bleibt im Browser: kein fetch, kein Storage, kein Tracking der Auswahl.
 // Den Satz aus eigenen Stichworten gibt es nur im angelegten Fall (kerno).
@@ -26,7 +24,7 @@ const ARTEN: VorlagenArt[] = ["trennung", "nachbarschaft", "erbschaft", "geschae
 // Erster Eindruck für die andere Seite: die Methode, nicht /eingeladen.
 const INFO_URL = "https://medipact.de/methode";
 
-type Kanal = "mail" | "kurz";
+type Kanal = "mail" | "kurz" | "brief";
 
 function Auswahl<T extends string>({
   titel,
@@ -93,6 +91,9 @@ function NamensFeld({
 }
 
 export function EinladungsAssistent() {
+  const [stufe, setStufe] = useState<Stufe>("erste");
+  const [uebernahme, setUebernahme] = useState(false);
+  const [druckt, setDruckt] = useState(false);
   const [art, setArt] = useState<VorlagenArt>("trennung");
   const [anrede, setAnrede] = useState<EmpfaengerAnrede>("du");
   const [kanal, setKanal] = useState<Kanal>("mail");
@@ -103,34 +104,36 @@ export function EinladungsAssistent() {
   const [copied, setCopied] = useState(false);
 
   const vorlage = EINLADUNGSVORLAGEN[art];
-  const absaetze = einladungsAbsaetze({
+  const absaetze = stufenAbsaetze({
+    stufe,
     art,
     anrede,
     themen: vorlage.themen.filter((t) => themen.includes(t)),
-    // In der Kurznachricht steht die Adresse schon am Ende.
+    uebernahme,
+    // In Kurznachricht und Brief steht die Adresse schon am Ende.
     ueber: kanal === "mail" ? "medipact (https://medipact.de)" : "medipact",
   });
+  const betreff = stufenBetreff({ stufe, art, anrede });
+  const ohneKosten = nurEinladendeZahlt(art) || uebernahme;
+  const kostenHinweis =
+    "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn wir beide freischalten.";
   const eigenerName = [vorname.trim(), nachname.trim()].filter(Boolean).join(" ");
   // Ohne Eingabe bleibt der Name weg: nie einen Platzhalter mitkopieren.
   const gruss = `${[anrede === "du" ? "Hallo" : "Guten Tag", empfaenger.trim()].filter(Boolean).join(" ")},`;
-  const abschied = [anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen", eigenerName]
-    .filter(Boolean)
-    .join("\n");
-  const text =
+  const schluss = anrede === "du" ? "Viele Grüße" : "Mit freundlichen Grüßen";
+  const abschied = [schluss, eigenerName].filter(Boolean).join("\n");
+  // Nur bei der ersten Einladung und nur, wenn die andere Seite selbst zahlt.
+  const langeAbsaetze = stufe === "erste" && !ohneKosten ? [...absaetze, kostenHinweis] : absaetze;
+  const nachricht =
     kanal === "kurz"
       ? `${gruss} ${absaetze.join(" ")} So läuft es ab: ${INFO_URL}\n\n${abschied}`
-      : [
-          `Betreff: ${vorlage.ueberschrift}`,
-          gruss,
-          ...absaetze,
-          `So läuft eine Mediation dort ab: ${INFO_URL}`,
-          "Das Konto und das Ansehen der Einladung sind kostenlos. Kosten entstehen erst, wenn wir beide freischalten.",
-          abschied,
-        ].join("\n\n");
+      : [gruss, ...langeAbsaetze, `So läuft eine Mediation dort ab: ${INFO_URL}`, abschied].join("\n\n");
+  const text = kanal === "kurz" ? nachricht : `Betreff: ${betreff}\n\n${nachricht}`;
 
   function artWaehlen(neu: VorlagenArt) {
     setArt(neu);
     setThemen([]);
+    setUebernahme(false);
     // Geschäftlich ist Sie üblich; änderbar bleibt es.
     setAnrede(neu === "geschaeft" ? "sie" : "du");
   }
@@ -142,6 +145,19 @@ export function EinladungsAssistent() {
       setTimeout(() => setCopied(false), 2000);
     } catch {
       // Clipboard nicht verfügbar – Nutzer kann den Text manuell markieren.
+    }
+  }
+
+  // Bewusst Buttons statt Links: Die Adresse enthält Namen und Nachricht, und
+  // Analytics protokolliert Klicks auf ausgehende Links samt Adresse.
+  function oeffnen() {
+    if (kanal === "brief") {
+      setDruckt(true);
+    } else if (kanal === "kurz") {
+      window.open(`https://wa.me/?text=${encodeURIComponent(nachricht)}`, "_blank", "noopener,noreferrer");
+    } else {
+      const inhalt = nachricht.replace(/\n/g, "\r\n");
+      window.location.href = `mailto:?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(inhalt)}`;
     }
   }
 
@@ -160,21 +176,14 @@ export function EinladungsAssistent() {
         <div className="grid gap-6 lg:grid-cols-2">
           {/* E-Mail-Vorlage */}
           <div className="flex flex-col rounded-3xl border border-neutral-200 bg-white p-7">
-            <div className="flex items-center justify-between gap-4">
-              <h3 className="text-lg font-bold text-neutral-900">Einladungs-Helfer</h3>
-              <button
-                type="button"
-                onClick={copy}
-                className="shrink-0 rounded-full bg-accent-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-accent-700"
-              >
-                {copied ? "Kopiert ✓" : "Text kopieren"}
-              </button>
-            </div>
+            <h3 className="text-lg font-bold text-neutral-900">Einladungs-Helfer</h3>
             <p className="mt-2 text-sm text-neutral-500">
-              Namen eintragen, auswählen, kopieren, abschicken. Ihre Angaben bleiben in Ihrem
-              Browser und werden nicht gespeichert.
+              Namen eintragen, auswählen, abschicken. Ihre Angaben bleiben in Ihrem Browser und
+              werden nicht gespeichert. Erst wenn Sie WhatsApp oder Ihr E-Mail-Programm öffnen, geht
+              der Text dorthin.
             </p>
             <div className="mt-5 space-y-5">
+              <Auswahl titel="Wofür ist die Nachricht?" optionen={STUFEN} aktiv={[stufe]} onWahl={setStufe} />
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="sm:col-span-2">
                   <NamensFeld
@@ -193,12 +202,35 @@ export function EinladungsAssistent() {
                 aktiv={[art]}
                 onWahl={artWaehlen}
               />
-              <Auswahl
-                titel="Was möchten Sie besprechen? (optional)"
-                optionen={vorlage.themen.map((t) => ({ wert: t, label: t }))}
-                aktiv={themen}
-                onWahl={(t) => setThemen(themen.includes(t) ? themen.filter((x) => x !== t) : [...themen, t])}
-              />
+              {stufe !== "nachfrage" && (
+                <Auswahl
+                  titel="Was möchten Sie besprechen? (optional)"
+                  optionen={vorlage.themen.map((t) => ({ wert: t, label: t }))}
+                  aktiv={themen}
+                  onWahl={(t) => setThemen(themen.includes(t) ? themen.filter((x) => x !== t) : [...themen, t])}
+                />
+              )}
+              {nurEinladendeZahlt(art) ? (
+                <p className="text-sm leading-6 text-neutral-600">
+                  Hier zahlt nur, wer den Fall anlegt. Für die andere Seite ist das Verfahren kostenlos,
+                  das steht auch in der Nachricht.
+                </p>
+              ) : (
+                <label className="flex cursor-pointer items-start gap-3 text-sm leading-6 text-neutral-700">
+                  <input
+                    type="checkbox"
+                    checked={uebernahme}
+                    onChange={(e) => setUebernahme(e.target.checked)}
+                    className="mt-1 h-4 w-4 shrink-0 accent-accent-600"
+                  />
+                  <span>
+                    <span className="font-semibold text-neutral-900">
+                      Ich übernehme den Kostenanteil der anderen Seite.
+                    </span>{" "}
+                    Freiwillig, kann aber ein Ja erleichtern.
+                  </span>
+                </label>
+              )}
               <div className="flex flex-wrap gap-x-8 gap-y-5">
                 <Auswahl
                   titel="Anrede"
@@ -214,6 +246,7 @@ export function EinladungsAssistent() {
                   optionen={[
                     { wert: "mail", label: "E-Mail" },
                     { wert: "kurz", label: "Kurznachricht" },
+                    { wert: "brief", label: "Brief" },
                   ]}
                   aktiv={[kanal]}
                   onWahl={setKanal}
@@ -223,6 +256,32 @@ export function EinladungsAssistent() {
             <pre className="mt-4 flex-1 whitespace-pre-wrap break-words rounded-2xl bg-neutral-50 p-5 font-sans text-sm leading-relaxed text-neutral-700">
               {text}
             </pre>
+            <div className="mt-4 flex flex-wrap gap-3">
+              <button
+                type="button"
+                onClick={oeffnen}
+                className="min-h-11 rounded-full bg-accent-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-accent-700"
+              >
+                {kanal === "mail" ? "Im E-Mail-Programm öffnen" : kanal === "kurz" ? "In WhatsApp öffnen" : "Brief drucken"}
+              </button>
+              <button
+                type="button"
+                onClick={copy}
+                className="min-h-11 rounded-full border border-neutral-300 bg-white px-5 py-2 text-sm font-semibold text-neutral-800 transition hover:border-accent-300"
+              >
+                {copied ? "Kopiert ✓" : "Text kopieren"}
+              </button>
+            </div>
+            {druckt && (
+              <EinladungsBrief
+                betreff={betreff}
+                gruss={gruss}
+                absaetze={langeAbsaetze}
+                abschied={schluss}
+                name={eigenerName}
+                onFertig={() => setDruckt(false)}
+              />
+            )}
           </div>
 
           {/* Neutrale Kontaktaufnahme */}

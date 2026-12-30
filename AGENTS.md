@@ -183,7 +183,9 @@ Freiwilligkeit dasselbe sagen. Button-Texte im Ratgeber höchstens ~45 Zeichen.
 
 `EinladungsAssistent.tsx` setzt die Nachricht aus festen Texten zusammen
 (`lib/einladungsvorlagen.ts`, dieselbe Datei liegt in mandexis: immer beide
-ändern). Hier ohne KI, ohne fetch, ohne Storage. Den einen KI-Satz aus
+ändern). Nachfrage, Antwort auf ein Nein und Kostenzeile stehen nur hier in
+`lib/einladungsStufen.ts`. WhatsApp/Mail als Button, nie als Link (Analytics
+würde die Adresse samt Text mitschreiben). Brief: `EinladungsBrief.tsx`. Hier ohne KI, ohne fetch, ohne Storage. Den einen KI-Satz aus
 Stichworten gibt es nur im Fall (kerno, `EinladungsHelfer.tsx`).
 
 ## Eignungscheck (/eignungscheck)
