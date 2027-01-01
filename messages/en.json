@@ -327,7 +327,7 @@
     },
     "themen": {
       "eyebrow": "Your topic",
-      "title": "What medipact is made for.",
+      "title": "What medipact is <v>made for.</v>",
       "ariaLabel": "Conflict topics",
       "moreLink": "More on {label}",
       "tabs": [
@@ -555,7 +555,7 @@
     "processText": "Guided rather than left on your own, based on the Harvard principle – fair to all sides.",
     "einstieg": {
       "eyebrow": "How to start",
-      "title": "First understand, then choose the path.",
+      "title": "First understand, then <v>choose the path.</v>",
       "text": "If you first want to experience how mediation works and find the right mediator, take the starter package. Afterwards you decide how to continue.",
       "steps": [
         {
@@ -672,7 +672,7 @@
     "ctaDisclaimer": "Free to start · No payment details required · Cancel anytime",
     "outcomes": {
       "eyebrow": "Outcomes",
-      "title": "This is what a way out sounds like.",
+      "title": "This is what <v>a way out</v> sounds like.",
       "intro": "Voices from our case studies – from separation to shareholder disputes.",
       "disclaimer": "Anonymised, illustrative case studies based on typical mediation processes.",
       "link": "View all case studies",
@@ -738,6 +738,7 @@
     "mission": {
       "eyebrow": "What we believe",
       "statement": "Most conflicts don't need a court.",
+      "imageAlt": "Two parties to a conflict talk at a table while a mediator listens",
       "text": "They need a process that holds. Because a dispute doesn't just cost money: it costs months in which nothing is decided, and it costs the relationship that still has to work afterwards. Anyone who adds that up beforehand decides differently. medipact gives the dispute a structure – clear steps, equal rights for both sides, trained mediators – so that in the end, you decide, not the escalation.",
       "link": "More about medipact",
       "linkRechner": "What a procedure really costs"

@@ -2,6 +2,8 @@ import { REGISTRIEREN_URL } from "@/lib/nutzerbereich";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/app/components/JsonLd";
 import { ArrowLink } from "@/app/components/ui/ArrowLink";
+import { akzent } from "@/app/components/ui/Akzent";
+import { SatzBand } from "@/app/components/SatzBand";
 import { NumberedSteps, type NumberedStep } from "@/app/components/ui/NumberedSteps";
 import { HeroScrollPin } from "@/app/components/HeroScrollPin";
 import { ThemenTabs } from "@/app/components/ThemenTabs";
@@ -15,6 +17,7 @@ import { starterpaketInhaltDe, type StarterpaketInhalt } from "@/app/content/sta
 import { FootnoteList, FootnoteRef, type FootnoteItem } from "@/app/components/ui/Footnote";
 import type { Metadata } from "next";
 import heroPhoto from "../../fotos/medi_main.jpg";
+import gespraechPhoto from "../../fotos/medi_gespraech.jpg";
 import { pageMetadata } from "@/lib/seo";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { MediatorSuche } from "@/app/components/MediatorSuche";
@@ -326,7 +329,7 @@ export default async function MedipactLanding({
           <div className="mx-auto max-w-5xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl">
               <div className="eyebrow mb-4 justify-center">{t("einstieg.eyebrow")}</div>
-              <h2 className="heading-2">{t("einstieg.title")}</h2>
+              <h2 className="heading-2">{t.rich("einstieg.title", { v: akzent })}</h2>
               <p className="mt-5 text-lg leading-8 text-neutral-700">{t("einstieg.text")}</p>
             </div>
             <NumberedSteps steps={einstiegSteps} className="mt-12" />
@@ -352,6 +355,18 @@ export default async function MedipactLanding({
             Eignungscheck. Vorher standen beide getrennt auf der Seite. */}
         <div data-abschnitt="kurzcheck">
           <QuickCheck />
+        </div>
+
+        {/* Ruhepunkt vor der Mediatorsuche (01.01.2027). Text aus home.mission,
+            ausführlich auf /warum-mediation. */}
+        <div data-abschnitt="satzband">
+          <SatzBand
+            bild={gespraechPhoto}
+            bildAlt={t("mission.imageAlt")}
+            eyebrow={t("mission.eyebrow")}
+            satz={t("mission.statement")}
+            link={{ label: t("mission.linkRechner"), href: "/kostenrechner" }}
+          />
         </div>
 
         {/* Suche nach Schwerpunkt + PLZ/Ort → /suche (Ergebnisse statt

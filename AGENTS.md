@@ -269,3 +269,10 @@ Startseite: `StartseitenMessung.tsx` meldet gesehene Abschnitte
 (`startseite-JJJJ-MM-TT.jsonl`, nur Tag, keine Uhrzeit). Neuer Abschnitt:
 Schlüssel in `lib/startseitenMessung.ts` ergänzen. Im Kurz-Check nie Klicks
 zählen, das Ziel verriete das Ergebnis.
+
+- **`Akzent.tsx`** — ein Schlüsselwort pro Abschnitts-Überschrift im Teal-
+  Verlauf: in `messages/*.json` mit `<v>…</v>` markieren, mit
+  `t.rich(key, { v: akzent })` ausgeben (`akzentDunkel` in `section-strong`).
+  Sparsam nutzen, nicht in jedem Abschnitt.
+- **`SatzBand.tsx`** (`app/components/`) — Foto plus ein einziger Satz als
+  Ruhepunkt, höchstens einmal pro Seite. Beide Parteien im Bild gleich hell.

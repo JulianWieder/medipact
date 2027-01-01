@@ -184,12 +184,11 @@ export function StarterpaketTeaser({ inhalt }: { inhalt: StarterpaketInhalt }) {
           <p className="mt-3 text-base leading-7 text-neutral-700">
             {inhalt.kurz}
           </p>
-          <ul className="mt-5 space-y-2 text-sm leading-6 text-neutral-700">
+          <ul className="mt-6 divide-y divide-neutral-300 border-y border-neutral-300 text-sm font-semibold leading-6 text-neutral-900">
             {[...inhalt.zweck.map((z) => z.title), inhalt.fallanalyse.title].map(
               (punkt) => (
-                <li key={punkt} className="flex gap-2">
-                  <span aria-hidden className="font-bold text-accent-600">✓</span>
-                  <span>{punkt}</span>
+                <li key={punkt} className="py-3">
+                  {punkt}
                 </li>
               ),
             )}

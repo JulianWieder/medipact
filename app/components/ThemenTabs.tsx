@@ -5,6 +5,7 @@ import Image, { type StaticImageData } from "next/image";
 import { LocaleLink } from "@/app/components/ui/LocaleLink";
 import { animate, useMotionValue, useMotionValueEvent, useScroll, useSpring } from "framer-motion";
 import { useTranslations } from "next-intl";
+import { akzent } from "@/app/components/ui/Akzent";
 import { TabSwitcher, CrossfadePanel } from "@/app/components/ui/TabSwitcher";
 import { useThemaWahl } from "@/app/components/themaWahl";
 import { FeatureCard } from "@/app/components/ui/FeatureCard";
@@ -199,7 +200,7 @@ export function ThemenTabs() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mb-12 max-w-2xl">
           <div className="eyebrow mb-4">{t("eyebrow")}</div>
-          <h2 className="heading-2">{t("title")}</h2>
+          <h2 className="heading-2">{t.rich("title", { v: akzent })}</h2>
         </div>
 
         <TabSwitcher

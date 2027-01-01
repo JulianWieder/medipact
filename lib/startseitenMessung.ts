@@ -9,6 +9,7 @@ export const ABSCHNITTE = {
   einstieg: "Einstieg in drei Schritten",
   starterpaket: "Starterpaket",
   kurzcheck: "Kurz-Check (nur Ansichten)",
+  satzband: "Satz-Band (Gericht)",
   mediatorsuche: "Mediator:innen-Suche",
   eingeladen: "Hinweis für Eingeladene",
   themen: "Wofür medipact gemacht ist",

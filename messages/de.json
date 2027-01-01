@@ -339,7 +339,7 @@
     },
     "themen": {
       "eyebrow": "Ihr Thema",
-      "title": "Wofür medipact gemacht ist.",
+      "title": "Wofür medipact <v>gemacht ist.</v>",
       "ariaLabel": "Konfliktthemen",
       "moreLink": "Mehr zu {label}",
       "tabs": [
@@ -448,7 +448,7 @@
     "processText": "Geführt statt allein gelassen, nach dem Harvard-Prinzip – fair für alle Seiten.",
     "einstieg": {
       "eyebrow": "So starten Sie",
-      "title": "Erst verstehen, dann den Weg wählen.",
+      "title": "Erst verstehen, dann den <v>Weg wählen.</v>",
       "text": "Wer zuerst erleben will, wie Mediation arbeitet, und die passende Mediatorin sucht, nimmt das Starterpaket. Danach entscheiden Sie, wie es weitergeht.",
       "steps": [
         {
@@ -506,7 +506,7 @@
     "ctaDisclaimer": "Kostenloser Einstieg · Keine Zahlungsdaten nötig · Jederzeit beendbar",
     "outcomes": {
       "eyebrow": "Ergebnisse",
-      "title": "So klingt ein Ausgang.",
+      "title": "So klingt ein <v>Ausgang.</v>",
       "intro": "Stimmen aus unseren Fallbeispielen – von der Trennung bis zum Gesellschafterstreit.",
       "disclaimer": "Anonymisierte, exemplarische Fallbeispiele auf Basis typischer Mediationsverläufe.",
       "link": "Alle Fallbeispiele ansehen",
@@ -554,6 +554,7 @@
     "mission": {
       "eyebrow": "Unsere Überzeugung",
       "statement": "Die meisten Konflikte brauchen kein Gericht.",
+      "imageAlt": "Zwei Konfliktparteien sprechen am Tisch miteinander, eine Mediatorin hört zu",
       "text": "Sie brauchen ein Verfahren, das hält. Denn ein Streit kostet nicht nur Geld: Er kostet Monate, in denen nichts entschieden ist, und er kostet die Beziehung, die danach noch tragen muss. Wer das vorher zusammenrechnet, entscheidet anders. medipact gibt dem Streit eine Struktur – klare Schritte, gleiche Rechte für beide Seiten, ausgebildete Mediatorinnen und Mediatoren – damit am Ende Sie entscheiden und nicht die Eskalation.",
       "link": "Mehr über medipact",
       "linkRechner": "Was ein Verfahren wirklich kostet"

@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { OutcomeReihe } from "@/app/components/OutcomeReihe";
+import { akzentDunkel } from "@/app/components/ui/Akzent";
 import { Reveal } from "@/app/components/ui/motion";
 import { caseStudies, fallIstOnline } from "@/app/content/caseStudies";
 
@@ -42,7 +43,7 @@ export default async function OutcomeWand() {
             {t("eyebrow")}
           </div>
           <h2 className="text-3xl font-black tracking-tight text-white sm:text-4xl">
-            {t("title")}
+            {t.rich("title", { v: akzentDunkel })}
           </h2>
           <p className="mt-4 text-lg leading-8 text-neutral-300">{t("intro")}</p>
         </div>
