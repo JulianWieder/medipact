@@ -24,6 +24,7 @@ import {
   STARTPAKET_PREIS_EUR,
   STARTPAKET_ZAHLUNG,
 } from "@/lib/mediatorVermittlung";
+import { ERSTGESPRAECH_URL } from "@/lib/erstgespraech";
 
 export const metadata: Metadata = pageMetadata({
   title: "Preise: Mediation ab 49 €, Starterpaket 189 € | medipact",
@@ -893,12 +894,12 @@ export default function Preise() {
                     für Mittelstand & einzelne HR-Teams
                   </p>
                 </div>
-                <a
-                  href="mailto:hallo@medipact.de?subject=Business%20Light%20anfragen"
+                <NextLink
+                  href={ERSTGESPRAECH_URL}
                   className="mt-8 inline-flex w-full items-center justify-center rounded-xl bg-accent-600 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-accent-500"
                 >
-                  Business Light anfragen
-                </a>
+                  Erstgespräch vereinbaren
+                </NextLink>
                 <a
                   href="tel:+4915209942351"
                   className="mt-3 inline-flex w-full items-center justify-center text-sm font-semibold text-accent-300 transition hover:text-accent-200"
@@ -950,12 +951,12 @@ export default function Preise() {
                     Priorisierter Support für Ihr Unternehmen
                   </p>
                 </div>
-                <a
-                  href="mailto:hallo@medipact.de?subject=Business-Tarif%20anfragen"
+                <NextLink
+                  href={ERSTGESPRAECH_URL}
                   className="mt-8 inline-flex w-full items-center justify-center rounded-xl bg-accent-600 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-accent-500"
                 >
-                  Business anfragen
-                </a>
+                  Erstgespräch vereinbaren
+                </NextLink>
                 <a
                   href="tel:+4915209942351"
                   className="mt-3 inline-flex w-full items-center justify-center text-sm font-semibold text-accent-300 transition hover:text-accent-200"
@@ -1002,12 +1003,12 @@ export default function Preise() {
                 >
                   <Icon name="phone" color="currentColor" /> Bitte direkt anrufen: +49 1520 9942351
                 </a>
-                <a
-                  href="mailto:hallo@medipact.de?subject=Business%20Premium%20%E2%80%93%20R%C3%BCckruf%20erbeten"
+                <NextLink
+                  href={ERSTGESPRAECH_URL}
                   className="mt-3 inline-flex w-full items-center justify-center text-sm font-semibold text-accent-300 transition hover:text-accent-200"
                 >
-                  Oder Rückruf per E-Mail vereinbaren
-                </a>
+                  Oder Erstgespräch vereinbaren
+                </NextLink>
               </div>
             </div>
 

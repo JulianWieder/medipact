@@ -38,6 +38,7 @@
     "konflikteGeschaeftDesc": "Shareholders, teams, B2B",
     "konflikteAlle": "All conflict topics",
     "konflikteCheck": "Not sure? Quick check",
+    "konflikteUnternehmen": "For companies (in German)",
     "methodeGruppeAblauf": "The process",
     "methodeGruppeEinigung": "Reaching agreement",
     "methodeAblaufDesc": "Principles, phases and comparison with lawyers and courts",
@@ -119,6 +120,7 @@
     "conflictsNeighbour": "Neighbour disputes",
     "conflictsInheritance": "Inheritance disputes",
     "conflictsBusiness": "Business mediation",
+    "conflictsCompanies": "For companies and HR (in German)",
     "conflictsAll": "All conflict topics"
   },
   "cookieConsent": {

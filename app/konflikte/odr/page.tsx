@@ -93,6 +93,7 @@ export default function OdrPage() {
           { label: "Ratgeber: Auftrag schiefgelaufen", href: "/ratgeber/auftrag-schiefgelaufen-anzahlung" },
           { label: "Ratgeber: Online Dispute Resolution", href: "/ratgeber/online-dispute-resolution" },
           { label: "Die andere Seite einladen", href: "/andere-seite-einladen" },
+          { label: "Für Unternehmen und HR", href: "/fuer-unternehmen" },
           { label: "Preise für Unternehmen", href: "/preise" },
         ]}
       />

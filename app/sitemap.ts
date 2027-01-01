@@ -60,6 +60,8 @@ const STAND = {
   eignungscheck: new Date("2026-11-03"),
   // Startseite gekürzt; /ablauf, /warum-mediation, /andere-seite-einladen neu.
   startseite: new Date("2026-12-25"),
+  // /fuer-unternehmen neu.
+  unternehmen: new Date("2027-01-01"),
 };
 
 // Freigabedatum je Sprachfassung (Pfad -> Datum), gilt NUR fuer die
@@ -107,6 +109,7 @@ const ROUTES: Route[] = [
   m("/warum-mediation", 0.6, STAND.startseite),
   // Zusatzbaustein „Mediator:in vermitteln" (lib/mediatorVermittlung.ts).
   m("/mediator-finden", 0.7, STAND.vermittlung),
+  m("/fuer-unternehmen", 0.7, STAND.unternehmen),
   // Nur solange die Stellenanzeige online ist (app/karriere/status.ts).
   ...(KARRIERE_ONLINE ? [m("/karriere", 0.5)] : []),
 

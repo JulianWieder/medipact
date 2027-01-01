@@ -3,20 +3,23 @@
 import { useState } from "react";
 import clsx from "clsx";
 
-// Umschalter auf /eingeladen: dieselben drei Schritte aus drei Blickwinkeln.
-// Regel wie in den Grundsätzen und der FAQ der Seite: Gemeinsame Schritte
-// sehen beide Seiten, vertraulich gekennzeichnete nur der Mediator.
+// Umschalter: dieselben Schritte aus mehreren Blickwinkeln. Ohne Props die
+// Fassung für /eingeladen; /fuer-unternehmen übergibt eigene Blickwinkel
+// (mit Personalabteilung). Regel wie in den Grundsätzen und der FAQ der
+// Seiten: Gemeinsame Schritte sehen beide Seiten, vertraulich
+// gekennzeichnete nur der Mediator. Muss zum Zugriff im Kern passen.
 // Reine Anzeige, es wird nichts gespeichert oder gesendet.
 
-const BLICKE = [
+export type Blickwinkel = { id: string; label: string };
+export type SichtSchritt = { titel: string; text: string; sichtbar: string[] };
+
+const BLICKE: Blickwinkel[] = [
   { id: "sie", label: "Sie" },
   { id: "andere", label: "Die andere Seite" },
   { id: "mediator", label: "Der Mediator" },
-] as const;
+];
 
-type Blick = (typeof BLICKE)[number]["id"];
-
-const SCHRITTE: { titel: string; text: string; sichtbar: Blick[] }[] = [
+const SCHRITTE: SichtSchritt[] = [
   {
     titel: "Gemeinsamer Schritt",
     text: "Welche Themen wollen wir klären?",
@@ -34,8 +37,17 @@ const SCHRITTE: { titel: string; text: string; sichtbar: Blick[] }[] = [
   },
 ];
 
-export function WerSiehtWas() {
-  const [blick, setBlick] = useState<Blick>("andere");
+export function WerSiehtWas({
+  blicke = BLICKE,
+  schritte = SCHRITTE,
+  start = "andere",
+}: {
+  blicke?: Blickwinkel[];
+  schritte?: SichtSchritt[];
+  /** id des anfangs gewählten Blickwinkels. */
+  start?: string;
+}) {
+  const [blick, setBlick] = useState(start);
   return (
     <div className="mx-auto mt-12 max-w-2xl rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8">
       <h3 className="heading-3 text-neutral-900">Wer sieht was?</h3>
@@ -43,7 +55,7 @@ export function WerSiehtWas() {
         Wählen Sie, mit wessen Augen Sie auf das Verfahren schauen.
       </p>
       <div role="group" aria-label="Blickwinkel" className="mt-5 flex flex-wrap gap-2">
-        {BLICKE.map((b) => (
+        {blicke.map((b) => (
           <button
             key={b.id}
             type="button"
@@ -61,7 +73,7 @@ export function WerSiehtWas() {
         ))}
       </div>
       <ul aria-live="polite" className="mt-6 space-y-3">
-        {SCHRITTE.map((s, i) => {
+        {schritte.map((s, i) => {
           const offen = s.sichtbar.includes(blick);
           const wechsel = {
             transitionDelay: `${i * 70}ms`,

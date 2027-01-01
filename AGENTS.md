@@ -233,6 +233,16 @@ im Kern ergänzen. Kern nicht erreichbar → Hinweis statt Absturz.
 Profilseiten bleiben noindex, keine Kontaktdaten. Die Profiladresse
 verlinkt der Workspace, nicht umbenennen. Keine Fallbewertung (RDG).
 
+## Für Unternehmen (/fuer-unternehmen)
+
+Ansprache von HR und Geschäftsführung; Texte in `app/content/unternehmenPage.ts`
+(dort auch die Abgrenzung zu `/konflikte/odr` und `/konflikte/arbeitsplatz`).
+Erstgespräch (Dauer, Link) nur aus `lib/erstgespraech.ts`; das Formular öffnet
+eine Mail, gebucht ist nichts automatisch. „HR liest nicht mit“ gilt nur ohne
+Firmenkonto: `firm_admin` liest im Kern auch vertrauliche Notizen. Aussagen zur
+Sichtbarkeit vor jeder Änderung am Kern prüfen. `SoPruefenWir`
+(/mediator-finden) nennt nur Kriterien, die wirklich geprüft werden.
+
 ## Ratgeber-Artikel (`app/content/ratgeber/`)
 
 Lesezeit, Anker und Inhaltsverzeichnis („In diesem Artikel“, ab 4 Zwischen-

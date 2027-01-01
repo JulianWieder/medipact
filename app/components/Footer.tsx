@@ -51,6 +51,7 @@ const KONFLIKT_LINKS = [
   { href: "/konflikte/nachbarschaft", key: "conflictsNeighbour" },
   { href: "/konflikte/erbschaft", key: "conflictsInheritance" },
   { href: "/konflikte/odr", key: "conflictsBusiness" },
+  { href: "/fuer-unternehmen", key: "conflictsCompanies" },
   { href: "/konflikte", key: "conflictsAll" },
 ] as const;
 

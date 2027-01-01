@@ -13,6 +13,7 @@ import {
   STARTPAKET_PREIS_EUR,
 } from "@/lib/mediatorVermittlung";
 import { MediatorenVerzeichnis } from "./MediatorenVerzeichnis";
+import { SoPruefenWir } from "./SoPruefenWir";
 import { sucheAus, sucheMediatoren } from "./suche";
 
 // Zusatzbaustein neben dem Online-Verfahren (siehe Kopf von
@@ -88,7 +89,12 @@ export default async function MediatorFindenPage({ searchParams }: Props) {
           alt: "Unterlagen werden gemeinsam durchgesehen und eingeordnet",
         }}
         breadcrumbs={[{ label: "Mediator finden" }]}
-        afterHero={<MediatorenVerzeichnis ergebnis={ergebnis} ortsseiten={orte} />}
+        afterHero={
+          <>
+            <MediatorenVerzeichnis ergebnis={ergebnis} ortsseiten={orte} />
+            <SoPruefenWir />
+          </>
+        }
         showLogbuchHinweis={false}
         relatedCases={[
           { label: "Scheidungsmediation", href: "/scheidungsmediation" },
